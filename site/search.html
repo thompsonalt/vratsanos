@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Search · Vratsanos Family History</title>
+  <meta name="description" content="Search people, places and pages.">
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="style.css?v=48d7a9c6">
+  <script src="assets/theme.js?v=b56a1de9"></script>
+  <link rel="canonical" href="https://vratsanos.example/search.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Vratsanos Family History">
+  <meta property="og:url" content="https://vratsanos.example/search.html">
+  <meta property="og:title" content="Search">
+  <meta property="og:description" content="Search people, places and pages.">
+</head>
+<body>
+  <header class="site-header">
+  <a class="site-name" href="index.html">Vratsanos Family History</a>
+  <nav aria-label="Site">
+    <a href="index.html">Home</a>
+    <a href="people/index.html">People</a>
+    <a href="people/places.html">Places</a>
+    <a href="tree.html">Chart</a>
+    <a href="people/finds.html">Finds</a>
+    <a href="people/stories.html">Stories</a>
+    <a href="people/open.html">Questions</a>
+    <a href="about.html">About</a>
+  </nav>
+  <form class="site-search" action="search.html" role="search"><input name="q" type="search" placeholder="Search people, places, pages" aria-label="Search the site" data-suggest></form>
+  <button id="theme" class="theme-switch" type="button">Theme: auto</button>
+  <script src="assets/names.js?v=7080d6fb"></script>
+  <script src="assets/suggest.js?v=e6164f8d" data-root=""></script>
+</header>
+  <main>
+    <h1>Search</h1>
+    <form class="find" action="search.html" role="search">
+      <label for="q">Search</label>
+      <input id="q" name="q" type="search" placeholder="A name or a place" autocomplete="off">
+    </form>
+    <p id="summary" class="hatnote" aria-live="polite"></p>
+    <div id="results"></div>
+    <noscript><p>Search needs JavaScript. The <a href="people/index.html">index of people</a> and the <a href="people/places.html">places</a> list everything.</p></noscript>
+  </main>
+  <script>
+    // Results for ?q=, in sections, from the same index and matching as the suggestions.
+    (function () {
+      const input = document.getElementById("q");
+      const out = document.getElementById("results");
+      const summary = document.getElementById("summary");
+      const SECTIONS = [["p", "People"], ["l", "Places"], ["g", "Pages"]];
+      function show(q) {
+        out.replaceChildren();
+        if (!q.trim()) {
+          summary.textContent = "Type a name, a place or any words, such as revolutionary war.";
+          return;
+        }
+        window.siteSearch(q).then((hits) => {
+          summary.textContent = hits.length ? `${hits.length} name${hits.length === 1 ? "" : "s"} match “${q}”` : `No names match “${q}”.`;
+          for (const [k, title] of SECTIONS) {
+            const these = hits.filter((h) => h.k === k);
+            if (!these.length) continue;
+            const h2 = document.createElement("h2");
+            h2.textContent = `${title} (${these.length})`;
+            const ul = document.createElement("ul");
+            ul.className = "results";
+            for (const h of these) {
+              const li = document.createElement("li");
+              const name = h.u ? document.createElement("a") : document.createElement("span");
+              if (h.u) name.href = h.u;
+              name.textContent = h.n;
+              li.append(name);
+              if (h.s) {
+                const d = document.createElement("span");
+                d.className = "detail";
+                d.textContent = h.k === "p" && h.s === "living" ? "living: name only" : h.s;
+                li.append(d);
+              }
+              ul.append(li);
+            }
+            out.append(h2, ul);
+          }
+          mentions(q, hits.length);
+        });
+      }
+      // Pages whose text mentions every word: stories, facts, records and transcriptions.
+      let texts = null;
+      const fold = (s) => s.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase();
+      function mentions(q, named) {
+        texts ??= fetch("search-text.json").then((r) => r.json()).then((list) => list.map((e) => ({ ...e, f: fold(e.x) })));
+        const words = fold(q).split(/\s+/).filter(Boolean);
+        const phrase = words.join(" ");
+        texts.then((list) => {
+          const hits = list
+            .filter((e) => words.every((w) => e.f.includes(w)))
+            .map((e) => ({ e, score: (e.f.split(phrase).length - 1) * 10 + (fold(e.t).includes(phrase) ? 100 : 0) }))
+            .sort((a, b) => b.score - a.score || a.e.t.localeCompare(b.e.t));
+          if (!hits.length) return;
+          if (!named) summary.textContent = `${hits.length} page${hits.length === 1 ? "" : "s"} mention “${q}”`;
+          const h2 = document.createElement("h2");
+          h2.textContent = `Pages that mention it (${hits.length})`;
+          const ul = document.createElement("ul");
+          ul.className = "results mentions";
+          for (const { e } of hits.slice(0, 100)) {
+            const li = document.createElement("li");
+            const a = document.createElement("a");
+            a.href = e.u;
+            a.textContent = e.t || e.u;
+            const at = Math.max(e.f.indexOf(phrase), 0) || e.f.indexOf(words[0]);
+            const from = Math.max(0, at - 80);
+            const snip = document.createElement("span");
+            snip.className = "detail snippet";
+            const before = e.x.slice(from, at);
+            const mark = document.createElement("mark");
+            mark.textContent = e.x.slice(at, at + (e.f.indexOf(phrase) >= 0 ? phrase.length : words[0].length));
+            const after = e.x.slice(at + mark.textContent.length, at + 160);
+            snip.append((from ? "…" : "") + before, mark, after + "…");
+            li.append(a, snip);
+            ul.append(li);
+          }
+          out.append(h2, ul);
+          if (hits.length > 100) {
+            const more = document.createElement("p");
+            more.className = "hatnote";
+            more.textContent = `The first 100 of ${hits.length} are shown; add a word to narrow them.`;
+            out.append(more);
+          }
+        });
+      }
+      const q = new URLSearchParams(location.search).get("q") || "";
+      input.value = q;
+      const start = () => show(q);
+      if (window.siteSearch) start();
+      else document.addEventListener("DOMContentLoaded", start);
+    })();
+  </script>
+  <footer class="site-footer">
+  A family history. Living people appear by name only.
+  Every parent-child link is labelled <a href="about.html">proven, supported, traditional or open</a>.
+</footer>
+</body>
+</html>

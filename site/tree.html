@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Family chart · Vratsanos Family History</title>
+  <meta name="description" content="Interactive family tree.">
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="style.css?v=48d7a9c6">
+  <script src="assets/theme.js?v=b56a1de9"></script>
+  <link rel="canonical" href="https://vratsanos.example/tree.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Vratsanos Family History">
+  <meta property="og:url" content="https://vratsanos.example/tree.html">
+  <meta property="og:title" content="Family chart">
+  <meta property="og:description" content="Interactive family tree.">
+</head>
+<body>
+  <header class="site-header">
+  <a class="site-name" href="index.html">Vratsanos Family History</a>
+  <nav aria-label="Site">
+    <a href="index.html">Home</a>
+    <a href="people/index.html">People</a>
+    <a href="people/places.html">Places</a>
+    <a href="tree.html" aria-current="page">Chart</a>
+    <a href="people/finds.html">Finds</a>
+    <a href="people/stories.html">Stories</a>
+    <a href="people/open.html">Questions</a>
+    <a href="about.html">About</a>
+  </nav>
+  <form class="site-search" action="search.html" role="search"><input name="q" type="search" placeholder="Search people, places, pages" aria-label="Search the site" data-suggest></form>
+  <button id="theme" class="theme-switch" type="button">Theme: auto</button>
+  <script src="assets/names.js?v=7080d6fb"></script>
+  <script src="assets/suggest.js?v=e6164f8d" data-root=""></script>
+</header>
+  <main data-chart-start="I4">
+    <h1>Family chart</h1>
+    <p id="chart-status">Loading…</p>
+    <div id="chart-pick" class="chart-tools" hidden>
+      <form class="chart-find" role="search">
+        <label for="chart-pick-input">Find a person</label>
+        <input id="chart-pick-input" type="search" placeholder="A name" autocomplete="off">
+        <button id="chart-lucky" type="button">Someone at random</button>
+        <ul id="chart-pick-list" class="chart-hits"></ul>
+      </form>
+    </div>
+    <section id="chart-view" hidden>
+      <div class="chart-tools">
+        <form class="chart-find" role="search">
+          <label for="chart-rel-input">Relationship to</label>
+          <input id="chart-rel-input" type="search" placeholder="Another person" autocomplete="off">
+          <ul id="chart-rel-list" class="chart-hits"></ul>
+        </form>
+      </div>
+      <p id="chart-relation" class="chart-relation" hidden></p>
+      <div class="chart-bar">
+        <p id="chart-who"></p>
+        <button id="chart-out" type="button" aria-label="Zoom out">−</button>
+        <button id="chart-in" type="button" aria-label="Zoom in">+</button>
+        <button id="chart-home" type="button">Fit</button>
+        <button id="chart-all" type="button">Open everything</button>
+      </div>
+      <div id="chart-frame" class="chart-frame">
+        <div id="chart-stage" class="chart-stage"></div>
+        <div id="chart-card" class="chart-card" hidden></div>
+      </div>
+      <p class="chart-key">
+        <span>Parents to the right, children to the left. Click a person for details; double-click to open or close their branch. Drag to move, scroll or pinch to zoom. The address keeps the chart as it is, to share or come back to.</span>
+        <span><svg width="28" height="6"><path d="M0 3H28" stroke="var(--proven-fill)" stroke-width="2"/></svg>proven</span>
+        <span><svg width="28" height="6"><path d="M0 3H28" stroke="var(--supported-fill)" stroke-width="2" stroke-dasharray="7 4"/></svg>supported</span>
+        <span><svg width="28" height="6"><path d="M0 3H28" stroke="var(--traditional-fill)" stroke-width="2" stroke-dasharray="2 4"/></svg>traditional</span>
+        <span><svg width="28" height="6"><path d="M0 3H28" stroke="var(--rule)" stroke-width="2" stroke-dasharray="2 6"/></svg>open</span>
+      </p>
+    </section>
+    <noscript><p>The chart needs JavaScript. Each <a href="people/index.html">person's page</a> shows their family and ancestors.</p></noscript>
+  </main>
+  <footer class="site-footer">
+  A family history. Living people appear by name only.
+  Every parent-child link is labelled <a href="about.html">proven, supported, traditional or open</a>.
+</footer>
+  <script src="assets/tree.js?v=f3ff310a" defer></script>
+</body>
+</html>

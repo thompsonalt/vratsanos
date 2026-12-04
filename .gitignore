@@ -1,0 +1,7 @@
+/site/people/
+/site/search.json
+/site/search-text.json
+/site/sitemap.xml
+/site/robots.txt
+.claude/settings.local.json
+dist/

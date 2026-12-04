@@ -1,0 +1,3967 @@
+0 HEAD
+1 GEDC
+2 VERS 7.0
+1 SCHMA
+2 TAG _CONF https://github.com/thekeenant/gedcheck/blob/main/docs/GEDCOM.md#conf
+2 TAG _ROLE https://github.com/thekeenant/gedcheck/blob/main/docs/GEDCOM.md#role
+2 TAG _KIND https://github.com/thekeenant/gedcheck/blob/main/docs/GEDCOM.md#kind
+1 SOUR GEDCHECK
+2 NAME gedcheck
+1 DATE 3 DEC 2026
+1 NOTE Started by hand on 2 Dec 2026 from what the family knows and the first records found.
+0 @I1@ INDI
+1 OBJE @M96@
+1 OBJE @M54@
+1 OBJE @M84@
+1 OBJE @M97@
+1 NAME Spyros Menas /Vratsanos/
+2 GIVN Spyros Menas
+2 SURN Vratsanos
+1 NAME Σπύρος Μηνάς /Βρατσάνος/
+2 TYPE OTHER
+3 PHRASE Greek
+1 NAME Spyros Minas /Vratsanos/
+2 TYPE AKA
+2 SOUR @SR1@
+3 PAGE manifest 17, line 6
+1 SEX M
+1 BIRT
+2 DATE 10 APR 1920
+2 PLAC Athens, Attica, Greece
+3 MAP
+4 LATI N37.9838
+4 LONG E23.7275
+2 SOUR @SR3@
+3 PAGE birth date
+2 SOUR @SR16@
+3 PAGE editions 1971 to 1992
+3 DATA
+4 TEXT VRATSANOS, SPYROS M, b Athens, Greece, Apr 10, 20; US citizen; m 58
+3 QUAY 2
+2 NOTE American Men & Women of Science gives the place; the Social Security Death Index the date.
+1 IMMI
+2 DATE 30 MAR 1954
+2 PLAC New York, New York, United States
+3 MAP
+4 LATI N40.7128
+4 LONG W74.006
+2 SOUR @SR1@
+3 PAGE manifest 17, line 6
+3 DATA
+4 TEXT VRATSANOS Spyros Minas, V-499485, Greek
+3 QUAY 3
+2 NOTE Sailed from Piraeus on 14 March 1954 on the Nea Hellas, tourist class, with immigrant visa V-499485.
+1 RESI
+2 DATE 1964
+2 PLAC Garden City, Nassau County, New York, United States
+3 MAP
+4 LATI N40.7268
+4 LONG W73.6343
+2 NOTE From the family; no record cited yet.
+1 RESI
+2 DATE FROM 1993 TO 2002
+2 PLAC Syosset, Nassau County, New York, United States
+3 MAP
+4 LATI N40.8262
+4 LONG W73.5021
+2 NOTE From the family; no record cited yet.
+1 DEAT
+2 DATE 6 OCT 2013
+2 SOUR @SR3@
+3 PAGE death date
+1 BURI
+2 PLAC Brookside Cemetery, Englewood, Bergen County, New Jersey, United States
+3 MAP
+4 LATI N40.8929
+4 LONG W73.9726
+2 SOUR @SR4@
+3 PAGE memorial 211120251
+1 RESI
+2 DATE 1961
+2 PLAC Jackson Heights, Queens, New York, United States
+3 MAP
+4 LATI N40.7557
+4 LONG W73.8831
+2 SOUR @SR17@
+3 PAGE Queens voter roll 1961
+3 DATA
+4 TEXT Vratsanos, Nina, 3441 85th st
+1 FAMS @F1@
+1 FAMC @F3@
+2 _CONF supported
+1 SOUR @SR20@
+2 NOTE His doctoral dissertation.
+1 EDUC B.S.
+2 DATE 1950
+2 PLAC Athens, Attica, Greece
+3 MAP
+4 LATI N37.9838
+4 LONG E23.7275
+2 NOTE University of Athens.
+2 SOUR @SR16@
+3 QUAY 2
+1 EDUC M.S.
+2 DATE 1956
+2 PLAC Garden City, Nassau County, New York, United States
+3 MAP
+4 LATI N40.7268
+4 LONG W73.6343
+2 NOTE Adelphi College; master's thesis 1956.
+2 SOUR @SR16@
+3 QUAY 2
+1 EDUC Ph.D. in chemistry
+2 DATE 1961
+2 PLAC Bronx, New York, United States
+3 MAP
+4 LATI N40.8448
+4 LONG W73.8648
+2 NOTE Fordham University; thesis "Behavior of trypsin in organic solvents", signed "Spyros M. Vratsanos".
+2 SOUR @SR20@
+3 QUAY 3
+2 SOUR @SR16@
+3 QUAY 2
+1 OCCU Research biochemist
+2 DATE FROM 1957 TO 1961
+2 NOTE Fordham University, in the laboratory of F. F. Nord; papers in Nature and Archives of Biochemistry and Biophysics, 1958 to 1960.
+2 SOUR @SR37@
+3 QUAY 2
+1 OCCU Assistant Professor of Microbiology
+2 DATE FROM 1965 TO 1974
+2 NOTE Columbia University College of Physicians and Surgeons, in the laboratory of Bernard F. Erlanger, with papers in the Journal of Biological Chemistry, Science (1968) and the Proceedings of the National Academy of Sciences; also Assistant Professor of Oral Biology, 1971 to 1974.
+2 SOUR @SR38@
+3 QUAY 2
+2 SOUR @SR37@
+3 QUAY 2
+1 OCCU Senior Research Scientist in Dentistry
+2 DATE FROM 1981 TO 1986
+2 NOTE Columbia University School of Dental and Oral Surgery, with Irwin D. Mandel, on dental caries and plaque.
+2 SOUR @SR38@
+3 QUAY 2
+2 SOUR @SR37@
+3 QUAY 2
+2 _PRIM Y
+1 EVEN
+2 TYPE Radio broadcast
+2 DATE 3 MAR 1970
+2 PLAC Athens, Attica, Greece
+3 MAP
+4 LATI N37.9838
+4 LONG E23.7275
+2 NOTE Spoke on enzymes with Kostis Meranaios on the Greek National Programme's "Radio Symposium".
+2 SOUR @SR42@
+3 QUAY 3
+2 SOUR @SR43@
+3 QUAY 3
+1 SOUR @SR64@
+2 NOTE A faculty photograph captioned only "Dr. Vratsanos"; very probably him, and the face matches his 1970 photograph.
+2 QUAY 2
+1 EDUC M.S. in chemistry
+2 DATE FROM 1954 TO 1956
+2 PLAC Garden City, Nassau County, New York, United States
+3 MAP
+4 LATI N40.7268
+4 LONG W73.6343
+2 AGNC Adelphi College
+2 SOUR @SR71@
+3 QUAY 3
+1 OCCU Assistant professor of chemistry, Adelphi College
+2 DATE FROM 1960 TO 1963
+2 PLAC Garden City, Nassau County, New York, United States
+3 MAP
+4 LATI N40.7268
+4 LONG W73.6343
+2 NOTE Part-time teacher of general chemistry in 1960, a member of the chemistry department from 1961, assistant professor in 1962.
+2 SOUR @SR71@
+3 QUAY 3
+1 EVEN
+2 TYPE Appointed to the National Council for Scientific Research and Development
+2 DATE 5 AUG 1971
+2 PLAC Athens, Attica, Greece
+3 MAP
+4 LATI N37.9838
+4 LONG E23.7275
+2 NOTE For a three-year term, one of five Greek scientists working in the United States on the council.
+2 SOUR @SR78@
+3 QUAY 3
+1 EVEN
+2 TYPE Lecture to the Union of Greek Chemists
+2 DATE 17 JAN 1973
+2 PLAC Athens, Attica, Greece
+3 MAP
+4 LATI N37.9838
+4 LONG E23.7275
+2 NOTE On the astrophysical and chemical origins of life.
+2 SOUR @SR79@
+3 QUAY 3
+1 SOUR @SR80@
+2 NOTE Listed in 1985 among those who took part in the 1972 summer meeting of Greek scientists from abroad.
+2 QUAY 3
+0 @I2@ INDI
+1 NAME Ourania /Poole/
+2 GIVN Ourania
+2 NICK Nina
+2 SURN Poole
+1 NAME Ουρανία /Παπαγιαννοπούλου/
+2 TYPE OTHER
+3 PHRASE Greek
+2 NOTE Greek form of her birth name, following her father's Greek surname; no Greek record of her has been seen.
+1 NAME Ourania /Poole/
+2 TYPE BIRTH
+2 SOUR @SR7@
+3 PAGE list 19, page 32, line 7
+3 DATA
+4 TEXT POOLE OURANIA 18 F S Naturaliz. through father
+3 QUAY 3
+1 NAME Nina /Vratsanos/
+2 TYPE MARRIED
+1 SEX F
+1 BIRT
+2 DATE 10 MAY 1928
+2 PLAC Samos, Greece
+3 MAP
+4 LATI N37.7548
+4 LONG E26.9778
+2 NOTE Date from the funeral home and public records; Samos from the family, and the 1946 list makes her a US citizen through her father, so born abroad.
+1 IMMI
+2 DATE 1 NOV 1946
+2 PLAC New York, New York, United States
+3 MAP
+4 LATI N40.7128
+4 LONG W74.006
+2 SOUR @SR7@
+3 PAGE list 19, page 32, line 7
+3 QUAY 3
+1 RESI
+2 DATE APR 1950
+2 PLAC Brooklyn, Kings County, New York, United States
+3 MAP
+4 LATI N40.6782
+4 LONG W73.9442
+2 SOUR @SR9@
+3 PAGE ED 24-859, sheet 38
+3 DATA
+4 TEXT Nina, sister, 22, never married, Greece, receptionist, doctor's office
+3 QUAY 3
+1 OCCU Receptionist, doctor's office
+2 DATE 1950
+2 SOUR @SR9@
+3 PAGE ED 24-859, sheet 38
+3 QUAY 3
+1 DEAT
+2 DATE 17 JUL 2019
+2 PLAC Newtown, Bucks County, Pennsylvania, United States
+3 MAP
+4 LATI N40.2293
+4 LONG W74.9368
+2 NOTE Bucks County Register of Wills, estate 2019-02411; A.K. Macagna Funeral Home notice.
+1 BURI
+2 PLAC Brookside Cemetery, Englewood, Bergen County, New Jersey, United States
+3 MAP
+4 LATI N40.8929
+4 LONG W73.9726
+2 NOTE A.K. Macagna Funeral Home notice; funeral at Ascension Greek Orthodox Church, Fairview, New Jersey.
+1 FAMS @F1@
+1 FAMC @F4@
+2 _CONF supported
+1 SOUR @SR7@
+2 NOTE Arrived with her parents, brother and sister.
+1 RESI
+2 DATE 1946
+2 PLAC Brooklyn, Kings County, New York, United States
+3 MAP
+4 LATI N40.6782
+4 LONG W73.9442
+2 NOTE 476 Clinton Avenue, Brooklyn, the family's address on arrival.
+2 SOUR @SR7@
+3 PAGE list 19, page 32, line 7
+3 QUAY 3
+1 RESI
+2 DATE 1950
+2 PLAC Brooklyn, Kings County, New York, United States
+3 MAP
+4 LATI N40.6782
+4 LONG W73.9442
+2 SOUR @SR17@
+3 DATA
+4 TEXT Poole, Nina, 537 Clinton ave
+3 QUAY 2
+1 RESI
+2 DATE 1961
+2 PLAC Jackson Heights, Queens, New York, United States
+3 MAP
+4 LATI N40.7557
+4 LONG W73.8831
+2 NOTE 34-41 85th Street, with Spyros.
+2 SOUR @SR17@
+3 DATA
+4 TEXT Vratsanos, Nina, 3441 85th st
+3 QUAY 2
+1 RESI
+2 DATE FROM 1986 TO 2014
+2 PLAC Syosset, Nassau County, New York, United States
+3 MAP
+4 LATI N40.8262
+4 LONG W73.5021
+2 NOTE From public-records indexes.
+1 RESI
+2 DATE 2019
+2 PLAC Cliffside Park, Bergen County, New Jersey, United States
+3 MAP
+4 LATI N40.8215
+4 LONG W73.9876
+2 NOTE Her home at her death, from the funeral home's notice.
+0 @I3@ INDI
+1 NAME Menas Spyros /Vratsanos/
+1 SEX M
+1 BIRT
+2 DATE 1960
+2 PLAC New York, New York, United States
+3 MAP
+4 LATI N40.7128
+4 LONG W74.006
+2 NOTE From the family.
+1 FAMC @F1@
+2 _CONF proven
+2 NOTE Known to the family at first hand.
+1 FAMS @F2@
+0 @I4@ INDI
+1 NAME Maria /Vratsanos/
+1 SEX F
+1 NOTE From the family: daughter of Menas Spyros Vratsanos (2 Dec 2026).
+1 FAMC @F2@
+2 _CONF proven
+2 NOTE Known to the family at first hand.
+0 @I5@ INDI
+1 NAME Menas S. /Vratsanos/
+2 GIVN Menas S.
+2 SURN Vratsanos
+1 NAME Μηνάς Σ. /Βρατσάνος/
+2 TYPE OTHER
+3 PHRASE Greek
+1 SEX M
+1 NOTE "S." is his father's first initial. His father was probably a Spyridon; two possible men are in the research notes (Spyridon Vratzanos of Kea, aged 49 in 1879, son of Menegos; and Spyridon Th. Vratsanos of Athens, of the Psara family). No record links Menas to either. An older Menas N. Vratsanos (born about 1857, Kea, a distiller) may be a relative.
+1 FAMC @F13@
+2 _CONF supported
+3 _ROLE FATH
+2 NOTE The records give only his father's initial, S.; the surname Vratsanos is taken from Greek custom, not from a record naming the father.
+1 FAMS @F3@
+1 SOUR @SR21@
+2 NOTE May refer to him: no first name is given.
+1 SOUR @SR22@
+2 NOTE May be him: a Menas Vratsanos, ouzo seller, 1934.
+1 SOUR @SR23@
+2 NOTE May be him: a Menas Vratsanos distillery in Athens, 1937.
+1 SOUR @SR24@
+2 NOTE May be him: second notice for the 1937 Kea trip.
+1 RESI
+2 DATE 1930
+2 PLAC Athens, Attica, Greece
+3 MAP
+4 LATI N37.9838
+4 LONG E23.7275
+2 NOTE Sued with others before the Piraeus court for 50,000 drachmas owed since 10 February 1930, apparently on a protested bill.
+2 SOUR @SR46@
+3 DATA
+4 TEXT κατὰ τοῦ Μηνᾶ Σ. Βρατσάνου κατοίκου Ἀθηνῶν
+3 QUAY 3
+1 SOUR @SR56@
+2 NOTE May be him: a Menas Vratsanos was vice-president of the Piraeus and Athens cognac and spirits makers' association in 1928.
+1 SOUR @SR55@
+2 NOTE May be him: a Menas Vratsanos sat on the board of the Organisation of Old Soldiers of Greece (veterans of 1912 to 1922) in 1932.
+1 SOUR @SR76@
+2 NOTE Probably his shop: a 1927 newspaper feature on "the ouzeri of Vratsanos" on Evripidou Street, where the writer Velmos and his friends met behind "the barrels of the honey-sweet drink that only the inspired Vratsanos knows how to make".
+2 QUAY 2
+1 SOUR @SR77@
+2 NOTE Probably him: "the smiling Vratsanos" of the ouzeri, in Velmos's weekly.
+2 QUAY 2
+0 @I6@ INDI
+1 NAME Angeliki /Toufexi/
+2 GIVN Angeliki
+2 SURN Toufexi
+1 NAME Αγγελική /Τουφεξή/
+2 TYPE OTHER
+3 PHRASE Greek
+1 SEX F
+1 DEAT
+2 DATE 20 APR 1926
+2 PLAC Athens, Attica, Greece
+3 MAP
+4 LATI N37.9838
+4 LONG E23.7275
+2 SOUR @SR5@
+3 PAGE p. 4
+3 QUAY 3
+1 BURI
+2 DATE 21 APR 1926
+2 PLAC Athens, Attica, Greece
+3 MAP
+4 LATI N37.9838
+4 LONG E23.7275
+2 SOUR @SR5@
+3 PAGE p. 4
+3 QUAY 3
+2 NOTE Funeral at the Chrysospiliotissa church, Aiolou Street; 40-day memorial at Panagia Chrysokastriotissa, Plaka.
+1 NOTE Her notice names her brothers Ioannis, Konstantinos and Panagiotis Toufexis and her sisters Maria Palamidou, Zinovia Kotsali and Styliani Portaritou. Her family may be the Toufexis family of Klima, Skopelos (a possibility only).
+1 FAMS @F3@
+1 SOUR @SR19@
+2 NOTE Her 40-day memorial service.
+1 SOUR @SR31@
+2 NOTE Toufexis men of Klima, Skopelos; her family may be from there.
+1 SOUR @SR32@
+2 NOTE A Skopelos-born man who may be her brother.
+1 SOUR @SR33@
+2 NOTE The Portaritis men of Glossa; her sister married a Portaritis.
+1 SOUR @SR34@
+2 NOTE A Skopelos-born man who may be her brother.
+1 BIRT
+2 DATE ABT 1898
+2 NOTE From her age at death, 28 (the last digit is worn; possibly 26).
+2 SOUR @SR5@
+3 QUAY 2
+1 FAMC @F6@
+2 _CONF supported
+0 @I7@ INDI
+1 NAME Fani /Vratsanou/
+1 NAME Φανή /Βρατσάνου/
+2 TYPE OTHER
+3 PHRASE Greek
+1 SEX F
+1 BIRT
+2 DATE BEF 1926
+2 NOTE Named as a child in the April 1926 funeral notice.
+1 FAMC @F3@
+2 _CONF proven
+0 @I8@ INDI
+1 NAME Vasiliki /Vratsanou/
+1 NAME Βασιλική /Βρατσάνου/
+2 TYPE OTHER
+3 PHRASE Greek
+1 SEX F
+1 BIRT
+2 DATE BEF 1926
+2 NOTE Named as a child in the April 1926 funeral notice.
+1 FAMC @F3@
+2 _CONF proven
+0 @I9@ INDI
+1 NAME Ourania /Vratsanou/
+1 NAME Ουρανία /Βρατσάνου/
+2 TYPE OTHER
+3 PHRASE Greek
+1 SEX F
+1 BIRT
+2 DATE BEF 1926
+2 NOTE Named as a child in the April 1926 funeral notice.
+1 FAMC @F3@
+2 _CONF proven
+1 NOTE Named with her sisters Fani and Vasiliki and her brother Spyros in her mother's funeral notice of 21 April 1926 (child of Menas S. Vratsanos and Angeliki Toufexi). No other record of her has been found.
+0 @I10@ INDI
+1 NAME George /Poole/
+2 GIVN George
+2 SURN Poole
+1 NAME Γεώργιος /Παπαγιαννόπουλος/
+2 TYPE OTHER
+3 PHRASE Greek
+1 NAME Georgios /Papagiannopoulos/
+2 TYPE BIRTH
+2 SOUR @SR8@
+3 PAGE application 118857
+3 QUAY 3
+1 NAME George Xenophon /Gianopoulos/
+2 TYPE AKA
+2 SOUR @SR12@
+3 PAGE 1911, p. 258
+3 QUAY 3
+1 SEX M
+1 BIRT
+2 DATE 26 AUG 1886
+2 PLAC Karlovasi, Samos, Greece
+3 MAP
+4 LATI N37.792
+4 LONG E26.705
+2 SOUR @SR8@
+3 PAGE application 118857
+3 DATA
+4 TEXT I was born at Samos Carlovasse of Greece on 26 August 1886
+3 QUAY 3
+1 EVEN
+2 TYPE Military service
+2 DATE FROM 14 APR 1911 TO 8 SEP 1919
+2 PLAC United States
+2 SOUR @SR12@
+3 PAGE 1911, p. 258
+3 DATA
+4 TEXT Gianopoulos, George X. Samos Carlovassi, Turkey, 25 7/12, waiter, 11 Inf. E
+3 QUAY 3
+2 SOUR @SR11@
+3 DATA
+4 TEXT Sgt Co E 11 Inf, Carlavasi Samos Greece, Sn 1 859 337, Born 8-26-86, Enl 4/14/14, Dis 9/8/19
+3 QUAY 2
+1 NATU
+2 DATE 10 JUN 1918
+2 PLAC Columbia, Richland County, South Carolina, United States
+3 MAP
+4 LATI N34.0007
+4 LONG W81.0348
+2 SOUR @SR8@
+3 PAGE application 118857
+3 QUAY 3
+1 IMMI
+2 DATE 1 NOV 1946
+2 PLAC New York, New York, United States
+3 MAP
+4 LATI N40.7128
+4 LONG W74.006
+2 SOUR @SR7@
+3 PAGE list 19, page 32, line 4
+3 QUAY 3
+1 DEAT
+2 DATE 22 JUN 1950
+2 SOUR @SR95@
+3 QUAY 2
+2 SOUR @SR14@
+3 PAGE memorial 82675726
+1 BURI
+2 PLAC Long Island National Cemetery, East Farmingdale, Suffolk County, New York, United States
+3 MAP
+4 LATI N40.7518
+4 LONG W73.4215
+2 NOTE Section H, site 11564.
+2 SOUR @SR95@
+3 QUAY 2
+2 SOUR @SR14@
+3 PAGE memorial 82675726
+3 DATA
+4 TEXT GEORGE POOLE / NEW YORK / SFC QMC / WORLD WAR I / AUGUST 26 1886 / JUNE 22 1950
+1 FAMC @F5@
+2 _CONF proven
+3 _ROLE FATH
+2 _CONF supported
+3 _ROLE MOTH
+1 FAMS @F4@
+1 SOUR @SR9@
+2 NOTE Head of household, 1950.
+1 RESI
+2 DATE APR 1950
+2 PLAC Brooklyn, Kings County, New York, United States
+3 MAP
+4 LATI N40.6782
+4 LONG W73.9442
+2 NOTE Clinton Avenue between Fulton Street and Atlantic Avenue; listed as head, 64, not working.
+2 SOUR @SR9@
+3 PAGE ED 24-859, sheet 38
+3 QUAY 3
+1 OCCU Waiter
+2 DATE 1911
+2 SOUR @SR12@
+3 QUAY 3
+1 IMMI
+2 DATE 4 APR 1911
+2 PLAC New York, New York, United States
+3 MAP
+4 LATI N40.7128
+4 LONG W74.006
+2 NOTE On the S.S. Verdi from Buenos Aires (sailed 8 March 1911): "Jorge Pappagiannopoula", 25, single, waiter, last living in Buenos Aires, born at Samos, had been in the US before (Philadelphia), going to a friend at 245 South Sixth Street, Philadelphia.
+2 SOUR @SR68@
+3 DATA
+4 TEXT Pappagiannopoula Jorge, 25, m, s, Waiter, Greek, Arg. Rep., Buenos Aires, none, Pa Phila [...] yes, Phila [...] Greece, Samos
+3 QUAY 3
+1 EVEN
+2 TYPE Sailed from Argentina
+2 DATE 8 MAR 1911
+2 PLAC Buenos Aires, Argentina
+3 MAP
+4 LATI S34.6037
+4 LONG W58.3816
+2 SOUR @SR68@
+3 QUAY 3
+2 NOTE Sailed from Buenos Aires, Argentina. No record says why he was there. He had last been home on Samos about 1909, and Argentina was then one of the main destinations for emigrants from Greece and Italy, so he probably went there for work and then moved on to the United States. Argentina's arrival lists for 1909 to 1911 would show when he came.
+2 SOUR @SR8@
+3 PAGE application 118857
+3 QUAY 3
+1 DSCR Dark eyes, dark hair, 5 feet 9 3/4 inches
+2 DATE 1911
+2 SOUR @SR12@
+3 QUAY 3
+1 IMMI
+2 DATE 25 MAY 1906
+2 PLAC New York, New York, United States
+3 MAP
+4 LATI N40.7128
+4 LONG W74.006
+2 NOTE Very likely him: Georg Papajanopoulos, 20, single, of Samos, from Naples on the S.S. Republic, going to his uncle Jean Cambousakos (the ending is hard to read) at 1014 Hopper Street, Philadelphia. No other man of this name from Samos arrived at Ellis Island in 1900 to 1911, and in 1911 George said he had been in the US before, in Philadelphia.
+2 SOUR @SR35@
+3 PAGE page 66, line 26
+3 DATA
+4 TEXT Papajanopoulos Georg, 20, Turkey, Greek, Samos, Phila Pa, uncle Jean Cambou[...], 1014 Hopper St Phila
+3 QUAY 2
+1 OBJE @M42@
+2 _PRIM Y
+1 OBJE @M45@
+1 EVEN
+2 TYPE Witness to a naturalization
+2 DATE 16 NOV 1949
+2 PLAC Brooklyn, Kings County, New York, United States
+3 MAP
+4 LATI N40.6782
+4 LONG W73.9442
+2 NOTE With John A. Paneris he swore to the good character of Smaragda Paneris, John's wife, whom he had known since 1 November 1947; he gave himself as retired, of 537 Clinton Avenue, Brooklyn.
+2 SOUR @SR93@
+3 QUAY 3
+
+0 @I11@ INDI
+1 NAME Mary /Poole/
+2 GIVN Mary
+2 SURN Poole
+1 NAME Marougdi /Poole/
+2 TYPE AKA
+2 SOUR @SR7@
+3 PAGE list 19, page 32, line 5
+3 QUAY 3
+1 SEX F
+1 BIRT
+2 DATE 15 AUG 1893
+2 SOUR @SR95@
+3 QUAY 2
+2 SOUR @SR14@
+3 PAGE Mary Poole, memorial 2788059
+1 DEAT
+2 DATE 28 OCT 1957
+2 SOUR @SR51@
+3 QUAY 3
+2 SOUR @SR14@
+3 PAGE Mary Poole, memorial 2788059
+1 BURI
+2 PLAC Long Island National Cemetery, East Farmingdale, Suffolk County, New York, United States
+3 MAP
+4 LATI N40.7518
+4 LONG W73.4215
+2 NOTE Section H, site 11564, with her husband.
+2 SOUR @SR95@
+3 QUAY 2
+1 NOTE Her funeral notice of 29 October 1957 names her brother Ioannis Paneri, so she was very probably born Maria Paneri. Her 1957 New York death certificate would confirm it and name her parents.
+1 FAMS @F4@
+1 SOUR @SR9@
+2 NOTE Wife in the 1950 household.
+1 IMMI
+2 DATE 1 NOV 1946
+2 PLAC New York, New York, United States
+3 MAP
+4 LATI N40.7128
+4 LONG W74.006
+2 NOTE Arrived from Piraeus on the Vulcania.
+2 SOUR @SR7@
+3 PAGE list 19, page 32, line 5
+3 QUAY 3
+1 RESI
+2 DATE APR 1950
+2 PLAC Brooklyn, Kings County, New York, United States
+3 MAP
+4 LATI N40.6782
+4 LONG W73.9442
+2 NOTE Clinton Avenue between Fulton Street and Atlantic Avenue; listed as wife, 56.
+2 SOUR @SR9@
+3 PAGE ED 24-859, sheet 38
+3 QUAY 3
+1 NAME Smaragdi //
+2 TYPE AKA
+2 NOTE "Marougdi" on the 1946 list may stand for Smaragdi; a guess, not a record.
+1 NAME Μαρία Γ. /Παπαγιαννοπούλου/
+2 TYPE OTHER
+3 PHRASE Greek
+2 SOUR @SR51@
+3 QUAY 3
+1 NAME Maria /Paneri/
+2 TYPE BIRTH
+2 NOTE Very probably her birth name: her funeral notice names her brother Ioannis (Giangos) Paneris, son of Antonios, of Neo Karlovasi.
+2 SOUR @SR51@
+3 QUAY 2
+1 EVEN
+2 TYPE Funeral
+2 DATE 30 OCT 1957
+2 PLAC Brooklyn, Kings County, New York, United States
+3 MAP
+4 LATI N40.6782
+4 LONG W73.9442
+2 NOTE From the Constantinides funeral home, 186 South Oxford Street; service at the church of Saints Constantine and Helen, 64 Schermerhorn Street.
+2 SOUR @SR51@
+3 QUAY 3
+1 FAMC @F8@
+2 _CONF supported
+0 @I12@ INDI
+1 NAME Xenophon /Poole/
+2 GIVN Xenophon
+2 NICK Fonda
+2 SURN Poole
+1 NAME Ξενοφών /Παπαγιαννόπουλος/
+2 TYPE OTHER
+3 PHRASE Greek
+2 NOTE Greek form of his name; Fonda is from Φώντας, the pet form of Ξενοφών.
+1 NAME Fonda G. /Poole/
+2 TYPE AKA
+2 SOUR @SR15@
+3 QUAY 2
+1 SEX M
+1 BIRT
+2 DATE 6 NOV 1925
+2 PLAC Karlovasi, Samos, Greece
+3 MAP
+4 LATI N37.792
+4 LONG E26.705
+2 SOUR @SR10@
+3 DATA
+4 TEXT Date of birth 11-6-25, Place of birth Samos Greece, George Poole (Father)
+3 QUAY 3
+2 SOUR @SR15@
+3 DATA
+4 TEXT born in Karlovasi, Salmos, Greece
+1 DEAT
+2 DATE 13 OCT 2023
+2 PLAC St. Petersburg, Pinellas County, Florida, United States
+3 MAP
+4 LATI N27.7676
+4 LONG W82.6403
+2 SOUR @SR15@
+3 QUAY 2
+1 FAMC @F4@
+2 _CONF proven
+3 _ROLE FATH
+2 _CONF supported
+3 _ROLE MOTH
+1 SOUR @SR9@
+2 NOTE In the 1950 household.
+1 IMMI
+2 DATE 1 NOV 1946
+2 PLAC New York, New York, United States
+3 MAP
+4 LATI N40.7128
+4 LONG W74.006
+2 NOTE Arrived from Piraeus on the Vulcania.
+2 SOUR @SR7@
+3 PAGE list 19, page 32, line 6
+3 QUAY 3
+1 RESI
+2 DATE APR 1950
+2 PLAC Brooklyn, Kings County, New York, United States
+3 MAP
+4 LATI N40.6782
+4 LONG W73.9442
+2 NOTE Clinton Avenue between Fulton Street and Atlantic Avenue; listed as head, 25, sales clerk, retail florist.
+2 SOUR @SR9@
+3 PAGE ED 24-859, sheet 38
+3 QUAY 3
+1 OCCU Sales clerk, retail florist
+2 DATE 1950
+2 SOUR @SR9@
+3 QUAY 3
+1 BURI
+2 PLAC Memorial Park Cemetery, St. Petersburg, Pinellas County, Florida, United States
+3 MAP
+4 LATI N27.7856
+4 LONG W82.6797
+2 NOTE Funeral at St. Stefanos Greek Orthodox Church.
+2 SOUR @SR15@
+3 QUAY 2
+1 EVEN
+2 TYPE Marriage licence
+2 DATE 1955
+2 PLAC Brooklyn, Kings County, New York, United States
+3 MAP
+4 LATI N40.6782
+4 LONG W73.9442
+2 NOTE Licence no. 8799.
+2 SOUR @SR74@
+3 QUAY 2
+0 @I13@ INDI
+1 NAME Polyxeni /Poole/
+1 NAME Πολυξένη /Παπαγιαννοπούλου/
+2 TYPE OTHER
+3 PHRASE Greek
+2 NOTE Greek form of her name; no Greek record of her has been seen.
+1 SEX F
+1 BIRT
+2 DATE ABT 1921
+2 SOUR @SR7@
+3 PAGE list 19, page 32, line 8
+3 DATA
+4 TEXT POOLE POLYXENI 25 F S Naturaliz. through father
+3 QUAY 3
+1 FAMC @F4@
+2 _CONF supported
+1 IMMI
+2 DATE 1 NOV 1946
+2 PLAC New York, New York, United States
+3 MAP
+4 LATI N40.7128
+4 LONG W74.006
+2 NOTE Arrived from Piraeus on the Vulcania.
+2 SOUR @SR7@
+3 PAGE list 19, page 32, line 8
+3 QUAY 3
+1 EDUC Commercial school
+2 DATE 1936
+2 PLAC Neo Karlovasi, Samos, Greece
+3 MAP
+4 LATI N37.792
+4 LONG E26.705
+2 NOTE Probably her: a "Polyx. Papagiannopoulou" led the Greek dances at the Public Commercial School's display in May 1936.
+2 SOUR @SR49@
+3 QUAY 1
+1 EDUC Primary school
+2 DATE 1932
+2 PLAC Neo Karlovasi, Samos, Greece
+3 MAP
+4 LATI N37.792
+4 LONG E26.705
+2 NOTE Probably her: "the little pupil Polyxeni Papagiannopoulou" played the lead in the school play at the First Primary School of Neo Karlovasi.
+2 SOUR @SR50@
+3 QUAY 1
+1 NAME Polyxeni /Dimitriadi/
+2 TYPE MARRIED
+2 SOUR @SR51@
+3 QUAY 3
+1 EVEN
+2 TYPE Marriage licence
+2 DATE 23 SEP 1947
+2 PLAC Manhattan, New York, New York, United States
+3 MAP
+4 LATI N40.7831
+4 LONG W73.9712
+2 NOTE "Polly Poole" and "Jack Demetriades", licence 31187. Her husband appears as Ioakeim Dimitriadis in her mother's 1957 funeral notice; he was born at Constantinople on 27 April 1911 and naturalised at Brooklyn on 15 May 1936, according to the naturalization index.
+2 SOUR @SR81@
+3 DATA
+4 TEXT Poole | Polly | G | 45 | 31187 | Sept. 23 1947 / Demetriades | Jack | B | 45 | 31187 | Sept. 23 1947
+3 QUAY 3
+1 EDUC Commercial school, second year
+2 DATE JUN 1936
+2 PLAC Neo Karlovasi, Samos, Greece
+3 MAP
+4 LATI N37.792
+4 LONG E26.705
+2 NOTE Very probably her: "Papagiannopoulou G. Polyxeni" (father's initial G.) passed the second year, third of sixteen.
+2 SOUR @SR82@
+3 DATA
+4 TEXT 3) Παπαγιαννοπούλου Γ. Πολυξένη
+3 QUAY 2
+1 RESI
+2 DATE 10 APR 1950
+2 PLAC Astoria, Queens, New York, United States
+3 MAP
+4 LATI N40.7644
+4 LONG W73.9235
+2 NOTE 3513 Ditmars Boulevard: "Polly", 28, born in Greece, a packer in a candy factory, wife of Jack Demetrides, 38, born in Turkey, an electrician with a railroad company.
+2 SOUR @SR83@
+3 QUAY 3
+1 OCCU Packer, candy factory
+2 DATE 1950
+2 SOUR @SR83@
+3 QUAY 3
+1 DEAT
+2 DATE 1972
+2 PLAC East Haven, New Haven County, Connecticut, United States
+3 MAP
+4 LATI N41.2762
+4 LONG W72.8684
+2 NOTE Probably her: "Polly Demetriades", aged 51, married, husband Jack.
+2 SOUR @SR87@
+0 @I14@ INDI
+1 NAME Xenophon /Papagiannopoulos/
+2 GIVN Xenophon
+2 SURN Papagiannopoulos
+1 NAME Ξενοφών /Παπαγιαννόπουλος/
+2 TYPE OTHER
+3 PHRASE Greek
+1 SEX M
+1 BIRT
+2 PLAC Samos, Greece
+3 MAP
+4 LATI N37.7548
+4 LONG E26.9778
+2 SOUR @SR8@
+3 PAGE application 118857
+3 DATA
+4 TEXT my father, Xenofon Pabayianopoulos, was born in Samos Greece and is now residing at dead since 1901
+3 QUAY 3
+1 DEAT
+2 DATE 1901
+2 SOUR @SR8@
+3 PAGE application 118857
+3 QUAY 3
+1 FAMS @F5@
+1 NAME Xenophon /Papayanopoulos/
+2 TYPE AKA
+2 SOUR @SR13@
+3 QUAY 2
+1 EVEN
+2 TYPE Land held by his heirs
+2 DATE 1934
+2 PLAC Neo Karlovasi, Samos, Greece
+3 MAP
+4 LATI N37.792
+4 LONG E26.705
+2 NOTE At Xirokampos, Neo Karlovasi: "the heirs of Xenophon Papagiannopoulos" owned land next to a field sold at auction. Very probably his heirs; the notice gives no other detail.
+2 SOUR @SR48@
+3 QUAY 2
+1 PROP Vineyard at Neo Karlovasi harbour
+2 DATE 1 AUG 1901
+2 PLAC Neo Karlovasi, Samos, Greece
+3 MAP
+4 LATI N37.792
+4 LONG E26.705
+2 NOTE Very probably him: part of "the vineyard (destroyed by phylloxera) of Xenophon P[apa]giannopoulos", 225 square metres valued at 450 piastres, was taken for a new road by decree of the Prince of Samos.
+2 SOUR @SR72@
+3 DATA
+4 TEXT Ἑνὸς τεμαχίου ἐκ τοῦ ἀμπελίου (κατεστραμμένου ὑπὸ τῆς φυλλοξήρας) τοῦ Ξενοφῶντος Π΄΄ Γιαννοπούλου, ἐκτάσεως μέτρων τετραγωνικῶν 225, ἐκτιμηθέντος ἀντὶ γρ. 450.
+3 QUAY 2
+0 @I15@ INDI
+1 NAME Ourania //
+2 SOUR @SR13@
+3 QUAY 2
+1 NAME Ουρανία //
+2 TYPE OTHER
+3 PHRASE Greek
+1 NAME Ourania /Fourfoaki/
+2 TYPE AKA
+2 NOTE The surname as indexed. Probably Fourfouki (Φουρφούκη), a Karlovasi surname: a Vassiliki Fourfouki, teacher, born at Karlovasi in 1879, and a Petros Fourfoukis of Karlovasi came to New York in 1912 and 1922. No record yet names Ourania as one of that family.
+2 SOUR @SR13@
+3 QUAY 1
+1 SEX F
+1 NOTE Her surname is indexed as "Fourfoaki" in her son's Social Security record, probably for Fourfouki (Φουρφούκη), a Karlovasi family; the 1946 application itself would show it.
+1 FAMS @F5@
+1 NOTE Named as George's mother in his 1919 passport letter ("my mother widow") and in the index to his 1946 Social Security application. Her granddaughter Nina (Ourania) was named after her.
+0 @I16@ INDI
+1 NAME Menas N. /Vratsanos/
+1 NAME Μηνάς Ν. /Βρατσάνος/
+2 TYPE OTHER
+3 PHRASE Greek
+1 SEX M
+1 BIRT
+2 DATE ABT 1857
+2 PLAC Kea, Cyclades, Greece
+3 MAP
+4 LATI N37.665
+4 LONG E24.33
+2 SOUR @SR18@
+3 PAGE record 12563
+3 DATA
+4 TEXT Βρατσάνος Μηνάς, Ν., 22, Εμποροϋπάλληλος, Κέα, 1879
+3 QUAY 2
+1 OCCU Distiller
+2 NOTE Syros 1889, Tinos 1893, and a spirits factory in Piraeus (newspaper items in the research notes).
+1 OCCU Spirits maker
+2 DATE 1904
+2 PLAC Athens, Attica, Greece
+3 MAP
+4 LATI N37.9838
+4 LONG E23.7275
+2 NOTE A spirits factory and office on Sofokleous Street and a shop at Athinas and Armodiou streets.
+2 SOUR @SR112@
+2 SOUR @SR111@
+2 SOUR @SR110@
+1 NOTE Not connected to the tree. Not Spyros's father (his father's initial was N., not S.). Possibly a relative of Menas S. Vratsanos: same rare name, same trade, both tied to Kea. Married Evdokia Aivalioti at Chalkida in 1884.
+1 SOUR @SR26@
+2 NOTE His marriage at Chalkida, 1884.
+1 SOUR @SR27@
+2 NOTE Distiller from Kea on Tinos, 1893.
+1 SOUR @SR28@
+2 NOTE Speaks for the distillers of Syros, 1889.
+1 SOUR @SR29@
+2 NOTE Engagement of his daughter Marika, 1906.
+1 SOUR @SR30@
+2 NOTE His bankruptcy, 1910 (probably his: the notice gives no initial).
+1 OCCU Churchwarden of Agios Spyridon, Piraeus
+2 DATE 1907
+2 SOUR @SR57@
+3 QUAY 2
+1 RESI
+2 DATE 1878
+2 PLAC Piraeus, Attica, Greece
+3 MAP
+4 LATI N37.942
+4 LONG E23.6465
+2 NOTE On Kea's 1878 labour list as Minas Bratzanos, son of N., 21, a servant (clerk), living in Piraeus.
+2 SOUR @SR75@
+3 DATA
+4 TEXT Μηνάς Βρατζάνος, Ν., 21, Υπηρέτης, Πειραιεύς
+3 QUAY 2
+1 DEAT
+2 DATE BEF 23 DEC 1914
+2 PLAC Saint Petersburg, Russia
+3 MAP
+4 LATI N59.9343
+4 LONG E30.3351
+2 NOTE Died suddenly at St Petersburg, where he had lived for two years on business. The notice is dated 23 December 1914 by the old (Julian) calendar, 5 January 1915 by the new.
+2 SOUR @SR102@
+3 QUAY 3
+0 @I17@ INDI
+1 NAME Spyridon /Vratzanos/
+1 NAME Σπυρίδων /Βρατζάνος/
+2 TYPE OTHER
+3 PHRASE Greek
+1 SEX M
+1 BIRT
+2 DATE ABT 1830
+2 PLAC Kea, Cyclades, Greece
+3 MAP
+4 LATI N37.665
+4 LONG E24.33
+2 SOUR @SR18@
+3 PAGE record 12556
+3 DATA
+4 TEXT Βρατζάνος Σπυρίδων, Μενέγος, 49, Μεταπράτης, Κέα, 1879
+3 QUAY 2
+1 NOTE Not connected to the tree. One of two men who may be Menas S. Vratsanos's father (son of "Menegos"; a retailer on Kea in 1879). No record links them.
+1 FAMC @F7@
+2 _CONF open
+1 OCCU Municipal councillor
+2 DATE 1883
+2 PLAC Kea, Cyclades, Greece
+3 MAP
+4 LATI N37.665
+4 LONG E24.33
+2 NOTE Probably him: "Spyr. Vratsanos" signed as a councillor of Kea; no other Spyridon Vratsanos is known on Kea then.
+2 SOUR @SR53@
+3 DATA
+4 TEXT Σπυρ. Βρατσάνος
+3 QUAY 2
+1 OCCU Retailer
+2 DATE 1878
+2 PLAC Kea, Cyclades, Greece
+3 MAP
+4 LATI N37.665
+4 LONG E24.33
+2 NOTE On Kea's 1878 labour list as Spyridon Bratzanos, 44, retailer, living on Kea.
+2 SOUR @SR75@
+3 DATA
+4 TEXT Σπυρίδων Βρατζάνος, 44, Μεταπράτης, Κέα
+3 QUAY 2
+0 @I18@ INDI
+1 NAME Spyridon Th. /Vratsanos/
+1 NAME Σπυρίδων Θ. /Βρατσάνος/
+2 TYPE OTHER
+3 PHRASE Greek
+1 SEX M
+1 BIRT
+2 DATE BEF 1880
+2 NOTE A ministry clerk from 1896.
+1 NOTE Not connected to the tree. One of two men who may be Menas S. Vratsanos's father: son of Themistoklis N. Vratsanos of the Psara family, a Finance Ministry clerk in Athens 1896 to 1904. No record links them.
+1 SOUR @SR25@
+2 NOTE Names him as a son of Themistoklis N. Vratsanos.
+1 RESI
+2 DATE JUL 1916
+2 PLAC Athens, Attica, Greece
+3 MAP
+4 LATI N37.9838
+4 LONG E23.7275
+2 NOTE Alive and named among his mother Erato's children at her death.
+2 SOUR @SR47@
+3 QUAY 3
+0 @I19@ INDI
+1 NAME Menegos /Bratzanos/
+2 GIVN Menegos
+2 SURN Bratzanos
+1 NAME Μενέγος /Μπρατζάνος/
+2 TYPE OTHER
+3 PHRASE Greek
+1 SEX M
+1 BIRT
+2 DATE BEF 1810
+2 NOTE An adult signer in 1830.
+1 RESI
+2 DATE 25 JUN 1830
+2 PLAC Kea, Cyclades, Greece
+3 MAP
+4 LATI N37.665
+4 LONG E24.33
+2 SOUR @SR36@
+3 PAGE p. 381
+3 DATA
+4 TEXT Μέν. Μπρατζάνος
+3 QUAY 2
+2 NOTE One of about 200 inhabitants of Kea who signed the island's address to Governor Kapodistrias.
+1 NOTE "Μέν." is probably Menegos. He may be the father of Spyridon Vratzanos, son of Menegos, born on Kea about 1830 (an open link); no record joins them.
+1 FAMS @F7@
+0 @I20@ INDI
+1 NAME Konstantinos /Toufexis/
+1 NAME Κωνσταντίνος /Τουφεξής/
+2 TYPE OTHER
+3 PHRASE Greek
+1 SEX M
+1 BIRT
+2 DATE ABT 1854
+2 NOTE From his age, 60, on the 1914 Klima voter list.
+2 SOUR @SR31@
+3 QUAY 2
+1 RESI
+2 DATE 1914
+2 PLAC Klima, Skopelos, Greece
+3 MAP
+4 LATI N39.1606
+4 LONG E23.6386
+2 SOUR @SR31@
+3 QUAY 3
+1 NOTE The 1914 Klima voter list gives his father's name as Ioannis, by a ditto mark under the name Ioannis in the line above.
+2 SOUR @SR31@
+3 QUAY 2
+1 OCCU Seaman
+2 DATE 1914
+2 SOUR @SR31@
+3 QUAY 3
+1 NOTE Probably Angeliki Toufexi's father (a supported link, not proven): his sons Ioannis, Konstantinos and Panagiotis have the same names as the three brothers in her 1926 funeral notice. No record names her as his daughter.
+1 FAMS @F6@
+0 @I21@ INDI
+1 NAME Panagiotis /Toufexis/
+1 NAME Peter /Constantine/
+2 TYPE AKA
+2 SOUR @SR34@
+3 QUAY 3
+1 NAME Παναγιώτης /Τουφεξής/
+2 TYPE OTHER
+3 PHRASE Greek
+1 SEX M
+1 BIRT
+2 DATE 1884
+2 PLAC Glossa, Skopelos, Greece
+3 MAP
+4 LATI N39.1683
+4 LONG E23.6175
+2 SOUR @SR34@
+3 QUAY 3
+1 RESI
+2 DATE 1938
+2 PLAC Greenville, Washington County, Mississippi, United States
+3 MAP
+4 LATI N33.4101
+4 LONG W91.0618
+2 NOTE 806 Nelson Street; owner of a café in 1950.
+2 SOUR @SR39@
+3 QUAY 3
+1 NOTE In America he used the name Peter Constantine, from his father's first name; his brother Antonios wrote him as Peter Toufexis in 1938.
+1 RESI
+2 DATE 12 SEP 1918
+2 PLAC Pensacola, Escambia County, Florida, United States
+3 MAP
+4 LATI N30.4213
+4 LONG W87.2169
+2 NOTE 201 North Alcaniz Street; a grocer.
+2 SOUR @SR106@
+3 QUAY 2
+1 RESI
+2 DATE 1935
+2 PLAC Pensacola, Escambia County, Florida, United States
+3 MAP
+4 LATI N30.4213
+4 LONG W87.2169
+2 NOTE 322 South De Villiers Street; a storekeeper, married.
+2 SOUR @SR107@
+3 QUAY 2
+1 FAMC @F6@
+2 _CONF proven
+3 _ROLE FATH
+1 OBJE @M49@
+2 _PRIM Y
+1 OBJE @M51@
+1 RESI
+2 DATE 1919
+2 PLAC Pensacola, Escambia County, Florida, United States
+3 MAP
+4 LATI N30.4213
+4 LONG W87.2169
+2 NOTE Corner of Gregory and Alcaniz Streets.
+2 SOUR @SR34@
+3 QUAY 3
+1 DSCR 5 feet 5 1/2 inches, brown eyes, black hair, dark complexion
+2 DATE 1919
+2 SOUR @SR34@
+3 QUAY 3
+1 RESI
+2 DATE 1923
+2 PLAC Greenwood, Leflore County, Mississippi, United States
+3 MAP
+4 LATI N33.5162
+4 LONG W90.1795
+2 NOTE 423 Johnson Street.
+2 SOUR @SR32@
+3 QUAY 3
+1 RESI
+2 DATE APR 1950
+2 PLAC Greenville, Washington County, Mississippi, United States
+3 MAP
+4 LATI N33.4101
+4 LONG W91.0618
+2 NOTE Probably him: "Pete Constantine", 67, born in Greece, owner of a cafe, at 424 East Inez Street, with his wife Alma, 39, born in Mississippi. The age fits his 1923 passport application (born 1884) and the 1914 Klima voter list (31), though not every later record agrees.
+2 SOUR @SR60@
+3 QUAY 1
+0 @I22@ INDI
+1 NAME Antonios /Toufexis/
+1 NAME Αντώνιος /Τουφεξής/
+2 TYPE OTHER
+3 PHRASE Greek
+1 SEX M
+1 BIRT
+2 DATE ABT 1888
+2 PLAC Klima, Skopelos, Greece
+3 MAP
+4 LATI N39.1606
+4 LONG E23.6386
+2 SOUR @SR39@
+3 QUAY 2
+1 IMMI
+2 DATE 24 JUN 1938
+2 PLAC New York, New York, United States
+3 MAP
+4 LATI N40.7128
+4 LONG W74.006
+2 NOTE Back to Greenville, Mississippi, where he had lived from 1919 to 1937; his wife Marigo stayed at Glossa.
+2 SOUR @SR39@
+3 QUAY 3
+1 OCCU Keeper of a cafe
+2 DATE 1940
+2 PLAC Greenville, Washington County, Mississippi, United States
+3 MAP
+4 LATI N33.4101
+4 LONG W91.0618
+2 NOTE He ran his own cafe and had lived in the same place in 1935.
+2 SOUR @SR101@
+3 QUAY 3
+1 RESI
+2 DATE 1940
+2 PLAC Greenville, Washington County, Mississippi, United States
+3 MAP
+4 LATI N33.4101
+4 LONG W91.0618
+2 NOTE Written "Tony Tofexis", 54.
+2 SOUR @SR101@
+3 QUAY 2
+1 FAMC @F6@
+2 _CONF supported
+3 _ROLE FATH
+1 IMMI
+2 DATE 22 FEB 1920
+2 PLAC New York, New York, United States
+3 MAP
+4 LATI N40.7128
+4 LONG W74.006
+2 NOTE From Piraeus on the Megali Hellas, a married labourer of 35, going to Pensacola, Florida, to a cousin, Const. Constandakis; his wife Marigo stayed on Skopelos.
+2 SOUR @SR44@
+3 DATA
+4 TEXT his wife Marigo, Scopelos
+3 QUAY 3
+1 RESI
+2 DATE 1940
+2 PLAC Greenville, Washington County, Mississippi, United States
+3 MAP
+4 LATI N33.4101
+4 LONG W91.0618
+2 NOTE As Tony Tofexis, 54, married, head of a household with two other Greek men; he had lived there in 1935 too.
+2 SOUR @SR45@
+3 QUAY 2
+1 IMMI
+2 DATE JUL 1940
+2 PLAC New York, New York, United States
+3 MAP
+4 LATI N40.7128
+4 LONG W74.006
+2 NOTE On the Nea Hellas from Lisbon, aged 53, born on Skopelos, going to "Brother Peter Constantine, Greenville, Miss."
+2 SOUR @SR73@
+3 DATA
+4 TEXT Brother Peter Constantine Greenville Miss.
+3 QUAY 3
+0 @I23@ INDI
+1 NAME Konstantinos /Toufexis/
+1 NAME Κωνσταντίνος /Τουφεξής/
+2 TYPE OTHER
+3 PHRASE Greek
+1 SEX M
+1 BIRT
+2 DATE ABT 1888
+2 PLAC Skopelos, Greece
+3 MAP
+4 LATI N39.1215
+4 LONG E23.7271
+2 SOUR @SR40@
+3 QUAY 3
+1 IMMI
+2 DATE 9 JAN 1914
+2 PLAC New York, New York, United States
+3 MAP
+4 LATI N40.7128
+4 LONG W74.006
+2 NOTE A cook, single; he had been in New Haven from 1910 to 1912. He named his brother Ioannis at home on Skopelos.
+2 SOUR @SR40@
+3 QUAY 3
+1 FAMC @F6@
+0 @I24@ INDI
+1 NAME Ioannis /Toufexis/
+1 NAME Ιωάννης /Τουφεξής/
+2 TYPE OTHER
+3 PHRASE Greek
+1 SEX M
+1 BIRT
+2 DATE BEF 1894
+2 NOTE Named as a grown brother at home on Skopelos in 1914.
+1 RESI
+2 DATE 1914
+2 PLAC Skopelos, Greece
+3 MAP
+4 LATI N39.1215
+4 LONG E23.7271
+2 SOUR @SR40@
+3 QUAY 3
+1 FAMC @F6@
+0 @F6@ FAM
+1 HUSB @I20@
+1 CHIL @I21@
+1 CHIL @I22@
+1 CHIL @I23@
+1 CHIL @I24@
+1 NOTE The Toufexis family of Klima, Skopelos. Angeliki's link to it is supported, not proven: her brothers' names match his sons', but no record names her as his daughter.
+1 CHIL @I6@
+1 CHIL @I29@
+0 @I25@ INDI
+1 NAME Zografia /Vratsanou/
+1 NAME Ζωγραφία /Βρατσάνου/
+2 TYPE OTHER
+3 PHRASE Greek
+1 SEX F
+1 DEAT
+2 DATE ABT 1 SEP 1934
+2 PLAC Athens, Attica, Greece
+3 MAP
+4 LATI N37.9838
+4 LONG E23.7275
+2 SOUR @SR22@
+3 DATA
+4 TEXT Ζωγραφίας Μηνᾶ Βρατσάνου
+3 QUAY 3
+1 NOTE Not connected to the tree. Wife of a Menas Vratsanos, ouzo seller, of Athens; she was living apart from him when she died. If he is Spyros's father, she was his second wife and Spyros's stepmother. Her maiden name is not known.
+0 @F7@ FAM
+1 HUSB @I19@
+1 CHIL @I17@
+1 NOTE Open link: Spyridon was the son of a Menegos, and a Menegos Bratzanos lived on Kea in 1830; no record joins them.
+0 @I26@ INDI
+1 NAME Ioannis /Paneris/
+2 GIVN Ioannis
+2 NICK Giangos
+2 SURN Paneris
+1 NAME Ιωάννης Αντ. /Πανέρης/
+2 TYPE OTHER
+3 PHRASE Greek
+1 SEX M
+1 BIRT
+2 DATE 4 NOV 1888
+2 SOUR @SR14@
+3 PAGE John A. Paneris, memorial 205175851
+3 QUAY 1
+2 PLAC Neo Karlovasi, Samos, Greece
+3 MAP
+4 LATI N37.792
+4 LONG E26.705
+2 SOUR @SR52@
+3 QUAY 3
+1 DEAT
+2 DATE 1 FEB 1964
+2 PLAC Miami, Miami-Dade County, Florida, United States
+3 MAP
+4 LATI N25.7617
+4 LONG W80.1918
+2 SOUR @SR52@
+3 QUAY 3
+1 FAMC @F8@
+2 _CONF proven
+3 _ROLE FATH
+2 _CONF supported
+3 _ROLE MOTH
+1 NAME John /Paneris/
+2 TYPE AKA
+2 SOUR @SR54@
+3 QUAY 3
+1 RESI
+2 DATE APR 1950
+2 PLAC Brooklyn, Kings County, New York, United States
+3 MAP
+4 LATI N40.6782
+4 LONG W73.9442
+2 NOTE 617 Metropolitan Avenue; aged 64, born in Greece, a naturalised citizen, with his wife and two sons.
+2 SOUR @SR54@
+3 QUAY 3
+1 OCCU Shipping clerk, fish industry
+2 DATE 1950
+2 SOUR @SR54@
+3 QUAY 3
+1 NOTE His wife was Smaragda (Emerald), born Subaltzis (1897 to 2000), from his son Antonios's Social Security record. They later lived in Miami.
+1 NATU
+2 DATE 3 OCT 1928
+2 PLAC Newark, Essex County, New Jersey, United States
+3 MAP
+4 LATI N40.7357
+4 LONG W74.1724
+2 SOUR @SR63@
+3 QUAY 3
+1 IMMI
+2 DATE 1 NOV 1946
+2 PLAC New York, New York, United States
+3 MAP
+4 LATI N40.7128
+4 LONG W74.006
+2 NOTE Returned on the Vulcania, the same voyage that brought his sister Mary Poole and her family. Aged 58, a US citizen with a passport issued at Athens on 26 August 1946; he had last left the United States in 1932. Going to Charles Paneris, 33 Oliver Street, New York.
+2 SOUR @SR63@
+3 DATA
+4 TEXT PANERIS, JOHN ANTONIOS, 58, M, M, [natd.] Newark, N.J. 10.3.1928, Pass. 2475 Athens 8.26.1946, 1932, c/o Charles Paneris, 33 Oliver Str., New York
+3 QUAY 3
+1 IMMI
+2 DATE 28 SEP 1916
+2 PLAC New York, New York, United States
+3 MAP
+4 LATI N40.7128
+4 LONG W74.006
+2 NOTE Very probably his first arrival: "Joannis" Paneris of Samos, with Ciriaco (Kyriakos) and Pigi Paneris, on the Dante Alighieri from Naples; each named their father Antonios, Samos.
+2 SOUR @SR65@
+3 QUAY 2
+1 SOUR @SR66@
+2 NOTE On his return to the US in February 1933 he gave as his contact "Charles Paneris, brother, 383 Plane St., Newark".
+2 QUAY 3
+1 OCCU Grocer
+2 DATE 1930
+2 PLAC Newark, Essex County, New Jersey, United States
+3 MAP
+4 LATI N40.7357
+4 LONG W74.1724
+2 NOTE In partnership as Paneris and Pappastamatis, 281 Plane Street; he lived at 150 Court Street. The directories list the grocery from 1928 to 1932.
+2 SOUR @SR70@
+3 DATA
+4 TEXT Paneris John (Paneris & Pappastamatis) 281 Plane r 150 Court
+3 QUAY 3
+1 BURI
+2 PLAC Woodlawn Park North Cemetery and Mausoleum, Miami, Miami-Dade County, Florida, United States
+3 MAP
+4 LATI N25.7663
+4 LONG W80.2633
+2 NOTE Section 20.
+2 SOUR @SR14@
+3 PAGE John A. Paneris, memorial 205175851
+3 QUAY 1
+1 RESI
+2 DATE 24 AUG 1923
+2 PLAC Newark, Essex County, New Jersey, United States
+3 MAP
+4 LATI N40.7357
+4 LONG W74.1724
+2 NOTE 357 Plane Street; a grocer, not married.
+2 SOUR @SR84@
+1 RESI
+2 DATE DEC 1928
+2 PLAC Newark, Essex County, New Jersey, United States
+3 MAP
+4 LATI N40.7357
+4 LONG W74.1724
+2 NOTE 31 Lincoln Street; a grocer. He signed "John Antonios Paneris".
+2 SOUR @SR84@
+1 FAMS @F12@
+0 @I27@ INDI
+1 NAME Antonios /Paneris/
+1 NAME Αντώνιος /Πανέρης/
+2 TYPE OTHER
+3 PHRASE Greek
+1 SEX M
+1 BIRT
+2 DATE BEF 1875
+2 NOTE Father of a son who died in 1964 and of Mary, born 1893.
+1 NOTE Of Neo Karlovasi, Samos. Known only from his son Ioannis's patronymic, "Ant.", in 1964.
+1 FAMS @F8@
+1 FAMC @F9@
+2 _CONF open
+1 SOUR @SR58@
+2 NOTE May be him: Antonios Il. (son of Ilias) Paneris of Neo Karlovasi, a merchant ship's captain, witnessed a deed in 1874 and sold hides in 1885. He is the only Antonios Paneris found in the Samos papers.
+1 RESI
+2 DATE DEC 1916
+2 PLAC Neo Karlovasi, Samos, Greece
+3 MAP
+4 LATI N37.792
+4 LONG E26.705
+2 NOTE Alive in late 1916: his niece Eleni Kasiotou, emigrating, named "her uncle Antonios Paneris, Karlovasi" as her nearest relative.
+2 SOUR @SR67@
+3 QUAY 2
+1 NOTE In December 1916 Eleni Kasiotou of Karlovasi, 40, travelled with her children to "her uncle Antonios Paneris" of Karlovasi; her daughter Kleopatra's marriage record of 1920 gives Eleni's maiden name as Kalomiri, so Eleni was probably the daughter of a sister of Antonios or of his wife.
+1 SOUR @SR67@
+2 QUAY 3
+1 SOUR @SR94@
+2 QUAY 3
+0 @F8@ FAM
+1 HUSB @I27@
+1 WIFE @I32@
+1 CHIL @I26@
+1 CHIL @I30@
+1 CHIL @I31@
+1 CHIL @I11@
+1 CHIL @I44@
+1 CHIL @I45@
+1 NOTE The Paneris family of Neo Karlovasi. Mary's place in it rests on her 1957 funeral notice, which names Ioannis Paneri as her brother.
+0 @I28@ INDI
+1 NAME Ilias /Paneris/
+1 NAME Ηλίας Νικολάου /Πανέρης/
+2 TYPE OTHER
+3 PHRASE Greek
+1 SEX M
+1 BIRT
+2 DATE ABT 1820
+2 NOTE Estimated: he was a schoolboy in the 1830s.
+1 RESI
+2 DATE 25 MAR 1895
+2 PLAC Neo Karlovasi, Samos, Greece
+3 MAP
+4 LATI N37.792
+4 LONG E26.705
+2 NOTE Gave his old school manuscript to his grandson Ilias, son of Antonios Paneris.
+2 SOUR @SR59@
+3 DATA
+4 TEXT Χορηγῆται πρὸς τὸν ἐγγονόν μου Ἠλίαν Ἀντωνίου Πανέρη 25 Μαρτίου 1895 Νεοκαρλόβασι Σάμου ὁ πάππος Ἠλίας Πανέρης
+3 QUAY 3
+1 FAMS @F9@
+0 @F9@ FAM
+1 HUSB @I28@
+1 CHIL @I27@
+1 CHIL @I34@
+1 NOTE Ilias Nikolaou Paneris had a son Antonios, whose own son Ilias was alive in 1895. Antonios, the father of Ioannis and very probably of Mary Poole, may be that son: he is the only Antonios Paneris found in Neo Karlovasi.
+0 @I29@ INDI
+1 NAME Styliani /Toufexi/
+1 NAME Στυλιανή /Τουφεξή/
+2 TYPE OTHER
+3 PHRASE Greek
+1 NAME Styliani /Portaritou/
+2 TYPE MARRIED
+2 SOUR @SR5@
+3 QUAY 3
+1 SEX F
+1 BIRT
+2 DATE BEF 1900
+2 NOTE She died "at a great age" in 1972.
+2 SOUR @SR62@
+3 QUAY 2
+1 DEAT
+2 DATE FEB 1972
+2 PLAC Argos, Argolis, Greece
+3 MAP
+4 LATI N37.6333
+4 LONG E22.7333
+2 SOUR @SR62@
+3 QUAY 3
+1 NOTE Sister of Angeliki Toufexi, named in Angeliki's 1926 funeral notice. Her husband was Konstantinos Portaritis, and her son Epifanis was born in Argos.
+1 SOUR @SR61@
+2 DATA
+3 TEXT τῆς Στυλιανῆς τὸ γένος Τουφεξῆ
+2 QUAY 3
+1 FAMC @F6@
+2 _CONF supported
+0 @I30@ INDI
+1 OBJE @M138@
+1 NAME Kyriakos /Paneris/
+2 GIVN Kyriakos
+2 NICK Charles
+2 SURN Paneris
+1 NAME Κυριάκος /Πανέρης/
+2 TYPE OTHER
+3 PHRASE Greek
+1 SEX M
+1 BIRT
+2 DATE 9 MAY 1891
+2 PLAC Karlovasi, Samos, Greece
+3 MAP
+4 LATI N37.792
+4 LONG E26.705
+2 SOUR @SR85@
+3 QUAY 3
+2 SOUR @SR65@
+3 QUAY 2
+1 DEAT
+2 DATE 24 MAY 1956
+2 SOUR @SR86@
+3 QUAY 2
+1 IMMI
+2 DATE 28 SEP 1916
+2 PLAC New York, New York, United States
+3 MAP
+4 LATI N40.7128
+4 LONG W74.006
+2 NOTE "Ciriaco" Paneris, 25, of Samos; father Antonios, Samos.
+2 SOUR @SR65@
+3 QUAY 3
+1 RESI
+2 DATE 1933
+2 PLAC Newark, Essex County, New Jersey, United States
+3 MAP
+4 LATI N40.7357
+4 LONG W74.1724
+2 NOTE 383 Plane Street.
+2 SOUR @SR66@
+3 QUAY 3
+1 EVEN Volunteered for the Greek army
+2 TYPE Military service
+2 DATE FEB 1913
+2 PLAC Karlovasi, Samos, Greece
+3 MAP
+4 LATI N37.792
+4 LONG E26.705
+2 NOTE Listed as "Kyriakos Antoniou Paneris" among the volunteers of Neo Karlovasi.
+2 SOUR @SR103@
+3 QUAY 3
+1 FAMC @F8@
+2 _CONF proven
+3 _ROLE FATH
+2 _CONF supported
+3 _ROLE MOTH
+1 OCCU Tailor
+2 DATE 1936
+2 SOUR @SR85@
+1 RESI
+2 DATE 12 MAY 1936
+2 PLAC Manhattan, New York, New York, United States
+3 MAP
+4 LATI N40.7831
+4 LONG W73.9712
+2 NOTE 40 Oliver Street; not married, no children. He had made an earlier declaration at Lansing, Michigan, on 13 June 1923.
+2 SOUR @SR85@
+1 NATU
+2 DATE 6 JUL 1939
+2 PLAC Manhattan, New York, New York, United States
+3 MAP
+4 LATI N40.7831
+4 LONG W73.9712
+2 NOTE Petition of 21 March 1939, from 33 Oliver Street; his witnesses were George E. Eliades, furrier, of Brooklyn and John Samaros of Brooklyn.
+2 SOUR @SR85@
+0 @I31@ INDI
+1 NAME Pigi /Paneri/
+2 SOUR @SR69@
+3 QUAY 3
+1 NAME Peggy /Haralambides/
+2 TYPE MARRIED
+1 NAME Πηγή /Πανέρη/
+2 TYPE OTHER
+3 PHRASE Greek
+1 SEX F
+1 BIRT
+2 DATE 27 MAR 1897
+2 PLAC Greece
+2 NOTE Aged 22 at her marriage in July 1920; the Social Security record gives 27 March 1897.
+2 SOUR @SR96@
+3 QUAY 2
+2 SOUR @SR69@
+3 QUAY 3
+1 IMMI
+2 DATE 28 SEP 1916
+2 PLAC New York, New York, United States
+3 MAP
+4 LATI N40.7128
+4 LONG W74.006
+2 NOTE Written "Piyi" Paneris; father Antonios, Samos.
+2 SOUR @SR65@
+3 QUAY 2
+1 FAMC @F8@
+2 _CONF proven
+3 _ROLE FATH
+2 _CONF proven
+3 _ROLE MOTH
+1 RESI
+2 DATE 1930
+2 PLAC Newark, Essex County, New Jersey, United States
+3 MAP
+4 LATI N40.7357
+4 LONG W74.1724
+2 SOUR @SR97@
+3 QUAY 3
+1 FAMS @F10@
+0 @I32@ INDI
+1 NAME Melpomeni /Papakyriakou/
+1 NAME Μελπομένη /Παπακυριάκου/
+2 TYPE OTHER
+3 PHRASE Greek
+1 SEX F
+1 BIRT
+2 DATE BEF 1880
+2 NOTE Mother of a daughter born about 1898.
+1 NOTE Written "Malpomeni Papakiriakou" as the mother of Piggi Paneri on her daughter's 1920 marriage certificate.
+1 SOUR @SR69@
+2 QUAY 3
+1 DEAT
+2 DATE BEF 5 APR 1934
+2 NOTE Her heirs held land beside that of Alexandros Papakyriakou in 1934.
+2 SOUR @SR105@
+3 QUAY 3
+1 FAMS @F8@
+0 @I33@ INDI
+1 NAME Theodoros /Haralambides/
+1 NAME Θεόδωρος /Χαραλαμπίδης/
+2 TYPE OTHER
+3 PHRASE Greek
+1 SEX M
+1 BIRT
+2 DATE 1 JAN 1890
+2 PLAC Bursa, Turkey
+2 NOTE Written "Proussa, Turkey" on his draft card.
+2 SOUR @SR98@
+3 QUAY 3
+2 SOUR @SR69@
+3 QUAY 3
+1 OCCU Tailor
+2 DATE 1920
+2 SOUR @SR69@
+3 QUAY 3
+1 NOTE Son of Haralambos and Magdalene Vatsikou. A widower when he married in 1920; he lived at 226 West 39th Street, Manhattan.
+1 RESI
+2 DATE 5 JUN 1917
+2 PLAC Manhattan, New York, New York, United States
+3 MAP
+4 LATI N40.7831
+4 LONG W73.9712
+2 NOTE 31 Oliver Street.
+2 SOUR @SR98@
+3 QUAY 3
+1 EVEN Served in the US Army
+2 TYPE Military service
+2 DATE BEF MAY 1918
+2 NOTE Discharged in May 1918.
+2 SOUR @SR98@
+3 QUAY 2
+1 RESI
+2 DATE 1930
+2 PLAC Newark, Essex County, New Jersey, United States
+3 MAP
+4 LATI N40.7357
+4 LONG W74.1724
+2 NOTE A custom tailor.
+2 SOUR @SR97@
+3 QUAY 3
+1 DEAT
+2 DATE 5 JAN 1959
+2 PLAC Manhattan, New York, New York, United States
+3 MAP
+4 LATI N40.7831
+4 LONG W73.9712
+2 SOUR @SR99@
+3 QUAY 2
+1 FAMS @F10@
+0 @F10@ FAM
+1 HUSB @I33@
+1 WIFE @I31@
+1 MARR
+2 DATE 10 JUL 1920
+2 PLAC Manhattan, New York, New York, United States
+3 MAP
+4 LATI N40.7831
+4 LONG W73.9712
+2 NOTE At 359 West 24th Street; witnesses Christe Melas and Michael Andrew. The bride was living in Newark, New Jersey.
+2 SOUR @SR69@
+3 QUAY 3
+1 CHIL @I40@
+1 CHIL @I41@
+0 @F2@ FAM
+1 HUSB @I3@
+1 CHIL @I4@
+0 @F1@ FAM
+1 HUSB @I1@
+1 WIFE @I2@
+1 CHIL @I3@
+1 MARL
+2 DATE 8 FEB 1958
+2 PLAC Manhattan, New York, New York, United States
+3 MAP
+4 LATI N40.7831
+4 LONG W73.9712
+2 SOUR @SR2@
+3 PAGE Vol. 4, licence 2787
+3 DATA
+4 TEXT Vratsanos | Spyros | Vol. 4 | 2787 | Feb. 8 1958
+3 QUAY 2
+0 @F3@ FAM
+1 HUSB @I5@
+1 WIFE @I6@
+1 CHIL @I1@
+1 CHIL @I7@
+1 CHIL @I8@
+1 CHIL @I9@
+1 SOUR @SR5@
+2 PAGE p. 4
+2 DATA
+3 TEXT Ο σύζυγος Μηνάς Σ. Βρατσάνος. Τα τέκνα Σπύρος, Φανή, Βασιλική, Ουρανία.
+2 QUAY 3
+1 NOTE The 1926 funeral notice names Menas S. as husband and Spyros, Fani, Vasiliki and Ourania as children. That this Spyros is ours is very likely but not yet proven by a record.
+0 @F4@ FAM
+1 HUSB @I10@
+1 WIFE @I11@
+1 CHIL @I13@
+1 CHIL @I12@
+1 CHIL @I2@
+1 MARR
+2 DATE BET 1919 AND 1921
+2 PLAC Samos, Greece
+3 MAP
+4 LATI N37.7548
+4 LONG E26.9778
+2 NOTE Estimated: George was unmarried in September 1919, and Polyxeni was born about 1921.
+0 @F5@ FAM
+1 HUSB @I14@
+1 WIFE @I15@
+1 CHIL @I10@
+1 CHIL @I43@
+0 @I34@ INDI
+1 NAME Irene /Paneri/
+1 NAME Ειρήνη /Πανέρη/
+2 TYPE OTHER
+3 PHRASE Greek
+1 SEX F
+1 BIRT
+2 DATE BEF 1865
+2 NOTE Mother of a son born in 1882.
+1 NOTE Named as "Irene Paneris", mother of Helen Eliades, in her daughter's Social Security record. Her nephews and niece Ioannis, Kyriakos and Pigi Paneris called her son Demetrios their cousin in 1916, so she was probably a sister of their father Antonios.
+1 SOUR @SR91@
+2 QUAY 2
+1 FAMC @F9@
+2 _CONF open
+1 FAMS @F11@
+0 @I35@ INDI
+1 NAME Elias /Eliades/
+1 NAME Ηλίας /Ηλιάδης/
+2 TYPE OTHER
+3 PHRASE Greek
+1 SEX M
+1 BIRT
+2 DATE BEF 1862
+2 NOTE Father of a son born in 1882.
+1 NOTE Named as the father of Helen Eliades in her Social Security record; his sons Demetrios and George wrote their middle name Elia, "son of Elias".
+1 SOUR @SR91@
+2 QUAY 2
+1 FAMS @F11@
+0 @I36@ INDI
+1 NAME Demetrios /Eliades/
+2 GIVN Demetrios
+2 SURN Eliades
+1 NAME Demetrius Elia /Eliades/
+2 TYPE AKA
+1 NAME Δημήτριος Ηλ. /Ηλιάδης/
+2 TYPE OTHER
+3 PHRASE Greek
+1 SEX M
+1 BIRT
+2 DATE 1 AUG 1882
+2 PLAC Samos, Greece
+3 MAP
+4 LATI N37.7548
+4 LONG E26.9778
+2 SOUR @SR88@
+3 QUAY 3
+1 DEAT
+2 DATE SEP 1965
+2 PLAC New York, New York, United States
+3 MAP
+4 LATI N40.7128
+4 LONG W74.006
+2 SOUR @SR92@
+3 QUAY 2
+1 OCCU Journalist, Enosis Publishing Company
+2 DATE 1918
+2 SOUR @SR88@
+3 QUAY 3
+1 RESI
+2 DATE 12 SEP 1918
+2 PLAC Manhattan, New York, New York, United States
+3 MAP
+4 LATI N40.7831
+4 LONG W73.9712
+2 NOTE 507 West 135th Street; a naturalised citizen. He named his brother George Elia Eliades of 51 Cherry Street as his nearest relative.
+2 SOUR @SR88@
+3 QUAY 3
+1 NOTE Very probably the "cousin Demetrios Eliades" of New York whom Ioannis, Kyriakos and Pigi Paneris joined in September 1916.
+1 SOUR @SR65@
+2 QUAY 2
+1 FAMC @F11@
+2 _CONF supported
+0 @I37@ INDI
+1 NAME Helen /Eliades/
+1 NAME Helen /Sarhosis/
+2 TYPE MARRIED
+1 NAME Ελένη /Ηλιάδου/
+2 TYPE OTHER
+3 PHRASE Greek
+1 SEX F
+1 BIRT
+2 DATE AUG 1889
+2 PLAC Samos, Greece
+3 MAP
+4 LATI N37.7548
+4 LONG E26.9778
+2 SOUR @SR91@
+3 QUAY 2
+1 NOTE Probably the "widowed sister" whom her brother George supported in Newark in 1917.
+1 SOUR @SR89@
+2 QUAY 2
+1 FAMC @F11@
+2 _CONF supported
+0 @I38@ INDI
+1 NAME George /Eliades/
+2 GIVN George
+2 SURN Eliades
+1 NAME George Elia /Eliades/
+2 TYPE AKA
+1 NAME Γεώργιος Ηλ. /Ηλιάδης/
+2 TYPE OTHER
+3 PHRASE Greek
+1 SEX M
+1 BIRT
+2 DATE 21 SEP 1890
+2 PLAC Samos, Greece
+3 MAP
+4 LATI N37.7548
+4 LONG E26.9778
+2 NOTE His 1917 draft card gives 23 September and the Social Security index 27 September.
+2 SOUR @SR90@
+3 QUAY 3
+2 SOUR @SR89@
+3 QUAY 3
+1 DEAT
+2 DATE 19 OCT 1952
+2 SOUR @SR92@
+3 QUAY 2
+1 RESI
+2 DATE 1917
+2 PLAC Newark, Essex County, New Jersey, United States
+3 MAP
+4 LATI N40.7357
+4 LONG W74.1724
+2 NOTE 95 Howard Street; making army leather goods for Kaufherr and Company, and supporting his mother, a widowed sister and a boy.
+2 SOUR @SR89@
+3 QUAY 3
+1 RESI
+2 DATE 13 AUG 1924
+2 PLAC Manhattan, New York, New York, United States
+3 MAP
+4 LATI N40.7831
+4 LONG W73.9712
+2 NOTE 507 West 135th Street, his brother Demetrios's address of 1918; a shoe designer. He had arrived at New York from Piraeus on the Patris on 4 March 1910.
+2 SOUR @SR90@
+3 QUAY 3
+1 NOTE Very probably the "George E. Eliades, furrier" of Brooklyn who witnessed Kyriakos Paneris's naturalization in 1939.
+1 SOUR @SR85@
+2 QUAY 2
+1 FAMC @F11@
+2 _CONF supported
+0 @F11@ FAM
+1 HUSB @I35@
+1 WIFE @I34@
+1 CHIL @I36@
+1 CHIL @I37@
+1 CHIL @I38@
+0 @I39@ INDI
+1 NAME Smaragda /Subaltzi/
+1 NAME Emerald /Paneris/
+2 TYPE MARRIED
+1 NAME Σμαράγδα /Πανέρη/
+2 TYPE OTHER
+3 PHRASE Greek
+1 SEX F
+1 BIRT
+2 DATE 14 MAR 1897
+2 PLAC Karlovasi, Samos, Greece
+3 MAP
+4 LATI N37.792
+4 LONG E26.705
+2 SOUR @SR93@
+3 QUAY 3
+1 IMMI
+2 DATE 19 MAY 1947
+2 PLAC New York, New York, United States
+3 MAP
+4 LATI N40.7128
+4 LONG W74.006
+2 NOTE Arrived on the Saturnia.
+2 SOUR @SR93@
+3 QUAY 3
+1 NATU
+2 DATE 29 DEC 1949
+2 PLAC Brooklyn, Kings County, New York, United States
+3 MAP
+4 LATI N40.6782
+4 LONG W73.9442
+2 NOTE Took the name Emerald Paneris. Her witnesses were her husband John A. Paneris and George Poole.
+2 SOUR @SR93@
+3 QUAY 3
+1 RESI
+2 DATE APR 1950
+2 PLAC Brooklyn, Kings County, New York, United States
+3 MAP
+4 LATI N40.6782
+4 LONG W73.9442
+2 NOTE 617 Metropolitan Avenue; an operator in the doll-dress industry.
+2 SOUR @SR54@
+3 QUAY 3
+1 DEAT
+2 DATE 6 APR 2000
+2 PLAC Seattle, King County, Washington, United States
+3 MAP
+4 LATI N47.6062
+4 LONG W122.3321
+2 NOTE Aged 103.
+2 SOUR @SR100@
+3 QUAY 2
+1 NOTE Her maiden name, Subaltzi, is from her son's Social Security record.
+1 FAMS @F12@
+0 @F12@ FAM
+1 HUSB @I26@
+1 WIFE @I39@
+1 ENGA
+2 DATE FEB 1934
+2 PLAC Karlovasi, Samos, Greece
+3 MAP
+4 LATI N37.792
+4 LONG E26.705
+2 SOUR @SR108@
+3 QUAY 3
+1 MARR
+2 DATE 22 APR 1934
+2 PLAC Kallithea, Attica, Greece
+3 MAP
+4 LATI N37.9553
+4 LONG E23.7022
+2 SOUR @SR93@
+3 QUAY 3
+0 @I40@ INDI
+1 NAME Manuel /Haralampides/
+1 SEX M
+1 BIRT
+2 DATE 21 AUG 1921
+2 PLAC New York, New York, United States
+3 MAP
+4 LATI N40.7128
+4 LONG W74.006
+2 SOUR @SR96@
+3 QUAY 2
+1 DEAT
+2 DATE 1997
+2 SOUR @SR96@
+3 QUAY 2
+1 FAMC @F10@
+2 _CONF proven
+3 _ROLE FATH
+2 _CONF proven
+3 _ROLE MOTH
+0 @I41@ INDI
+1 NAME Matilda /Haralampides/
+1 SEX F
+1 BIRT
+2 DATE 12 JAN 1923
+2 PLAC New York, New York, United States
+3 MAP
+4 LATI N40.7128
+4 LONG W74.006
+2 SOUR @SR96@
+3 QUAY 2
+1 DEAT
+2 DATE 2007
+2 SOUR @SR96@
+3 QUAY 2
+1 FAMC @F10@
+2 _CONF proven
+3 _ROLE FATH
+2 _CONF proven
+3 _ROLE MOTH
+0 @I42@ INDI
+1 NAME S. /Vratsanos/
+2 SOUR @SR5@
+3 PAGE "the husband Menas S. Vratsanos"
+3 QUAY 3
+2 SOUR @SR46@
+3 QUAY 3
+1 NAME Σ. /Βρατσάνος/
+2 TYPE OTHER
+3 PHRASE Greek
+2 SOUR @SR5@
+3 QUAY 3
+1 SEX M
+1 BIRT
+2 DATE BEF 1880
+2 NOTE Estimated, not recorded: his son Menas had a son, Spyros, born in 1920.
+2 SOUR @SR16@
+3 QUAY 1
+1 SOUR @SR5@
+2 QUAY 3
+1 NOTE Known only from the initial S. in his son's name, "Menas S. Vratsanos". His first name is not recorded; it may have been Spyridon, a guess from the custom of naming a first son after his father's father, since Menas's first son was formally Spyridon. He may be one of the two known men named Spyridon Vratsanos, of Kea or of the Psara family in Athens, but no record ties him to either.
+1 FAMS @F13@
+0 @F13@ FAM
+1 HUSB @I42@
+1 CHIL @I5@
+0 @I43@ INDI
+1 NAME Thoukydidis /Papagiannopoulos/
+1 NAME Θουκυδίδης Ξ. /Παπαγιαννόπουλος/
+2 TYPE OTHER
+3 PHRASE Greek
+1 SEX M
+1 BIRT
+2 DATE BEF 1895
+2 NOTE Estimated: a volunteer for the army in 1913.
+2 SOUR @SR103@
+3 QUAY 1
+1 EVEN Volunteered for the Greek army
+2 TYPE Military service
+2 DATE FEB 1913
+2 PLAC Karlovasi, Samos, Greece
+3 MAP
+4 LATI N37.792
+4 LONG E26.705
+2 NOTE Listed as "Thoukydidis X. Papagiannopoulos" among the volunteers of Neo Karlovasi.
+2 SOUR @SR103@
+3 QUAY 3
+1 FAMC @F5@
+2 _CONF open
+3 _ROLE FATH
+2 _CONF open
+3 _ROLE MOTH
+2 NOTE His father's initial, X., fits Xenophon Papagiannopoulos, but another Xenophon Papagiannopoulos lived at Neo Karlovasi in 1935.
+0 @I44@ INDI
+1 NAME Ilias /Paneris/
+1 NAME Ηλίας Α. /Πανέρης/
+2 TYPE OTHER
+3 PHRASE Greek
+1 SEX M
+1 BIRT
+2 DATE BEF 1913
+2 NOTE Estimated: married in 1933.
+2 SOUR @SR104@
+3 QUAY 1
+1 EVEN Declared bankrupt by the Samos court
+2 TYPE Bankruptcy
+2 DATE 1931
+2 PLAC Karlovasi, Samos, Greece
+3 MAP
+4 LATI N37.792
+4 LONG E26.705
+2 NOTE Decision 434 of 1931; rehabilitated by decision 117 of 20 February 1937. He lived at Neo Karlovasi.
+2 SOUR @SR109@
+3 QUAY 3
+1 FAMC @F8@
+2 _CONF supported
+3 _ROLE FATH
+2 _CONF open
+3 _ROLE MOTH
+2 NOTE Written "Ilias A. Paneris"; the initial A. fits Antonios.
+1 FAMS @F14@
+0 @I45@ INDI
+1 NAME Chrysanthi /Paneri/
+1 NAME Χρυσάνθη Α. /Πανέρη/
+2 TYPE OTHER
+3 PHRASE Greek
+1 SEX F
+1 BIRT
+2 DATE BEF 1916
+2 NOTE Estimated: an unmarried adult who exchanged the crowns at her brother's wedding in 1933.
+2 SOUR @SR104@
+3 QUAY 1
+1 FAMC @F8@
+2 _CONF supported
+3 _ROLE FATH
+2 _CONF open
+3 _ROLE MOTH
+2 NOTE Written "Miss Chrysanthi A. Paneri"; the initial A. fits Antonios.
+0 @I46@ INDI
+1 NAME Charikleia /Andreou/
+1 NAME Χαρίκλεια /Ἀνδρέου/
+2 TYPE OTHER
+3 PHRASE Greek
+1 SEX F
+1 BIRT
+2 DATE BEF 1915
+2 NOTE Estimated: married in 1933.
+2 SOUR @SR104@
+3 QUAY 1
+1 FAMS @F14@
+0 @F14@ FAM
+1 HUSB @I44@
+1 WIFE @I46@
+1 MARR
+2 DATE 12 FEB 1933
+2 PLAC Karlovasi, Samos, Greece
+3 MAP
+4 LATI N37.792
+4 LONG E26.705
+2 SOUR @SR104@
+3 QUAY 3
+0 @SR1@ SOUR
+1 TITL New York passenger list, Nea Hellas from Piraeus, arriving 30 March 1954, manifest 17, line 6: Spyros Minas Vratsanos, Greek, immigrant visa V-499485
+1 PUBL U.S. National Archives, passenger and crew lists of vessels arriving at New York; image FamilySearch, https://www.familysearch.org/ark:/61903/3:1:3QS7-994P-NW5B
+1 _KIND original
+1 _ANAL The list names "Spyros Minas Vratsanos", a Greek with an immigrant visa, and nothing more: this form gives no age, birthplace or relatives. It is matched to Spyros by his full name and by timing, since he took a B.S. at Athens in 1950 and an M.S. at Adelphi College on Long Island in 1956.
+1 _ANAL Its middle name matters most. Minas is the Greek Menas, and by Greek custom a man's middle name is his father's first name, so this list, with the "Spyros M." of his later papers, is what joins Spyros to a father called Menas, and through that to Menas S. Vratsanos of the 1926 funeral notice.
+1 OBJE @M207@
+1 OBJE @M1@
+1 OBJE @M3@
+1 OBJE @M43@
+0 @SR2@ SOUR
+1 TITL New York City marriage licence index, Manhattan 1958, grooms V: Spyros Vratsanos, Vol. 4, licence 2787, 8 February 1958 (bride in the brides' index: Nina Poole)
+1 PUBL City Clerk of New York ledger index; Internet Archive, NYC_Marriage_Index_Manhattan_1958, page n1430; NYCMarriageIndex.com
+1 _KIND index
+1 _ANAL The index names Spyros Vratsanos as a groom in Manhattan on 8 February 1958, licence 2787, and a Nina Poole in the brides' index for the same day. An index line gives only names, a volume and a number, so the match to Spyros and Nina rests on the names; American Men & Women of Science agrees with "m 58", and the 1961 Queens voter roll lists "Vratsanos, Nina".
+1 _ANAL The index names no parents. The licence application behind it asked each party for both parents' names and birthplaces, so that application may be the record that names Spyros's father in full.
+1 OBJE @M211@
+1 OBJE @M2@
+1 OBJE @M4@
+1 OBJE @M117@
+0 @SR3@ SOUR
+1 TITL U.S. Social Security Death Index: Spyros Vratsanos, born 10 April 1920, died 6 October 2013
+1 PUBL Social Security Administration, Death Master File; FamilySearch index
+1 _KIND index
+1 _ANAL This is an index built from Social Security's death file, not an original record. It gives a Spyros Vratsanos born on 10 April 1920 and died on 6 October 2013; the birth date is the same as in American Men & Women of Science, which also gives Athens, so the match to Spyros Menas Vratsanos is by name and date and is very probably right. It is the only record here of his death.
+0 @SR4@ SOUR
+1 TITL Find a Grave memorial 211120251: Spyros Vratsanos, Brookside Cemetery, Englewood, New Jersey
+1 PUBL https://www.findagrave.com/memorial/211120251
+1 _KIND compiled
+1 _ANAL This is a memorial page made by a volunteer, a compiled source rather than an original record, with no biography. It is matched to Spyros by name and by place: Nina was buried at the same Brookside Cemetery in Englewood, New Jersey, in 2019, according to her funeral home's notice. It gives his burial place and nothing about his family.
+0 @SR5@ SOUR
+1 TITL Funeral notice of Angeliki Mina Vratsanou, born Toufexi, Η Ελληνική, Athens, 21 April 1926
+1 PUBL Hellenic Parliament Library digital newspapers
+1 _KIND image
+1 OBJE @M5@
+1 _ANAL This is the record that names the family: Angeliki, wife of Menas S. Vratsanos, died in Athens on 20 April 1926, aged about 28, leaving her husband and four children, Spyros, Fani, Vasiliki and Ourania. It gives no ages for the children and no middle name for Spyros, so the link to the American Spyros is a match, not a proof. A Spyros, son of a Menas, in Athens in 1926 agrees in every point with Spyros Menas Vratsanos, born in Athens in 1920, and the match is very probably right; if so, he lost his mother at six and had three sisters.
+1 _ANAL It is also the only record that gives Menas's father's initial. "S." stands for his father's first name, and since Greek custom names a first son after his father's father, and Spyros is the only son named and named first, the grandfather was probably a Spyridon (Spyros is the everyday form of that name). That initial is the reason two men are weighed as Menas's father: Spyridon Vratzanos of Kea, son of Menegos, and Spyridon Th. Vratsanos of the Psara family. The notice names neither.
+1 _ANAL Her brothers Ioannis, Konstantinos and Panagiotis Toufexis, and her sisters under their married names, Maria Palamidou, Zinovia Kotsali and Styliani Portaritou, are the only clues to Angeliki's own family, which may be the Toufexis family of Skopelos.
+0 @SR7@ SOUR
+1 TITL New York passenger list, S.S. Vulcania from Piraeus, arriving 1 November 1946, list of US citizens, list 19, page 32
+1 PUBL US National Archives T715 roll 7212; FamilySearch https://www.familysearch.org/ark:/61903/1:1:24GT-YLD
+1 _KIND image
+1 _ANAL The list names the whole family on one voyage: George Poole, 60, his wife "Marougdi", 53, and Polyxeni, 25, Xenophon, 20, and Ourania, 18, all US citizens through George. It is tied to George by his own record, because it gives the court and year of his naturalisation, Columbia, South Carolina, 1918, the same as his 1919 passport application.
+1 _ANAL Ourania is Nina: the 1950 census shows the same family on Clinton Avenue, Brooklyn, with "Nina", 22, in her place. The list adds the date the family reached New York, 1 November 1946, and their first address, 476 Clinton Avenue. "Marougdi" is the clerk's spelling for the woman called Mary in 1950; it may stand for Smaragdi.
+1 OBJE @M226@
+1 OBJE @M11@
+1 OBJE @M44@
+0 @SR8@ SOUR
+1 TITL US passport application of Georges Poole, New York, 15 September 1919, no. 118857
+1 PUBL US passport applications 1795 to 1925, FamilySearch
+1 _KIND image
+1 _ANAL This is George's own sworn statement, so the facts about himself are as strong as a record gets. It says that he was born at Karlovasi on Samos on 26 August 1886, that he was the son of Xenophon, "dead since 1901", and that he was naturalised at Columbia, South Carolina, in June 1918. The 1946 passenger list repeats that court and year, which proves that the 1919 applicant and Nina's father were the same man.
+1 _ANAL He signs as George Poole, while the army knew him as Gianopoulos and he spells his father's surname "Pabayianopoulos", so Poole was probably a short form of Papagiannopoulos. He expected to be away no more than a year; the next record of him in America is the 1946 list, so the trip home probably became a stay of about 27 years, in which he married and his three children were born on Samos.
+1 OBJE @M220@
+1 OBJE @M221@
+1 OBJE @M10@
+1 OBJE @M29@
+1 OBJE @M42@
+0 @SR9@ SOUR
+1 TITL 1950 US census, Kings County, New York, ED 24-859, sheet 38, household of Fonda Polle
+1 PUBL US National Archives, 1950census.archives.gov
+1 _KIND image
+1 _ANAL The household is the family of the 1946 list, indexed under the misspelling "Polle": Fonda, 25, as head, his father George, 64, his mother Mary, 56, and his sister Nina, 22. It is matched by names, ages that agree within a year or so, and the Clinton Avenue address, and it is the record that shows Ourania of 1946 going by Nina, a receptionist in a doctor's office. Polyxeni is not in the household, which fits her Manhattan marriage licence of 1947.
+1 OBJE @M157@
+1 OBJE @M13@
+1 OBJE @M33@
+0 @SR10@ SOUR
+1 TITL Draft registration card of Xenophon Poole, New York City, 13 November 1946
+1 PUBL US Selective Service; FamilySearch https://www.familysearch.org/ark:/61903/1:1:WHLX-6W2M
+1 _KIND image
+1 OBJE @M12@
+1 _ANAL Xenophon Poole's own draft registration names his father, George Poole, at 476 Clinton Avenue, the address on the family's arrival list twelve days earlier, so it proves he was George's son. It gives his birth as 6 November 1925 on Samos. He is the brother called Fonda in 1950: Fonda is the Greek pet form of Xenophon.
+0 @SR11@ SOUR
+1 TITL US Veterans Administration master index card: Gianopoulos, George Zenofon (Poole, George; Papayanopoulo, George)
+1 PUBL FamilySearch https://www.familysearch.org/ark:/61903/1:1:QPLR-6MSX
+1 _KIND image
+1 _ANAL This card joins George's three names, Gianopoulos, Poole and Papayanopoulo, with his birth date, 26 August 1886, and his birthplace, Karlovasi. Without it, the soldier George X. Gianopoulos and the passport applicant George Poole would match only by place and date; with it they are one man by the record's own words. It also gives his rank at discharge, sergeant, and the end of his service, 8 September 1919, a week before his passport application.
+1 OBJE @M163@
+1 OBJE @M30@
+0 @SR12@ SOUR
+1 TITL US Army register of enlistments, 1911, page 258: Gianopoulos, George X.
+1 PUBL US National Archives M233; FamilySearch https://www.familysearch.org/ark:/61903/1:1:QJDR-G7RS
+1 _KIND image
+1 _ANAL The register names George X. Gianopoulos, a waiter born at Karlovasi on Samos, enlisting in April 1911 in Company E of the 11th Infantry. It is tied to George Poole by the veterans' card, which gives the same company and regiment under all his names and writes the X. as "Zenofon": Xenophon, his father's name, used as a middle name in the Greek way. His age, 25 years 7 months, fits a late-August birthday but makes him a year older than the 1886 date he gave in 1919.
+1 OBJE @M164@
+1 OBJE @M14@
+1 OBJE @M31@
+1 OBJE @M32@
+0 @SR13@ SOUR
+1 TITL US Social Security NUMIDENT: George Poole, born 26 August 1886, Greece, applied November 1946; parents Xenophon Papayauspoul* and Ourauia Fourfoaki
+1 PUBL Social Security Administration; FamilySearch https://www.familysearch.org/ark:/61903/1:1:6KMT-HSF5
+1 _KIND index
+1 _ANAL This is an index of George Poole's Social Security application of November 1946, with the same birth date, 26 August 1886, as his passport application, so the match to Nina's father is by name and date and is very probably right. It is the only record that names his mother: Ourania, with a surname indexed as "Fourfoaki", probably Fourfouki, a Karlovasi family. Nina, christened Ourania, was probably named after this grandmother, as Greek custom expects.
+0 @SR14@ SOUR
+1 TITL Find a Grave memorials 82675726 (George Poole) and 2788059 (Mary Poole), Long Island National Cemetery
+1 PUBL https://www.findagrave.com/memorial/82675726
+1 _KIND compiled
+1 _ANAL These are volunteer memorial pages, a compiled source, and their strongest part is the photographed headstone, which reads "George Poole, New York, SFC QMC, World War I, August 26 1886, June 22 1950". The birth date is the one in his passport application, so the stone is his, and it gives his death in June 1950 and his burial at Long Island National Cemetery as a veteran.
+1 _ANAL The page for Mary Poole gives her birth as 15 August 1893, which fits her age of 53 on the 1946 list, and her death in October 1957, which her funeral notice confirms. The page for John A. Paneris, her probable brother, is weaker: its birth date of 4 November 1888 rests on that page alone.
+0 @SR15@ SOUR
+1 TITL Obituary of Fonda G. Poole, Memorial Park Funeral Home, St. Petersburg, and Tampa Bay Times, 15 October 2023
+1 PUBL Memorial Park Funeral Home website; legacy.com
+1 _KIND compiled
+1 _ANAL This is a funeral home's obituary, a compiled source. It is matched to Nina's brother by the name Fonda G. Poole, the G. for his father George, and by his birthplace, Karlovasi on Samos; the draft card and the 1950 census already prove that Fonda was Xenophon, son of George. It adds his death at St. Petersburg, Florida, on 13 October 2023, and his burial there.
+0 @SR16@ SOUR
+1 TITL American Men & Women of Science, editions 1971 to 1992: entry VRATSANOS, SPYROS M
+1 PUBL R. R. Bowker; Internet Archive full-text snippets
+1 _KIND index
+1 _ANAL This directory entry, printed from 1971 to 1992 under "Vratsanos, Spyros M", gives his birth at Athens on 10 April 1920, US citizenship, marriage in 1958 and his three degrees. The degrees and career are the same as in his dissertation and Columbia's listings, so the entry is his. It is the only record that gives his birthplace with the full date, and so it is what ties the man who landed in 1954 to the Athens-born Spyros of the 1926 funeral notice.
+0 @SR17@ SOUR
+1 TITL New York voter rolls: Brooklyn 1950 (Poole, Nina) and Queens 1961 (Vratsanos, Nina)
+1 PUBL Brooklyn Public Library digitized voter lists
+1 _KIND index
+1 _ANAL The New York voter list index has "Poole, Nina, 537 Clinton ave" in Brooklyn in 1950 and "Vratsanos, Nina, 3441 85th st" in Queens in 1961. The two entries are matched by name and street: the Brooklyn entry is on the street of the family's 1946 and 1950 records, though at a different number from the 476 of 1946, and the Queens entry shows Nina under her married name. With the 1958 licence index, it is the plainest sign that Nina Poole of Brooklyn became Spyros's wife, and it places the couple at 34-41 85th Street, Jackson Heights, in 1961.
+0 @SR18@ SOUR
+1 TITL Kea electoral list, 1879, Institute for Mediterranean Studies, Kea archive database (records 12556 and 12563)
+1 PUBL cities.ims.forth.gr (offline; Wayback Machine copies)
+1 _KIND index
+1 OBJE @M6@
+1 OBJE @M7@
+1 _ANAL These are two entries from Kea's voter list of 1879, as abstracted in a modern database. Neither names Spyros's family, but both are clues. Menas Vratsanos, son of N., aged 22, a merchant's clerk, cannot be Menas S. or his father, because his own father's initial is N.; he is the Kea distiller of the newspapers of 1884 to 1910, and he may be a relative, since he shares the name, the island and later the trade.
+1 _ANAL Spyridon Vratzanos, son of Menegos, aged 49, a retailer living on Kea, is one of the two men who may be Menas S.'s father. Menegos is the island form of Menas, so if Menas S. was his son, the names would run Menas, Spyridon, Menas, Spyros, each first son named after his grandfather as Greek custom expects. That fit of names, and the Kea trip sold at Menas Vratsanos's distillery in 1937, are the whole case for him: the list names no children. Spyridon was born about 1830, so a son of his was probably born before about 1885, which would make Menas S. at least thirteen years older than Angeliki, born about 1898; that is possible, but it fits less easily than a son of the younger Spyridon Th.
+0 @SR19@ SOUR
+1 TITL Memorial notice, 1926: 40-day service for Angeliki
+1 PUBL Ελεύθερον Βήμα, Athens, 29 May 1926, p. 2 (Hellenic Parliament Library, hdl 20.500.14199/18405387).
+1 _KIND image
+1 OBJE @M8@
+1 _ANAL This is the 40-day memorial notice for "Angeliki M. Vratsanou", placed by her husband Menas Vratsanos, the children and her brothers and sisters. Her name, her husband's name and the date, forty days after her death on 20 April 1926, make it the same family as the funeral notice by the record's own words, and it adds the church, Panagia Chrysokastriotissa in Plaka.
+1 _ANAL Here her husband is printed without his initial. That shows a newspaper could print Menas S. Vratsanos as plain "Menas Vratsanos", so the lack of an "S." in the Athens items of 1927 to 1937 does not by itself rule him out of them.
+0 @SR20@ SOUR
+1 TITL Doctoral dissertation, 1961: "Spyros M. Vratsanos"
+1 PUBL Fordham University Ph.D. dissertation, 1961 (University Microfilms Mic 61-1587), title page.
+1 _KIND image
+1 _ANAL This is Spyros's Ph.D. dissertation at Fordham, 1961, signed "Spyros M. Vratsanos", with a B.S. from Athens University, 1950, and an M.S. from Adelphi College, 1956. It is his own statement, and its degrees are what join the Columbia listings and American Men & Women of Science to him. It says nothing about his parents; its "M." agrees with the "Minas" of his 1954 arrival.
+1 OBJE @M169@
+1 OBJE @M168@
+1 OBJE @M9@
+1 OBJE @M112@
+1 OBJE @M113@
+0 @SR21@ SOUR
+1 TITL 1927: a newspaper describes the "Vratsanos ouzeri" on Evripidou Street
+1 PUBL Εσπερινή (Esperini), Athens, 20 November 1927, p. 5 (Hellenic Parliament Library, hdl 20.500.14199/3617451).
+1 _KIND image
+1 _ANAL This is an Athens evening paper's feature of November 1927 on "the Vratsanos ouzeri" in Evripidou Street, whose owner made his own ouzo, and it gives no first name. It is matched to Menas only by surname, trade and street, since in 1937 tickets were sold at "the distillery of Menas Vratsanos, Evripidou 24".
+1 _ANAL If the shop was his, it shows Menas S. making and selling ouzo in central Athens a year after Angeliki's death. The same craft may possibly link him to the older Menas N. Vratsanos of Kea, a distiller.
+1 OBJE @M190@
+0 @SR22@ SOUR
+1 TITL 1934: "Menas Vratsanos, ouzo seller" asks for his wife Zografia's burial to be stopped
+1 PUBL Η Πρωία (I Proia), Athens, 2 September 1934, p. 6 (hdl 20.500.14199/18531762); also Ημερήσιος Κήρυξ, 2 September 1934, p. 5, «Συνεπεία αμβλώσεως» (hdl 20.500.14199/7862247).
+1 _KIND image
+1 _ANAL Two Athens papers of 2 September 1934 name a "Menas Vratsanos, ouzo seller" whose wife Zografia died in Athens in 1934, when she was living apart from him. They give no initial, children or address, so the link to Menas S. rests on the name, the city and the ouzo trade of the Evripidou Street shop. If he is Spyros's father, Menas married again after 1926, and Zografia was Spyros's stepmother for some of the years between 1926 and 1934.
+1 OBJE @M208@
+1 OBJE @M46@
+1 OBJE @M47@
+1 OBJE @M48@
+0 @SR23@ SOUR
+1 TITL 1937: tickets for a trip to Kea on sale at "the distillery of Menas Vratsanos, Evripidou 24"
+1 PUBL Η Εθνική (I Ethniki), Athens, 14 July 1937, p. 2 (hdl 20.500.14199/7397198); a similar notice in Ακρόπολις, 22 July 1937, gives Evripidou 22.
+1 _KIND image
+1 OBJE @M17@
+1 OBJE @M63@
+1 OBJE @M64@
+1 _ANAL An Athens notice of July 1937 sells tickets for a trip to Kea at "the distillery of Menas Vratsanos, Evripidou 24" and at the offices of the magazine Eikonografimeni; a fuller notice in Akropolis says the writer Dimos Vratsanos would lead the trip and lay a wreath at Kea's war memorial. It names a Menas Vratsanos without his initial, so the link to Menas S. is by name, city and the Evripidou Street ouzo trade of 1927.
+1 _ANAL It ties the distillery to both possible families at once. Kea is where Spyridon, son of Menegos, lived in 1879; and Dimos, director of Eikonografimeni, is named in 1916 as a son of Themistoklis and Erato of the Psara family, and so was a brother of Spyridon Th. Selling the tickets may mean Menas was Dimos's kinsman, possibly his nephew, or may mean only that Menas came from Kea or knew Dimos through business; the notice does not say which.
+0 @SR24@ SOUR
+1 TITL Newspaper notice, 1937: a second notice for the Kea trip
+1 PUBL Ακρόπολις, Athens, 22 July 1937, p. 2 (Hellenic Parliament Library, hdl 20.500.14199/2050998).
+1 _KIND image
+1 OBJE @M18@
+1 _ANAL This second notice for the same trip, in Akropolis of 22 July 1937, sells tickets at "the Vratsanos drinks works, Evripidou 22". It gives only the surname and a number of 22 rather than 24, which probably refers to the same shop. It adds no new tie of its own, but it confirms that the ticket office for the Kea trip was the Vratsanos business on Evripidou Street.
+0 @SR25@ SOUR
+1 TITL 1908: funeral notice of Themistoklis N. Vratsanos, father of Spyridon Th.
+1 PUBL Χρόνος (Chronos), Athens, 17 July 1908, p. 2 (hdl 20.500.14199/4017940); clerk: Πρωία, 27 April 1896, and Εμπρός, 18 December 1904.
+1 _KIND image
+1 _ANAL This is the funeral notice of Themistoklis N. Vratsanos, a retired naval lieutenant-commander, placed in Athens in July 1908 by his wife Erato and their children, among them Spyridon Th. Vratsanos. It proves Spyridon Th.'s parents by its own words, and Erato's death notice of 1916 calls the family "the great Psara family". It does not mention Menas S. or Spyros's family. Spyridon Th. is weighed as Menas's father only because he was a Spyridon Vratsanos in Athens at the right time (a Finance Ministry clerk from 1896 to 1904), and because a Menas Vratsanos's distillery sold tickets in 1937 for a trip led by his brother Dimos.
+1 _ANAL Two points count against him. The notice lists the grandchildren without names, so it cannot show whether Spyridon had a son Menas; and no Menas appears in any known line of the Psara family, while Greek custom would probably have named Spyridon Th.'s first son Themistoklis, after his father. If Menas S. was his son, he was probably a younger son named for someone else.
+1 OBJE @M238@
+0 @SR26@ SOUR
+1 TITL 1884: Menas N. Vratsanos marries Evdokia Aivalioti at Chalkida
+1 PUBL Ακρόπολις (Akropolis), Athens, 26 June 1884, p. 4 (hdl 20.500.14199/2055973); bankruptcy: Ερμής, 30 March 1910, p. 4 (hdl 20.500.14199/4022613).
+1 _KIND image
+1 OBJE @M20@
+1 _ANAL Menas N. Vratsanos married Evdokia, daughter of Captain A. Aivaliotis, at Chalkida in June 1884. The initial N. ties him to the Menas son of N., aged 22, on Kea's 1879 voter list, and rules him out as Menas S. or Menas S.'s father. He matters as a probable relative: the same name, the same island and the same trade. If Menas S. belonged to the Kea family, Menas N. was probably an uncle or cousin, and distilling may have run in the family.
+0 @SR27@ SOUR
+1 TITL 1893: a Tinos distillery hires "Mr Menas Vratsanos from Kea"
+1 PUBL Η Ηχώ της Τήνου (I Icho tis Tinou), Tinos, 29 May 1893 (hdl 20.500.14199/20626326).
+1 _KIND image
+1 _ANAL A Tinos paper of May 1893 says a new distillery had taken on "Mr Menas Vratsanos from Kea" as its specialist, and owed most of the quality of its spirits to him. It gives no initial; the match to Menas N. rests on Kea and the trade, which agree with the 1889 Syros item and his later spirits factory in Piraeus. It shows that a Kea Vratsanos was a skilled distiller a generation before the Evripidou Street shop, which may be where Menas S.'s trade came from if he was a Kea kinsman.
+1 OBJE @M236@
+0 @SR28@ SOUR
+1 TITL Book of press reports, 1889: Menas Vratsanos speaks for the distillers of Syros
+1 PUBL Περὶ Χαριλάου Τρικούπη, ἐκ δημοσιευμάτων ἀπὸ τοῦ Μαΐου 1884 (Athens, 1908), p. 827 (Google Books 4EoOAAAAYAAJ).
+1 _KIND image
+1 OBJE @M22@
+1 _ANAL A book of press reports about Charilaos Trikoupis records that in 1889 Menas Vratsanos and Michael Palmoutsos came as representatives of the spirits distillers and presented a petition. No initial or origin is given; the match to Menas N. rests on the name, the trade and the date, between his marriage in 1884 and his post on Tinos in 1893. If it is him, he already spoke for the distillers of Syros at about 32.
+0 @SR29@ SOUR
+1 TITL Engagement notice, 1906: Marika, daughter of the distiller Menas Vratsanos
+1 PUBL Χρονογράφος, Piraeus, 8 October 1956, p. 2 (Hellenic Parliament Library, hdl 20.500.14199/9833399).
+1 _KIND image
+1 _ANAL A Piraeus paper's archive column, reprinted in 1956, recalls the engagement in October 1906 of Marika, daughter of Menas Vratsanos, "our fellow-citizen" and owner of a spirits factory, to a dentist, Ioannis G. Gkavanozis. It gives no initial; the match to Menas N. rests on the trade and on Piraeus, where he was a churchwarden of Agios Spyridon in 1907. A daughter old enough to be engaged in 1906 fits a man married in 1884. If Menas S. was of the same family, Marika was a cousin of some degree.
+1 OBJE @M237@
+0 @SR30@ SOUR
+1 TITL Commercial newspaper, 1910: Menas Vratsanos declared bankrupt
+1 PUBL Ερμής, Athens, 30 March 1910, p. 4 (Hellenic Parliament Library, hdl 20.500.14199/4022613).
+1 _KIND image
+1 _ANAL A commercial paper lists Menas Vratsanos among those declared bankrupt by the Athens court in March 1910, with a deputy governor of the National Bank of Greece as provisional trustee. It gives neither initial nor trade, so the match to Menas N., the Piraeus spirits manufacturer, is by name and date only and is probable, not proven. If it is him, it may mark the end of his Piraeus factory, years before a Menas Vratsanos ran the Evripidou Street shop in Athens.
+1 OBJE @M187@
+1 OBJE @M188@
+1 OBJE @M189@
+0 @SR31@ SOUR
+1 TITL 1914: three Toufexis men on the voter list of Klima, Skopelos
+1 PUBL Electoral roll of Klima, Skopelos, signed at Skopelos 22 October 1914, p. 5 (Hellenic Parliament Library, item 57ee6781-9013-409e-b285-3017b71b8854).
+1 _KIND image
+1 _ANAL The 1914 voter list of Klima on Skopelos names Konstantinos Toufexis, son of Ioannis, aged 60, a seaman, and Panagiotis, 31, and Antonios, 28, both sons of a Konstantinos. It says nothing of Angeliki. It is a clue only because her 1926 notice names brothers Ioannis, Konstantinos and Panagiotis Toufexis: Panagiotis appears here as a son of Konstantinos, and a Konstantinos and an Ioannis Toufexis of Skopelos appear as brothers on a 1914 passenger list.
+1 _ANAL One point counts against the match. Her notice names no Antonios, though Antonios Toufexis of Klima was alive and in America through the 1920s; this may mean the notice left out a brother, or that Angeliki belonged to another Toufexis family. If she was Konstantinos's daughter, Spyros's mother's family were seafaring people of Skopelos.
+1 OBJE @M240@
+1 OBJE @M25@
+0 @SR32@ SOUR
+1 TITL 1923: Peter Constantine, born on Skopelos in 1884, names his father as "Constantine Tofix"
+1 PUBL U.S. passport application of Peter Constantine, Coahoma County, Mississippi, sworn 9 July 1923 (FamilySearch 1:1:QV5Y-N2P6, image 3:1:3QS7-99D4-5SQF-3); 1919 application, Escambia County, Florida (1:1:QV5B-KPNG).
+1 _KIND image
+1 _ANAL Peter Constantine of Mississippi swore in 1923 that he was born on Skopelos on 25 January 1884 and that his father, "Constantine Tofix", was dead. "Tofix" is probably Toufexis, and the birth year fits Panagiotis, 31, son of Konstantinos, on the 1914 Klima list; his brother Antonios later called him Peter Toufexis. Together these make it near certain that the American Peter Constantine was Panagiotis Toufexis. The record says nothing of Angeliki; it supports her link to the family only by showing that this Konstantinos had a son Panagiotis, one of her brothers' names.
+1 OBJE @M156@
+1 OBJE @M26@
+1 OBJE @M51@
+1 OBJE @M52@
+0 @SR33@ SOUR
+1 TITL Voter list, 1914: the Portaritis men of Glossa, Skopelos
+1 PUBL Electoral roll of Glossa-Platana, Skopelos, 1914, p. 6 (Hellenic Parliament Library, item 581b3c4b-b46b-459d-9d99-54961d04b095).
+1 _KIND image
+1 _ANAL The 1914 voter list of Glossa on Skopelos names seven Portaritis men, two of them called Konstantinos, aged 68 and 40. Angeliki's sister Styliani was the wife of a Konstantinos Portaritis, according to her son's banns of 1953, but the list names no wives, so neither man can be called her husband from this record. It is a clue to place only: Portaritis was a Glossa surname, Peter Constantine was born at Glossa, and if Styliani married a Glossa man, that probably points the sisters' family to Skopelos as well.
+1 OBJE @M239@
+1 OBJE @M27@
+0 @SR34@ SOUR
+1 TITL US passport application, 1919: Peter Constantine, born at Glossa
+1 PUBL US passport application, State of Florida, 21 July 1919 (FamilySearch 1:1:QV5B-KPNG, image 591).
+1 _KIND image
+1 _ANAL Peter Constantine's application of 1919 gives his birthplace as Glossa on Skopelos, about 1884, and says he was a merchant in Pensacola, Florida, going to Greece because his wife was sick. It does not name his father, as the 1923 application does, so what it adds is the village: Glossa, the home of the Portaritis family and of his brother Antonios's wife in 1938. It names no sisters, so it says nothing directly about Angeliki.
+1 OBJE @M155@
+1 OBJE @M28@
+1 OBJE @M49@
+1 OBJE @M50@
+0 @SR35@ SOUR
+1 TITL New York passenger list, S.S. Republic from Naples, arriving 25 May 1906, page 66, line 26: Georg Papajanopoulos, 20, of Samos
+1 PUBL US National Archives T715 roll 716; FamilySearch https://www.familysearch.org/ark:/61903/1:1:JFCB-H2F
+1 _KIND image
+1 _ANAL "Georg Papajanopoulos", 20, of Samos, landed in New York in May 1906 on his way to an uncle in Philadelphia. The list gives no village or parents, so it is matched to George Poole by name, age and island, and by his own statement on landing in 1911 that he had been in the United States before, in Philadelphia; no other man of this name from Samos arrived at Ellis Island between 1900 and 1911. It is very probably him, and if so his first stay in America began at about 19, before he went home to Samos about 1909.
+1 OBJE @M222@
+1 OBJE @M223@
+1 OBJE @M34@
+1 OBJE @M35@
+1 OBJE @M45@
+1 OBJE @M95@
+0 @SR36@ SOUR
+1 TITL Address of the inhabitants of Kea to Governor Kapodistrias, Kea, 25 June 1830, with its signers, Γενική Εφημερίς της Ελλάδος, 1830, pp. 380-381
+1 PUBL Γενική Εφημερίς της Ελλάδος, Aegina, 1830; Internet Archive
+1 _KIND image
+1 _ANAL Among about 200 inhabitants of Kea who signed the island's address to Governor Kapodistrias in June 1830 is "Men. Bratzanos". The abbreviation is probably Menegos, and he is matched to the father of Spyridon Vratzanos, son of Menegos, born on Kea about 1830, only by name and island. If both links hold, the Kea Vratsanos family had a Menas by 1830, which would fit the names Menas and Spyridon later carried by Menas S. and his son Spyros. The address does not say whether the family was old on Kea or came there after Psara fell in 1824.
+1 OBJE @M167@
+1 OBJE @M166@
+1 OBJE @M165@
+0 @SR37@ SOUR
+1 TITL Scientific papers by S. M. Vratsanos, 1958 to 1986 (Archives of Biochemistry and Biophysics, Nature, Journal of Biological Chemistry, Science, Proceedings of the National Academy of Sciences, Journal of Dental Research and others)
+1 PUBL Europe PMC, search AUTH:"Vratsanos SM", https://europepmc.org
+1 _KIND index
+1 _ANAL This is an index of scientific papers by S. M. Vratsanos from 1958 to 1986. The author's name and the laboratories, Fordham in the late 1950s and Columbia's medical and dental schools afterwards, match the career in his dissertation and Columbia's listings, so the papers are very probably all his. They date his work, on enzymes from 1958 and on tooth decay from 1981 to 1986, and say nothing about his family.
+0 @SR38@ SOUR
+1 TITL Columbia University announcements, 1964 to 1992, and Columbia-Presbyterian Medical Center annual reports: Spyros M. Vratsanos
+1 PUBL Columbia University; Internet Archive full text
+1 _KIND index
+1 _ANAL Columbia's announcements list Spyros M. Vratsanos as Assistant Professor of Microbiology about 1964, with the degrees B.S. Athens 1950, M.S. Adelphi 1956 and Ph.D. Fordham 1961, and later as a senior research associate (1983) and special lecturer (1992) in the dental school. The degrees are the same as on his dissertation's title page, which joins the Columbia man to the Athens graduate by the records' own words. They add the span of his Columbia career, to 1992, when he was 72.
+1 OBJE @M215@
+1 OBJE @M216@
+1 OBJE @M217@
+1 OBJE @M99@
+1 OBJE @M100@
+1 OBJE @M101@
+0 @SR39@ SOUR
+1 TITL New York passenger list, S.S. Vulcania from Patras, arriving 24 June 1938, list 7, line 4: Antonios Toufexis, 50, of Klima
+1 PUBL US National Archives T715; FamilySearch https://www.familysearch.org/ark:/61903/1:1:2424-TM3
+1 _KIND image
+1 _ANAL Antonios Toufexis, 50, of Klima, returned to Greenville, Mississippi, in June 1938, leaving his wife Marigo at Glossa and going to "Peter Toufexis, brother", 806 Nelson Street. By its own words this record joins the Klima Toufexis family of the 1914 voter list to Peter Constantine of the passport applications: they were brothers. It says nothing of Angeliki, and the absence of an Antonios among her brothers in 1926 may count against her place in this family.
+1 OBJE @M224@
+1 OBJE @M225@
+1 OBJE @M38@
+1 OBJE @M39@
+0 @SR40@ SOUR
+1 TITL New York passenger list, S.S. Themistokles from Piraeus, 15 December 1913, list 7, line 22: Constantinos Toufexis, 25, of Skopelos
+1 PUBL US National Archives T715; FamilySearch
+1 OBJE @M40@
+1 OBJE @M41@
+1 _KIND image
+1 OBJE @M53@
+1 _ANAL Konstantinos Toufexis, 25, a cook from Skopelos, arrived in New York in January 1914, naming his brother Ioannis at home; he had lived in New Haven from 1910 to 1912. Two of Angeliki's brothers were named Konstantinos and Ioannis, so these two may be her brothers, but they are matched by names and island only: the list gives no father or village. These are common Greek names, so the match rests on finding all three brothers' names together in one Skopelos family, and on nothing in this record alone.
+0 @SR42@ SOUR
+1 TITL Ραδιοτηλεόρασις (Greek radio and television weekly), 1 March 1970, p. 5: «Τα ένζυμα και ο μηχανισμός της ζωής», a radio discussion with Dr Spyros Vratsanos
+1 PUBL Hellenic Parliament Library digital newspapers
+1 OBJE @M54@
+1 OBJE @M55@
+1 OBJE @M56@
+1 _KIND image
+1 _ANAL This article names "Dr Spyros Vratsanos", professor of microbiology at Columbia's medical school, who worked on enzymes. It gives no birth date or parents, so it is tied to Spyros Menas Vratsanos by his name, his Columbia post and his enzyme research, which other records give for the man born in Athens on 10 April 1920. Its photograph is the earliest known picture of him, and the face in the Columbia dental school yearbooks of the 1970s matches it. It shows that by 1970 he was known in Greece as a Greek scientist working abroad.
+0 @SR43@ SOUR
+1 TITL Ραδιοτηλεόρασις, 15 February 1970, p. 5: «Η επιστήμη και το ραδιόφωνο», on Greek scientists abroad heard on Greek radio
+1 PUBL Hellenic Parliament Library digital newspapers
+1 OBJE @M140@
+1 OBJE @M141@
+1 OBJE @M142@
+1 OBJE @M57@
+1 _KIND image
+1 _ANAL This one sentence names "Dr Spyros Vratsanos", professor of microbiology at Columbia, known for his work on enzymes, so it is about Spyros by the same name, post and field as the radio article of two weeks later. It adds only that he was one of a series of Greek scientists abroad heard on Greek radio in early 1970.
+0 @SR44@ SOUR
+1 TITL New York passenger list, Megali Hellas from Piraeus, arriving 22 February 1920, line 24: Antonios Toufexis, 35, of Skopelos
+1 PUBL US National Archives T715; FamilySearch https://www.familysearch.org/ark:/61903/3:1:3Q9M-C9T4-L9KG-5
+1 _KIND image
+1 _ANAL This passenger list is about Antonios Toufexis, 35, of Skopelos, whose wife Marigo stayed on the island. It names no one in Spyros's family. He is linked to it only through his brother Peter Constantine (Panagiotis Toufexis), and Panagiotis is linked only because his name matches a brother named in Angeliki Toufexi's 1926 funeral notice. Antonios himself is not among the brothers that notice names, although later records show him alive in 1940. So if Angeliki was a daughter of Konstantinos Toufexis of Klima, Antonios was probably her brother and was left out of the notice; if he was not her brother, the Skopelos link is weaker.
+0 @SR45@ SOUR
+1 TITL 1940 US census, Greenville, Washington County, Mississippi, ED 76-18, sheet 12A, line 28: Tony Tofexis, 54
+1 PUBL US National Archives; FamilySearch https://www.familysearch.org/ark:/61903/1:1:VB3N-X5W
+1 _KIND index
+1 _ANAL "Tony Tofexis", 54, of Greenville, Mississippi, matches Antonios Toufexis by name, by age (35 in 1920) and by town, since his brother Peter Constantine lived in Greenville. The census says he lived there in 1935 as well, which agrees with his own later statement that he lived in Greenville until 1937. It tells nothing directly about Angeliki or Spyros.
+0 @SR46@ SOUR
+1 TITL Χρονογράφος (Piraeus), 7 March 1930, p. 3: court summons against Menas S. Vratsanos of Athens
+1 PUBL Hellenic Parliament Library digital newspapers
+1 _KIND image
+1 _ANAL This summons names "Menas S. Vratsanos, resident of Athens", the same name and initial as the husband in Angeliki's 1926 funeral notice, in the same city four years later. That is a match by name, initial and place, not proof, but it is the only record after 1926 that gives the initial S., so it shows that a Menas S. still lived in Athens in 1930. A suit on an unpaid bill fits a man in trade, such as the Vratsanos who sold ouzo on Evripidou Street, but the summons does not give his trade, so the two may or may not be the same man.
+1 OBJE @M183@
+1 OBJE @M184@
+1 OBJE @M185@
+1 OBJE @M186@
+0 @SR47@ SOUR
+1 TITL Νέα Ελλάς, 2 July 1916, p. 2: death of Erato Th. Vratsanou, widow of Themistoklis Vratsanos, naming her children
+1 PUBL Hellenic Parliament Library digital newspapers
+1 OBJE @M60@
+1 _KIND image
+1 _ANAL This death notice is about Erato, born Veaki, widow of Themistoklis Vratsanos of the Psara family. It does not name Menas, Angeliki or Spyros, so it does not prove anything about Spyros's family; it is a clue about a possible relative. Among her children it lists "Spyr. Vratsanos", who as the son of a Th. Vratsanos is Spyridon Th., one of the two men who may be Menas S. Vratsanos's father. It also names her son "Dim. Vratsanos, director of the Eikonografimeni". The same magazine sold the tickets for the 1937 trip to Kea together with the distillery of a Menas Vratsanos on Evripidou Street, so this notice is what makes Spyridon Th. and the Dimos of that trip brothers. If Menas S. was Spyridon Th.'s son, then Spyros was a great-grandson of Themistoklis and Erato and the family was the Psara family. But the notice names no grandchildren, the 1937 item does not give Menas's initial, and the trip went to Kea, where another Spyridon Vratsanos, son of Menegos, lived in 1878 to 1883; so the same trip may point to the Kea line just as well. The notice shows only that Spyridon Th. was alive in Athens in July 1916 and belonged to a well-known family there.
+0 @SR48@ SOUR
+1 TITL ΣΑΜΟΣ (newspaper), 13 October 1934, p. 4: forced auction of land at Xirokampos, Neo Karlovasi
+1 PUBL Hellenic Parliament Library digital newspapers
+1 _KIND image
+1 _ANAL The auction notice names "the heirs of Xenophon Papagiannopoulos" as owners of land at Xirokampos, Neo Karlovasi. It does not say which Xenophon, so it is tied to George Poole's father only by name and town; George wrote that his father died in 1901, and "heirs" fits a man long dead. If it is the same family, then George and his sisters probably still held their father's land in 1934, while George was living on Samos.
+1 OBJE @M196@
+0 @SR49@ SOUR
+1 TITL ΣΑΜΟΣ (newspaper), 29 May 1936, p. 2: «Ν. Καρλόβασι, Γυμναστικαί επιδείξεις», the commercial school's annual display
+1 PUBL Hellenic Parliament Library digital newspapers
+1 _KIND image
+1 _ANAL "Polyx. Papagiannopoulou", who led Greek dances at the commercial school's display at Neo Karlovasi in May 1936, is matched to Polyxeni Poole only by name and town. Two weeks later the same school's results list "Papagiannopoulou G. Polyxeni", daughter of a G., so the dancer was probably the same girl, George's elder daughter, then about fifteen.
+1 OBJE @M197@
+0 @SR50@ SOUR
+1 TITL ΣΑΜΟΣ (newspaper), 15 June 1932, p. 3: exams of the First Primary School of Neo Karlovasi, the school play «Φρού-Φρού»
+1 PUBL Hellenic Parliament Library digital newspapers
+1 _KIND image
+1 _ANAL "The little pupil Polyxeni Papagiannopoulou", who played the lead in the school play of the First Primary School of Neo Karlovasi in 1932, is matched to Polyxeni Poole by name, town and age: she was about eleven then. The item gives no parent, so it is probably her but is not proven. With the 1936 items it may show that she went to school at Karlovasi from primary school to commercial school.
+1 OBJE @M195@
+0 @SR51@ SOUR
+1 TITL Funeral notice of Maria G. Papagiannopoulou (Mary Poole), Εθνικός Κήρυξ, New York, 29 October 1957, p. 4
+1 PUBL Εθνικός Κήρυξ (New York); Hellenic Parliament Library digital newspapers
+1 OBJE @M66@
+1 _KIND image
+1 _ANAL This funeral notice is about Nina's mother herself: it names "Maria G. Papagiannopoulou or Mary Poole, from Karlovasi on Samos", and her children Polyxeni, Xenophon and Ourania, the same three children who came to New York with George and Mary in 1946. It is the record that gives her family of birth, because it names her brother Ioannis and his wife Smaragda Paneri. A brother's surname is normally the father's surname, so Mary was very probably born Maria Paneri, though the notice does not say "born Paneri" in so many words. It also shows that Ourania (Nina) was still unmarried in October 1957, a few months before her wedding, and that Polyxeni was by then the wife of Ioakeim Dimitriadis.
+0 @SR52@ SOUR
+1 TITL Funeral notice of Giangos Ant. Paneris of Neo Karlovasi, Εθνικός Κήρυξ, New York, 5 February 1964, p. 6
+1 PUBL Εθνικός Κήρυξ (New York); Hellenic Parliament Library digital newspapers
+1 OBJE @M67@
+1 OBJE @M68@
+1 _KIND image
+1 _ANAL This notice names "Giangos Ant. Paneris" of Neo Karlovasi, with his wife Smaragda. Mary Poole's 1957 notice names her brother Ioannis with his wife Smaragda, so the two names together make it very probable that this is the same man, Mary's brother. Its value is the initial "Ant.": it gives his father as Antonios, and so Mary's father was very probably an Antonios Paneris too. It also places his death in Miami in February 1964.
+0 @SR53@ SOUR
+1 TITL Πρωία, 10 January 1884, p. 4: resolution of the Kea municipal council thanking the mayor, with the councillors' signatures
+1 PUBL Hellenic Parliament Library digital newspapers
+1 _KIND image
+1 _ANAL "Spyr. Vratsanos" signed as a member of the Kea municipal council at the end of 1883. No father's name is given, so he is matched to Spyridon, son of Menegos, only by name and island; no other Spyridon Vratsanos is known on Kea then. The council spells the name Βρατσάνος, as the Athens family did, where the Kea lists write Βρατζάνος, so the two spellings may be one surname. If this Spyridon was Menas S.'s father, it shows him as a man of some standing on Kea in the 1880s.
+1 OBJE @M191@
+1 OBJE @M204@
+1 OBJE @M205@
+1 OBJE @M206@
+0 @SR54@ SOUR
+1 TITL 1950 US census, Kings County, New York, ED 24-2076, sheet 12, lines 7 to 10: household of John Paneris (indexed Pandris), 617 Metropolitan Avenue
+1 PUBL US National Archives, 1950census.archives.gov
+1 _KIND image
+1 _ANAL This census household is matched to Ioannis Paneris by name and age, and by its people: the wife is "Emerald", the English meaning of Smaragda, his wife's name in both funeral notices, and the elder son is Anthony, an English form of Antonios, the name of a son in the 1964 notice. That makes it very probably Mary's brother's household. It shows him in Brooklyn in 1950, near his sister's family on Clinton Avenue, working as a shipping clerk in the fish trade.
+1 OBJE @M209@
+1 OBJE @M70@
+0 @SR55@ SOUR
+1 TITL Ελληνική, 6 October 1932, p. 3: board of the Organisation of Old Soldiers of Greece
+1 PUBL Hellenic Parliament Library digital newspapers
+1 OBJE @M71@
+1 _KIND image
+1 _ANAL The board list names only "Menas Vratsanos", with no initial, so it is a clue, not a record of Menas S. Two men of the name are known: Menas N., born about 1857, and Menas S. of Athens. The Organisation of Old Soldiers was for veterans of the wars of 1912 to 1922, when Menas N. would have been 55 or older, so if this Menas served in those wars he was more probably the younger man. If so, Menas S. may have been a soldier in those years.
+0 @SR56@ SOUR
+1 TITL Χρονογράφος (Piraeus), 10 April 1928, p. 4: elections of the association of cognac and spirits makers of Piraeus and Athens
+1 PUBL Hellenic Parliament Library digital newspapers
+1 OBJE @M72@
+1 _KIND image
+1 _ANAL This notice names "Menas Vratsanos" as vice-president of the association of cognac and spirits makers of Piraeus and Athens in 1928, with no initial. Both known men of the name were in the spirits trade, but Menas N. was declared bankrupt in 1910 and would have been about 71, while a Vratsanos made his own ouzo on Evripidou Street in 1927 and a Menas Vratsanos had a distillery there in 1937. So it is probably Menas S. If so, it shows him a leading figure in his trade two years after Angeliki's death.
+0 @SR57@ SOUR
+1 TITL Χρονογράφος (Piraeus), 10 December 1957, p. 2: "fifty years ago" column reprinting 10 December 1907, the church of Agios Spyridon, Piraeus
+1 PUBL Hellenic Parliament Library digital newspapers
+1 _KIND image
+1 _ANAL This reprinted 1907 item names "Menas Vratsanos" as a churchwarden of Agios Spyridon in Piraeus, with no initial. It is placed with Menas N., because he lived in Piraeus in 1878 and ran a spirits factory there until 1910, and no record places Menas S. anywhere before 1926. It is therefore a record of a possible relative, not of Spyros's father.
+1 OBJE @M241@
+0 @SR58@ SOUR
+1 TITL ΣΑΜΟΣ (newspaper), 12 March 1880: a Neo Karlovasi deed of 17 September 1874 witnessed by the ship's captain Antonios Il. Paneris
+1 PUBL Hellenic Parliament Library digital newspapers
+1 _KIND image
+1 _ANAL The deed names Antonios Il. Paneris, son of Ilias, a merchant ship's captain living at Neo Karlovasi in 1874. Mary Poole's father is known only as Antonios Paneris of Neo Karlovasi, so this is a match by name and town alone; there may have been more than one Antonios Paneris there. If he was Mary's father, he was a sea captain old enough to witness deeds in 1874, and his children Ioannis (born 1888) and Pigi (born about 1898) were born when he was well into middle age.
+1 OBJE @M192@
+0 @SR59@ SOUR
+1 TITL School manuscript of Ilias Nikolaou Paneris, Neo Karlovasi, 1830s to 1841, with his dedication to his grandson, 25 March 1895 (University of the Aegean, Hellanicus repository, hdl 11610/16679), pp. 155 to 156
+1 PUBL University of the Aegean Library, Hellanicus digital repository
+1 OBJE @M75@
+1 OBJE @M76@
+1 _KIND original
+1 _ANAL The manuscript's own words prove that Ilias Nikolaou Paneris of Neo Karlovasi had a grandson, Ilias son of Antonios Paneris, in 1895, so an Antonios son of Ilias was a father by then. It does not name Ioannis, Pigi or Mary, so it does not prove that this Antonios was their father. It agrees with the 1874 deed's "Antonios Il. Paneris", which makes it probable that one Antonios, son of Ilias, lived at Neo Karlovasi from the 1870s to the 1890s. If he was Mary's father, then Ilias was her grandfather and Nikolaos her great-grandfather.
+0 @SR60@ SOUR
+1 TITL 1950 US census, Greenville, Washington County, Mississippi, ED 76-32, p. 71, line 10: Pete Constantine (FamilySearch index 1:1:6FMW-VFHG)
+1 PUBL US National Archives, 1950census.archives.gov; FamilySearch index
+1 _KIND image
+1 _ANAL "Pete Constantine", 67, born in Greece, a cafe owner in Greenville, Mississippi, is matched to Panagiotis Toufexis by name and town: his brother Antonios gave "Brother Peter Constantine, Greenville" in 1940. The age fits a birth about 1883 or 1884, as his passport application and the 1914 Skopelos voter list give it. It adds that he was alive in 1950 and married to a Mississippi-born wife, Alma. His link to Spyros still rests only on his name matching a brother in Angeliki's 1926 notice.
+1 OBJE @M158@
+1 OBJE @M81@
+1 OBJE @M82@
+0 @SR61@ SOUR
+1 TITL Marriage banns of Epifanis Portaritis, Ασπίς του Άργους, 27 September 1953
+1 PUBL Ασπίς του Άργους; Hellenic Parliament Library digital newspapers
+1 OBJE @M77@
+1 _KIND image
+1 _ANAL These banns name Epifanis Portaritis of Argos, "son of Konstantinos and of Styliani, born Toufexi". Angeliki's 1926 funeral notice names a sister "Styliani Portaritou", so three things agree: the first name, the married surname and the birth surname Toufexi. That makes it very probable that this Styliani was Angeliki's sister, though the banns do not name Angeliki. It shows that by 1953 this branch of the Toufexis family lived in Argos.
+0 @SR62@ SOUR
+1 TITL Death, 40-day and one-year memorial notices of Styliani K. Portaritou, Αργειακόν Βήμα, Argos, 12 and 26 March 1972 and 25 February 1973
+1 PUBL Αργειακόν Βήμα; Hellenic Parliament Library digital newspapers
+1 OBJE @M78@
+1 OBJE @M79@
+1 OBJE @M80@
+1 _KIND image
+1 _ANAL These notices name Styliani K. Portaritou of Argos, who died "at a great age" in February 1972, thanked by the family of Epifanis Portaritis. The banns of 1953 name Epifanis's mother as Styliani, born Toufexi, and his father as Konstantinos, which explains the initial K., so these notices are very probably about the same woman, Angeliki's sister. They add her death in Argos in 1972; "a great age" fits a woman born before 1900, as a sister of Angeliki (born about 1898) would be.
+0 @SR63@ SOUR
+1 TITL New York passenger list, S.S. Vulcania sailing from Alexandria 19 October 1946, arriving 1 November 1946, list of US citizens, list 41: John Antonios Paneris
+1 PUBL US National Archives; Statue of Liberty–Ellis Island Foundation passenger search
+1 _KIND image
+1 _ANAL This list names "John Antonios Paneris", 58, naturalised at Newark in 1928, care of Charles Paneris in New York. The name with his father's name Antonios, his age and his Newark naturalisation match Ioannis Paneris, Mary Poole's brother. He came on the Vulcania that brought Mary, George and their children to New York, so brother and sister probably made the journey together.
+1 OBJE @M162@
+1 OBJE @M83@
+0 @SR64@ SOUR
+1 TITL The Dental Columbian, yearbook of the Columbia University School of Dental and Oral Surgery, 1973 to 1990: photographs and mentions of "Dr. Vratsanos"
+1 PUBL Columbia University; Internet Archive
+1 _KIND image
+1 _ANAL The yearbooks name only "Dr. Vratsanos", so this is not a record that names Spyros in full. It is very probably him because the photographs match the face in his 1970 Greek photograph, he worked at Columbia's dental school from 1981 to 1986, and the 1990 mention of work with D. Fine fits a 1992 patent he held with Daniel H. Fine of Columbia. Read that way, the yearbooks show him teaching biochemistry at the dental school from 1973 into the 1990s.
+1 OBJE @M171@
+1 OBJE @M170@
+1 OBJE @M84@
+1 OBJE @M96@
+1 OBJE @M97@
+1 OBJE @M98@
+0 @SR65@ SOUR
+1 TITL New York passenger list, S.S. Dante Alighieri from Naples, arriving 28 September 1916, list 12, lines 14 to 16: Pigi, Ciriaco and Joannis Paneris of Samos
+1 PUBL US National Archives; Statue of Liberty–Ellis Island Foundation passenger search
+1 OBJE @M160@
+1 OBJE @M159@
+1 OBJE @M85@
+1 OBJE @M86@
+1 OBJE @M87@
+1 OBJE @M88@
+1 _KIND image
+1 _ANAL Three Paneris of Samos, Pigi, Ciriaco (Kyriakos), 25, and Joannis, each named their father as Antonios on Samos. "Joannis" matches Ioannis, son of Antonios, of Neo Karlovasi by name, father's name and island, so this is very probably his first arrival, but the list gives no age for him. Travelling together with the same father's name, the three were probably brother, brother and sister. If so, Mary Poole, Ioannis's sister, was their sister as well, and she stayed on Samos when they left.
+0 @SR66@ SOUR
+1 TITL New York passenger list, S.S. Vulcania from Patras 20 January 1933, arriving 2 February 1933, list of US citizens, list 4: John Antonios Paneris
+1 PUBL US National Archives; Statue of Liberty–Ellis Island Foundation passenger search
+1 _KIND image
+1 _ANAL "John Antonios Paneris", 45, returning to the United States in 1933, gave as his contact "Charles Paneris, brother, 383 Plane St., Newark". The name with Antonios and the age fit Ioannis Paneris. The record itself proves that this John had a brother Charles in Newark. Since Kyriakos Paneris travelled with Ioannis in 1916, Charles was probably Kyriakos under an American name.
+1 OBJE @M235@
+1 OBJE @M89@
+0 @SR67@ SOUR
+1 TITL New York passenger list, S.S. Themistocles, arriving 12 December 1916, list 25: Eleni Kasiotou of Karlovasi and her children
+1 PUBL US National Archives; Statue of Liberty–Ellis Island Foundation passenger search
+1 OBJE @M152@
+1 OBJE @M153@
+1 OBJE @M90@
+1 OBJE @M91@
+1 _KIND image
+1 _ANAL Eleni Kasiotou, 40, of Karlovasi, named "her uncle Antonios Paneris, Karlovasi" as her nearest relative when she left for America in 1916. The list does not say which Antonios, so he is matched to Mary Poole's father by name and town only. If he is the same man, he was alive at Karlovasi at the end of 1916, and Eleni and her children were cousins of Mary.
+0 @SR68@ SOUR
+1 TITL New York passenger list, S.S. Verdi sailing from Buenos Aires 8 March 1911, arriving 4 April 1911, line 1: Jorge Pappagiannopoula
+1 NOTE The Verdi (built 1907 by Workman, Clark at Belfast, 7,120 tons) belonged to the Liverpool, Brazil and River Plate Steam Navigation Company, managed by Lamport and Holt, and ran between New York and Buenos Aires by way of Bahia, Rio de Janeiro, Santos and Montevideo. A German submarine sank her off Ireland on 22 August 1917.
+1 PUBL US National Archives; Statue of Liberty–Ellis Island Foundation passenger search
+1 _KIND image
+1 _ANAL "Jorge Pappagiannopoula", 25, single, a waiter born at Samos, who had been in Philadelphia before, matches George Poole by age (he was born in 1886), birthplace, work and his earlier stay in Philadelphia. Ten days later George enlisted in the US Army as a waiter of 25. The list gives his height as 6 feet, where the army papers say 5 feet 9 3/4 inches, the one detail that does not agree. Read with the other records, it fills the gap between his visit home to Samos about 1909 and his enlistment, and shows that he was in Buenos Aires in between.
+1 OBJE @M230@
+1 OBJE @M231@
+1 OBJE @M92@
+1 OBJE @M93@
+1 OBJE @M94@
+0 @SR69@ SOUR
+1 TITL Certificate and record of marriage no. 25238, Manhattan, New York City, 10 July 1920: Theodoros Haralambides and Piggi Paneri
+1 PUBL NYC Municipal Archives, Historical Vital Records
+1 OBJE @M102@
+1 OBJE @M103@
+1 _KIND original
+1 _ANAL This certificate is about Pigi (Piggi) Paneri, 22, living in Newark, and by its own words names her parents as Anthony (Antonios) Paneris and Melpomeni Papakyriakou. It does not name Mary or Ioannis. Pigi is tied to them because she came with Ioannis and Kyriakos in 1916, all three naming their father Antonios of Samos. If she was their full sister, Melpomeni Papakyriakou may also have been Mary Poole's mother, though no record names Mary's mother.
+0 @SR70@ SOUR
+1 TITL Newark, New Jersey, city directory, 1930, p. 871: Paneris John
+1 PUBL Internet Archive
+1 _KIND image
+1 _ANAL "Paneris John" of Paneris and Pappastamatis, grocers at 281 Plane Street, Newark, matches Ioannis Paneris by name and city: he was naturalised at Newark in 1928, and his brother Charles lived at 383 Plane Street in 1933. It is probably him, and shows he ran a grocery in Newark between his naturalisation and his journey to Greece in 1932.
+1 OBJE @M210@
+1 OBJE @M104@
+0 @SR71@ SOUR
+1 TITL Adelphi College student newspapers (The Delphian; Adelphi Evening News), 1954 to 1962: items on Spyros Vratsanos
+1 PUBL Adelphi University Archives and Special Collections, digital collections
+1 _KIND image
+1 _ANAL These student newspapers name "Spyros Vratsanos" and say he took his first degree at the University of Athens and his Ph.D. at Fordham in January 1961, which match Spyros's own degrees. So they are about him by name and career, not only by name. They show how he started in America: a research assistant on an industry grant within months of landing in 1954, then a laboratory assistant, then a teacher and assistant professor of chemistry at Adelphi by 1962.
+1 OBJE @M175@
+1 OBJE @M174@
+1 OBJE @M173@
+1 OBJE @M172@
+1 OBJE @M176@
+1 OBJE @M177@
+1 OBJE @M178@
+1 OBJE @M179@
+1 OBJE @M180@
+1 OBJE @M181@
+1 OBJE @M182@
+1 OBJE @M105@
+1 OBJE @M106@
+1 OBJE @M107@
+1 OBJE @M108@
+1 OBJE @M109@
+1 OBJE @M110@
+1 OBJE @M111@
+0 @SR72@ SOUR
+1 TITL ΣΑΜΟΣ (newspaper), 1 August 1901, p. 1: decree no. 233 of Prince Michail Grigoriadis taking land at Neo Karlovasi harbour for a road
+1 PUBL Hellenic Parliament Library digital newspapers
+1 _KIND image
+1 _ANAL The decree names part of "the vineyard (destroyed by phylloxera) of Xenophon P[apa]giannopoulos" at Neo Karlovasi harbour, taken for a road in August 1901. It is matched to George Poole's father by name and town; George wrote that his father died in 1901. If it is the same man, his vineyard was already ruined the year he died, which may be part of why George wrote in 1919 that the family's affairs had been unsettled since his father's death.
+1 OBJE @M193@
+1 OBJE @M194@
+0 @SR73@ SOUR
+1 TITL New York passenger list, S.S. Nea Hellas from Lisbon, arriving July 1940, list 2, line 5: Antonios Toufexis
+1 PUBL US National Archives; Statue of Liberty–Ellis Island Foundation passenger search
+1 _KIND image
+1 _ANAL This list shows a passenger going to "Brother Peter Constantine, Greenville, Miss.", born on Skopelos and aged 53, very probably Antonios Toufexis. It is the record that ties Antonios to Peter Constantine as brothers in the passenger's own words. It also says he had been in the United States from 1904 to 1938 and gives the date June 1940, so he probably left Greenville that month for Greece and turned back at Lisbon. It concerns Spyros only through the possible Toufexis link of his mother Angeliki.
+1 OBJE @M161@
+1 OBJE @M227@
+1 OBJE @M116@
+0 @SR74@ SOUR
+1 TITL New York City marriage index, Brooklyn, 1955, licence 8799: Fonda Poole
+1 PUBL Reclaim the Records, NYC marriage index (nycmarriageindex.com)
+1 _KIND index
+1 _ANAL The index names "Fonda Poole" and a Brooklyn licence number for 1955. It is matched to Nina's brother Xenophon, called Fonda, by his rare name and the borough where the family lived, so it is probably his. In 1957 his mother's funeral notice names him with his wife Evangelia, so this licence was probably for that marriage, but the index line does not name the bride.
+0 @SR75@ SOUR
+1 TITL Kea list of residents liable to personal labour (Προσωπική εργασία κατοίκων), 1878, Institute for Mediterranean Studies Cities Database, records 133 and 1124
+1 PUBL cities.ims.forth.gr (offline; Wayback Machine copies)
+1 OBJE @M118@
+1 OBJE @M119@
+1 _KIND index
+1 _ANAL This 1878 Kea list has two Vratsanos men. "Minas Bratzanos, son of N., 21", living in Piraeus, matches Menas N. Vratsanos by name, father's initial and age. "Spyridon Bratzanos, 44", a retailer on Kea, gives no father's name and is matched to Spyridon son of Menegos (aged 49 on the 1879 voter list) only by name, trade and island; the two ages do not agree, so one of them is wrong. Together the entries show that the names Menas and Spyridon both belonged to Kea Vratsanos families of the 1870s, which is why the Kea line is one of the two candidates for Menas S.'s family.
+0 @SR76@ SOUR
+1 TITL Εσπερινή (Athens), 20 November 1927, p. 5: "When art drags itself through the streets", with the section "The ouzeri of Vratsanos and its regulars"
+1 PUBL Hellenic Parliament Library digital newspapers
+1 OBJE @M145@
+1 OBJE @M120@
+1 OBJE @M121@
+1 _KIND image
+1 _ANAL The feature describes "the ouzeri of Vratsanos" on Evripidou Street, whose owner made his own ouzo, but gives no first name. It is tied to Menas S. by trade, street and date: in 1934 a "Menas Vratsanos, ouzo seller" lived in Athens, and in 1937 a Menas Vratsanos had a distillery at Evripidou 24. So the owner was probably a Menas Vratsanos, and probably Menas S. rather than the older, bankrupt Menas N. The sketch captioned "At Vratsanos's" probably shows the writer Velmos between two priests, the scene Velmos's own weekly describes, and is a picture of the shop's customers, not of Vratsanos.
+0 @SR77@ SOUR
+1 TITL Φραγκέλιο (Athens weekly of N. Velmos), October to November 1927: three items on "the ouzeri of Vratsanos"
+1 PUBL Hellenic Parliament Library digital newspapers
+1 _KIND image
+1 _ANAL Velmos's weekly names the shop as Vratsanos's ouzeri, full of barrels of ouzo, and describes "the smiling Vratsanos" at his till, again with no first name. It is linked to Menas S. by the same reasoning as the 1927 feature, so it is probably about him but not proven. If it is, it shows him serving at his own counter in the autumn of 1927, eighteen months after Angeliki's death, when Spyros was seven. The sketch it describes, by the painter Vitsoris, probably shows Velmos sitting between two priests.
+1 OBJE @M244@
+1 OBJE @M144@
+1 OBJE @M143@
+1 OBJE @M122@
+1 OBJE @M123@
+1 OBJE @M124@
+0 @SR78@ SOUR
+1 TITL Ναυτεμπορική, 10 August 1971, p. 9: membership of the National Council for Scientific Research and Development
+1 PUBL Hellenic Parliament Library digital newspapers
+1 _KIND image
+1 _ANAL This list names "Spyridon Vratsanos, professor of microbiology, Columbia University", so it is about Spyros by name and post. It gives his formal name as Spyridon. By Greek custom a first son takes his paternal grandfather's name, so this supports reading his father's initial "S." as Spyridon. It also shows the Greek government gave him an official role in 1971.
+1 OBJE @M243@
+0 @SR79@ SOUR
+1 TITL Notices of Spyros M. Vratsanos\'s lecture to the Union of Greek Chemists, 17 January 1973: Ναυτεμπορική 14 January 1973 p. 2, Εξπρές and Απογευματινή 16 January 1973
+1 PUBL Hellenic Parliament Library digital newspapers
+1 _KIND image
+1 _ANAL These notices name "Dr Spyros M. Vratsanos", professor of microbiology at Columbia and member of the national research council, so they are about Spyros by name, post and the council he had joined in 1971. The initial "M." is written the Greek way, for the father's name, and agrees with "Minas" on his 1954 passenger list: a Greek newspaper in Athens also gave his father's name as beginning with M. They show him lecturing in Athens in January 1973.
+1 OBJE @M242@
+1 OBJE @M133@
+1 OBJE @M134@
+0 @SR80@ SOUR
+1 TITL Στόχος, 7 February 1985, p. 3: list of those at the 1972 summer meeting of Greek scientists abroad
+1 PUBL Hellenic Parliament Library digital newspapers
+1 _KIND image
+1 _ANAL This 1985 list names "Sp. Vratsanos, professor, microbiologist, USA" among those at the 1972 summer meeting of Greek scientists abroad. It is about Spyros by name and field, and the list also includes Charis Gatos, who sat with him on the 1971 research council. It adds one more of his visits to Greece in the early 1970s.
+1 OBJE @M199@
+0 @SR81@ SOUR
+1 TITL New York City marriage licence index, Manhattan 1947, vol. 45, licence 31187, 23 September 1947: Polly Poole and Jack Demetriades
+1 PUBL City Clerk of New York ledger index; Internet Archive, NYC_Marriage_Index_Manhattan_1947, images n1615 and n540
+1 _KIND index
+1 _ANAL The index gives "Polly Poole" and "Jack Demetriades" the same licence number in Manhattan in September 1947, so they took out a licence to marry each other. It is tied to Nina's sister Polyxeni because in 1950 a Polly, born in Greece, was the wife of Jack Demetrides, and Mary Poole's 1957 notice names her daughter as Polyxeni, wife of Ioakeim Dimitriadis. So it is very probably Polyxeni's marriage, less than a year after she reached New York, with "Jack" as the American form of Ioakeim.
+1 OBJE @M212@
+1 OBJE @M213@
+1 OBJE @M129@
+1 OBJE @M130@
+0 @SR82@ SOUR
+1 TITL ΣΑΜΟΣ (newspaper), 13 June 1936, p. 2: promotion results of the Public Commercial School of Samos at Karlovasi
+1 PUBL Hellenic Parliament Library digital newspapers
+1 _KIND image
+1 _ANAL "Papagiannopoulou G. Polyxeni" passed the second year of the Public Commercial School at Karlovasi in June 1936, third of sixteen. The father's initial G. matches George, and the name, town and age (about fifteen) match his elder daughter, so it is very probably Polyxeni Poole. The initial is what makes this item stronger than the 1932 and May 1936 items, which give no parent.
+1 OBJE @M198@
+0 @SR83@ SOUR
+1 TITL 1950 US census, Queens County, New York, ED 41-674, sheet 14, lines 12 and 13: Jack and Polly Demetrides, 3513 Ditmars Boulevard
+1 PUBL US National Archives, 1950census.archives.gov
+1 _KIND image
+1 _ANAL The census shows "Polly", 28, born in Greece, wife of Jack Demetrides, 38, born in Turkey, in Astoria. It is tied to Polyxeni by the 1947 licence of Polly Poole and Jack Demetriades and by her mother's 1957 notice naming her husband Ioakeim. Her age fits a woman who was 25 in late 1946. It shows that by 1950 she had left her parents' household and was working in a candy factory.
+1 OBJE @M234@
+1 OBJE @M132@
+0 @SR84@ SOUR
+1 TITL Naturalization of John Antonios Paneris, US District Court, Newark: declaration of intention no. 12116 (24 August 1923) and petition, certificate no. 12733 (December 1928)
+1 PUBL US National Archives; FamilySearch, New Jersey naturalization records, film 007778377, images 394 and 395
+1 _KIND image
+1 OBJE @M228@
+1 OBJE @M229@
+1 OBJE @M135@
+1 OBJE @M136@
+0 @SR85@ SOUR
+1 TITL Naturalization of Charles (Ciriacos) Paneris, US District Court, Southern District of New York: declaration of intention no. 377070 (12 May 1936) and petition no. 324848 (21 March 1939)
+1 PUBL US National Archives; FamilySearch, New York district court naturalization records, image group 2060123, images 463 to 465
+1 OBJE @M137@
+1 OBJE @M138@
+1 OBJE @M139@
+1 _KIND image
+0 @SR86@ SOUR
+1 TITL US Social Security Numident: Charles Paneris, born 9 May 1891, died 24 May 1956
+1 PUBL US Social Security Administration; FamilySearch https://www.familysearch.org/ark:/61903/1:1:6K9D-D6JF
+1 _KIND index
+0 @SR87@ SOUR
+1 TITL Connecticut Death Index, 1949 to 2001: Polly Demetriades, died 1972, East Haven, aged 51, spouse Jack
+1 PUBL Connecticut Department of Health; FamilySearch https://www.familysearch.org/ark:/61903/1:1:VZPN-JPZ
+1 _KIND index
+0 @SR88@ SOUR
+1 TITL World War I draft registration card, New York City, Local Board 141, 12 September 1918: Demetrius Elia Eliades
+1 PUBL US National Archives; FamilySearch https://www.familysearch.org/ark:/61903/1:1:7NCL-SGN2
+1 OBJE @M146@
+1 _KIND image
+0 @SR89@ SOUR
+1 TITL World War I draft registration card, Newark, New Jersey, 1917: George Eliades
+1 PUBL US National Archives; FamilySearch https://www.familysearch.org/ark:/61903/1:1:76MY-PK6Z
+1 OBJE @M147@
+1 _KIND image
+0 @SR90@ SOUR
+1 TITL Declaration of intention no. 149517, US District Court, New York, 13 August 1924: George Elia Eliades
+1 PUBL US National Archives; FamilySearch https://www.familysearch.org/ark:/61903/1:1:6Y5Y-Z3WP
+1 OBJE @M148@
+1 _KIND image
+0 @SR91@ SOUR
+1 TITL US Social Security Numident: Helen Sarhosis, also Helen Eliades, born August 1889, Samos; parents Elias Eliades and Irene Paneris
+1 PUBL US Social Security Administration; FamilySearch https://www.familysearch.org/ark:/61903/1:1:6K9V-SS96
+1 _KIND index
+0 @SR92@ SOUR
+1 TITL US Social Security death indexes: Demetrius Eliades, born 2 August 1882, died September 1965, New York; George E. Eliades, born 27 September 1890, died 19 October 1952
+1 PUBL US Social Security Administration; FamilySearch https://www.familysearch.org/ark:/61903/1:1:JR9V-9M5 and https://www.familysearch.org/ark:/61903/1:1:6K99-TYXT
+1 _KIND index
+0 @SR93@ SOUR
+1 TITL Naturalization of Smaragda (Emerald) Paneris, US District Court, Eastern District of New York, Brooklyn: petition no. 470264, witnesses' affidavit of 16 November 1949 and oath of 29 December 1949
+1 PUBL US National Archives; FamilySearch, film 007775718, images 393 to 395
+1 OBJE @M149@
+1 OBJE @M150@
+1 OBJE @M151@
+1 _KIND image
+0 @SR94@ SOUR
+1 TITL Massachusetts marriage record, 1920, vol. 51, p. 478 (Peabody copy, no. 284): Elias Pappas and Kleopatra D. Kassiotis, Lawrence, 21 November 1920
+1 PUBL Massachusetts State Archives; FamilySearch https://www.familysearch.org/ark:/61903/1:1:QLGT-WFDR
+1 OBJE @M154@
+1 _KIND image
+0 @SR95@ SOUR
+1 TITL US Department of Veterans Affairs, Nationwide Gravesite Locator: George Poole, Sgt., US Army, World War I, died 22 June 1950, and Mary Poole, born 15 August 1893, died 28 October 1957, wife of George, Long Island National Cemetery, section H, site 11564
+1 PUBL US Department of Veterans Affairs, https://gravelocator.cem.va.gov
+1 _KIND index
+0 @SR96@ SOUR
+1 TITL US Social Security Numident and claims index: Peggy Haralampides, born 27 March 1897, claim of 17 February 1959; her children Manuel Haralampides, born New York 21 August 1921, and Matilda Haralampides, born New York 12 January 1923, each naming the parents Theodore Haralampides and Peggy Paneris
+1 PUBL US Social Security Administration; index on FamilySearch
+1 _KIND index
+0 @SR97@ SOUR
+1 TITL 1930 US census, Newark, Essex County, New Jersey, ED 7-35, sheet 8A, lines 7-11: household of Theotores Haralampitis
+1 PUBL US National Archives; image FamilySearch
+1 _KIND image
+1 _ANAL The household of Theotores "Haralampitis", 40, a custom tailor, with Peggy, 30, and the children Manuel, Matilda and Mary, is the family of Theodoros Haralambides and Pigi Paneri. The children's names and ages match the Social Security entries that name Theodore Haralampides and Peggy Paneris as their parents. Peggy's age at marriage, 20, agrees with a marriage in 1920, and her year of arrival, 1916, with the Dante Alighieri list on which Pigi Paneris landed with her brothers.
+1 OBJE @M200@
+0 @SR98@ SOUR
+1 TITL US World War I draft registration card, New York City, 5 June 1917: Theodoros Haralampides, 31 Oliver Street, born Proussa, Turkey, 1 January 1890, tailor; and his Veterans Administration index card, US Army, discharged May 1918, claim C-283818
+1 PUBL US National Archives; images FamilySearch
+1 _KIND image
+1 _ANAL In 1917 Theodoros Haralampides lived at 31 Oliver Street, Manhattan, a few doors from Kyriakos "Charles" Paneris, who gave 33 Oliver Street in 1939. The card gives him as single with two children aged 8 and 4, so he was probably a widower then, as his 1920 marriage record says. He was born at Prousa (Bursa) in Anatolia, not on Samos.
+1 OBJE @M232@
+1 OBJE @M233@
+1 OBJE @M201@
+1 OBJE @M202@
+1 OBJE @M203@
+0 @SR99@ SOUR
+1 TITL New York City death index, 1959: Theodore Haralambidis, died Manhattan 5 January 1959, aged 67, certificate 6697
+1 PUBL New York City Department of Records; index on FamilySearch
+1 _KIND index
+0 @SR100@ SOUR
+1 TITL US Social Security Numident and Washington State death index: Emerald Paneris, born 14 March 1897, claim of 9 February 1959, died Seattle 6 April 2000, aged 103
+1 PUBL US Social Security Administration; Washington State Department of Health; indexes on FamilySearch
+1 _KIND index
+0 @SR101@ SOUR
+1 TITL 1940 US census, Greenville, Washington County, Mississippi, ED 76-18, sheet 12A, line 28: Tony Tofexis, 54, born Greece
+1 PUBL US National Archives; image FamilySearch
+1 _KIND image
+1 _ANAL Tony Tofexis, 54, married and born in Greece, living in Greenville in 1940, is very probably Antonios Toufexis of Skopelos, who sailed in July 1940 to join his brother Peter Constantine of Greenville. The age fits a man born about 1885.
+1 OBJE @M214@
+0 @SR102@ SOUR
+1 TITL Σφαῖρα (Piraeus), 23 December 1914, p. 4: death of Menas N. Vratsanos at St Petersburg
+1 PUBL Σφαῖρα, Piraeus; Hellenic Parliament Library, digital newspapers
+1 _KIND image
+1 _ANAL Menas N. Vratsanos, "one of the best-known spirits makers of Piraeus", died suddenly at St Petersburg, where he had lived for two years on business, before 23 December 1914. He is the Kea distiller of 1889 and 1893, and so he cannot be the Menas Vratsanos of the Athens ouzeri of 1927, the spirits makers' board of 1928 or the distillery of 1937. Those items are therefore about another man of the same name, very probably Menas S. Vratsanos.
+1 OBJE @M218@
+1 OBJE @M219@
+0 @SR103@ SOUR
+1 TITL Αἰγαῖον (Samos), 20 February 1913, p. 3: volunteers of Neo Karlovasi for the Greek army, signed by the mayor K. Kepetsakos on 10 February 1913
+1 PUBL Αἰγαῖον, Samos; Hellenic Parliament Library, digital newspapers
+1 _KIND image
+1 _ANAL The list of volunteers from Neo Karlovasi in the Balkan War of 1912 to 1913 names "Kyriakos Antoniou Paneris", that is Kyriakos son of Antonios, Nina's uncle who went to New York in 1916, and "Thoukydidis X. Papagiannopoulos", a son of a Xenophon. Thoukydidis may have been a brother of George Poole, whose father was Xenophon Papagiannopoulos of Karlovasi, but a second Xenophon Papagiannopoulos of Neo Karlovasi is named in 1935, so the link is open. The list also names other Paneris men: Dr Georgios P. Paneris, the pharmacist Kottis P. Paneris and Ploutarchos S. Paneris.
+1 OBJE @M245@
+1 OBJE @M246@
+1 OBJE @M247@
+0 @SR104@ SOUR
+1 TITL Αἰγαῖον (Samos), 23 February 1933, p. 2: wedding at Neo Karlovasi on 12 February 1933 of Ilias A. Paneris and Charikleia Andreou, the crowns exchanged by Miss Chrysanthi A. Paneri
+1 PUBL Αἰγαῖον, Samos; Hellenic Parliament Library, digital newspapers
+1 _KIND image
+1 _ANAL Ilias A. Paneris and Chrysanthi A. Paneri carry the initial A., the first letter of their father's name. At Neo Karlovasi that fits Antonios Paneris, whose children Ioannis, Kyriakos, Pigi and Mary are known, and Ilias would carry the name of Antonios's father Ilias, as a first son usually did. No record yet names their father in full, so they are added as probable children of Antonios.
+1 OBJE @M248@
+1 OBJE @M249@
+0 @SR105@ SOUR
+1 TITL Αἰγαῖον (Samos), 5 April 1934, p. 2 (repeated 12 April): auction of the land of the bankrupt Alexandros Papakyriakou of Neo Karlovasi, bordering "the heirs of Melpomeni Ant. Paneri"
+1 PUBL Αἰγαῖον, Samos; Hellenic Parliament Library, digital newspapers
+1 _KIND image
+1 _ANAL The land of Alexandros Papakyriakou at Koutsogiannides bordered that of "the heirs of Melpomeni Ant. Paneri", so Melpomeni, wife of Antonios, had died by April 1934. Her land lay beside Papakyriakou land, which may be family land, since she was born Papakyriakou; the notice does not say so. The repeat of 12 April also names "the heirs of Nikolaos Kalomiris", probably the family of Eleni Kasiotou, born Kalomiri.
+1 OBJE @M250@
+1 OBJE @M251@
+0 @SR106@ SOUR
+1 TITL US World War I draft registration card, Escambia County, Florida, 12 September 1918: Pete Constantine, 201 North Alcaniz Street, Pensacola, born 15 September 1883, naturalized, grocer
+1 PUBL US National Archives; image FamilySearch
+1 _KIND image
+1 _ANAL The card's Pete Constantine of Pensacola, a naturalized grocer born on 15 September 1883, is very probably Peter Constantine, born Panagiotis Toufexis on Skopelos, whose passport applications of 1919 and 1923 give his naturalization at Pensacola in 1908. His nearest relative is given as a John Ballas of Pensacola, not a family member.
+1 OBJE @M252@
+0 @SR107@ SOUR
+1 TITL Florida state census, 1935, Pensacola, Escambia County: Peter Konstantine, 322 South De Villiers Street, 51, married, born Greece, naturalized, storekeeper
+1 PUBL State of Florida; image FamilySearch
+1 _KIND image
+1 OBJE @M253@
+0 @SR108@ SOUR
+1 TITL Αἰγαῖον (Samos), 1 March 1934, p. 2: engagement of Giangos A. Paneris and Miss Smaragda Chr. Soumpaltzi in February 1934
+1 PUBL Αἰγαῖον, Samos; Hellenic Parliament Library, digital newspapers
+1 _KIND image
+1 _ANAL "Giangos A. Paneris" is Ioannis, son of Antonios, known in America as John A. Paneris; Giangos is the everyday form of Ioannis. His bride Smaragda Chr. Soumpaltzi, whose father's name began with Chr., is the Smaragda Subaltzi whom John married at Kallithea, Athens, in April 1934. The notice shows that he was on Samos in February 1934.
+1 OBJE @M254@
+1 OBJE @M255@
+0 @SR109@ SOUR
+1 TITL Αἰγαῖον (Samos), 10 March 1937, p. 2: rehabilitation of Ilias A. Paneris of Neo Karlovasi, declared bankrupt by decision 434 of 1931 of the Samos court, rehabilitated by decision 117 of 20 February 1937
+1 PUBL Αἰγαῖον, Samos; Hellenic Parliament Library, digital newspapers
+1 _KIND image
+1 OBJE @M256@
+1 OBJE @M257@
+0 @SR110@ SOUR
+1 TITL Καιροί (Athens), 25 May 1904, p. 3: notices of Menas N. Vratsanos (printed «Μηνᾶς Π.») and Evangelos Kakouriotis
+1 PUBL Καιροί, Athens; Hellenic Parliament Library, digital newspapers
+1 _KIND image
+1 _ANAL Menas Vratsanos announced that he had dismissed Evangelos Kakouriotis, manager of his spirits shop at the corner of Athinas and Armodiou streets in Athens; Kakouriotis answered that he was Menas's partner in the firm "Vratsanos and Kakouriotis". The paper prints the signature «Μηνᾶς Π. Βρατσᾶνος», but the same dispute's later notices (Σκρίπ, 27 May 1904; Καιροί, 3 June 1904) are signed «Μηνᾶς Ν. Βρατσᾶνος», so the Π. is a misprint and the shop was Menas N.'s.
+1 OBJE @M258@
+1 OBJE @M259@
+1 OBJE @M260@
+0 @SR111@ SOUR
+1 TITL Σκρίπ (Athens), 27 May 1904, p. 3: Menas N. Vratsanos settles with his partner Evangelos Kakouriotis
+1 PUBL Σκρίπ, Athens; Hellenic Parliament Library, digital newspapers
+1 _KIND image
+1 _ANAL Menas N. Vratsanos announced, on 26 May 1904, that the misunderstanding with his partner Evangelos Kakouriotis had been settled in a friendly way. It is the same dispute as the notices of 25 May, where his initial was misprinted as Π.
+1 OBJE @M261@
+1 OBJE @M262@
+0 @SR112@ SOUR
+1 TITL Καιροί (Athens), 3 June 1904, p. 3: Menas N. Vratsanos dissolves his partnership with Evangelos Kakouriotis
+1 PUBL Καιροί, Athens; Hellenic Parliament Library, digital newspapers
+1 _KIND image
+1 _ANAL By deed 2961 of 1904 of the Athens notary G. Zisis, the partnership of Menas N. Vratsanos and Evangelos Kakouriotis was dissolved. Menas kept the spirits factory on Sofokleous Street, where his office already was, and the stock and credits of their spirits shop at Athinas and Armodiou streets; Kakouriotis took the shop's fittings. So in 1904 Menas N. had a factory and office in Athens as well as his business in Piraeus.
+1 OBJE @M263@
+1 OBJE @M264@
+0 @SR113@ SOUR
+1 TITL Χάρτης τῆς πόλεως Ἀθηνῶν (plan of the city of Athens), drawn by G. Psaltis, 1890
+1 PUBL Εγκυκλοπαιδικό λεξικό Μπαρτ-Χιρστ (Barth-Hirst encyclopaedic dictionary), vol. 1, Athens, 1889-1890, p. 213; image Wikimedia Commons, "Map of Athens, 1890"
+1 _KIND image
+1 _ANAL A street plan of Athens in Greek and French. It shows the Varvakeion school and the market ("Bazar, Ἀγορά") on Athinas Street, between Sofokleous and Evripidou streets, and the church of the Panagia Chrysospiliotissa on Aiolou Street. On the family map it is laid over the modern streets, aligned on the Theseion, the Olympieion, Hadrian's Arch, Omonoia Square and the corners of Athinas with Sofokleous and Evripidou streets, to within about 15 metres.
+1 OBJE @M265@
+0 @SR114@ SOUR
+1 TITL Ἀεροτοπογραφικὸς χάρτης Ἀθηνῶν (aerial photograph map of Athens), 1 to 10,000, photographed on 10 October 1929, published July 1930
+1 PUBL Ministry of Transport, Topographic Service, Athens, 1930; photographs by the Naval Air Service; presented by Professor D. Lampadarios; Baldwin-Edwards archive, Flickr, "Airtopographical map of Athens, 1930" (the city centre is shown)
+1 _KIND image
+1 _ANAL Air photographs of the whole city, taken in one flight from about 4,500 metres and printed as a map. The part shown covers the centre from Omonoia Square to the Acropolis and the Olympieion, including the Varvakeios market between Sofokleous and Evripidou streets. On the family map it is laid over the modern streets, aligned on the Parthenon, the Odeon of Herodes Atticus, the Olympieion and Omonoia Square; the modern Athinas, Sofokleous and Evripidou streets fall on the photographed ones to within about 20 metres.
+1 OBJE @M266@
+0 @M1@ OBJE
+1 FILE ../records/familysearch-3QS7-994P-NW5B/line6.jpg
+2 FORM image/jpeg
+2 TITL Nea Hellas passenger list, 30 March 1954, manifest 17, line 6
+0 @M2@ OBJE
+1 FILE ../records/archive-nyc-marriage-index-manhattan-1958-n1430/page.jpg
+2 FORM image/jpeg
+2 TITL New York City marriage licence index, Manhattan 1958, page n1430
+0 @M3@ OBJE
+1 FILE ../records/familysearch-3QS7-994P-NW5B/rec01.png
+2 FORM image/png
+2 TITL New York passenger list, Nea Hellas from Piraeus, arriving 30 March 1954, manifest 17, line 6: Spyros Minas Vratsanos, Greek, immigrant visa V-499485
+0 @M4@ OBJE
+1 FILE ../records/archive-nyc-marriage-index-manhattan-1958-n1430/rec16.png
+2 FORM image/png
+2 TITL New York City marriage licence index, Manhattan 1958, grooms V: Spyros Vratsanos, Vol. 4, licence 2787, 8 February 1958 (bride in the brides' index: Nina Poole)
+0 @M5@ OBJE
+1 FILE ../records/elliniki-1926-04-21-funeral-angeliki-vratsanou/rec13.png
+2 FORM image/png
+2 TITL Funeral notice of Angeliki Mina Vratsanou, born Toufexi, Η Ελληνική, Athens, 21 April 1926
+0 @M6@ OBJE
+1 FILE ../records/ims-kea-electoral-list-1879-vratsanos/rec05.png
+2 FORM image/png
+2 TITL Kea electoral list, 1879, Institute for Mediterranean Studies, Kea archive database (records 12556 and 12563)
+0 @M7@ OBJE
+1 FILE ../records/ims-kea-electoral-list-1879-vratsanos-menas-n-12563/rec06.png
+2 FORM image/png
+2 TITL Kea electoral list, 1879, Institute for Mediterranean Studies, Kea archive database (records 12556 and 12563)
+0 @M8@ OBJE
+1 FILE ../records/eleftheron-vima-1926-05-29-memorial-angeliki-vratsanou/rec14.png
+2 FORM image/png
+2 TITL Memorial notice, 1926: 40-day service for Angeliki
+0 @M9@ OBJE
+1 FILE ../records/fordham-dissertation-vratsanos-1961/rec17.png
+2 FORM image/png
+2 TITL Doctoral dissertation, 1961: "Spyros M. Vratsanos"
+0 @M10@ OBJE
+1 FILE ../records/familysearch-passport-1919-george-poole/rec23.png
+2 FORM image/png
+2 TITL US passport application of Georges Poole, New York, 15 September 1919, no. 118857
+0 @M11@ OBJE
+1 FILE ../records/familysearch-vulcania-1946-poole-family/rec24.png
+2 FORM image/png
+2 TITL New York passenger list, S.S. Vulcania from Piraeus, arriving 1 November 1946, list of US citizens, list 19, page 32
+0 @M12@ OBJE
+1 FILE ../records/familysearch-draft-card-1946-xenophon-poole/rec25.png
+2 FORM image/png
+2 TITL Draft registration card of Xenophon Poole, New York City, 13 November 1946
+0 @M13@ OBJE
+1 FILE ../records/census-1950-brooklyn-ed24-859-poole/rec26.png
+2 FORM image/png
+2 TITL 1950 US census, Kings County, New York, ED 24-859, sheet 38, household of Fonda Polle
+0 @M14@ OBJE
+1 FILE ../records/familysearch-army-enlistment-1911-gianopoulos/rec27.png
+2 FORM image/png
+2 TITL US Army register of enlistments, 1911, page 258: Gianopoulos, George X.
+0 @M17@ OBJE
+1 FILE ../records/1937-kea-excursion-distillery-menas-vratsanos/rec04.png
+2 FORM image/png
+2 TITL 1937: tickets for a trip to Kea on sale at "the distillery of Menas Vratsanos, Evripidou 24"
+0 @M18@ OBJE
+1 FILE ../records/akropolis-1937-07-22-kea-excursion-second-notice/rec15.png
+2 FORM image/png
+2 TITL Newspaper notice, 1937: a second notice for the Kea trip
+0 @M20@ OBJE
+1 FILE ../records/1884-marriage-menas-vratsanos-evdokia-aivalioti/rec08.png
+2 FORM image/png
+2 TITL 1884: Menas N. Vratsanos marries Evdokia Aivalioti at Chalkida
+0 @M22@ OBJE
+1 FILE ../records/1889-syros-distillers-menas-vratsanos/rec20.png
+2 FORM image/png
+2 TITL Book of press reports, 1889: Menas Vratsanos speaks for the distillers of Syros
+0 @M25@ OBJE
+1 FILE ../records/1914-klima-skopelos-voter-list-toufexis/rec11.png
+2 FORM image/png
+2 TITL 1914: three Toufexis men on the voter list of Klima, Skopelos
+0 @M26@ OBJE
+1 FILE ../records/1923-passport-peter-constantine-skopelos/rec12.png
+2 FORM image/png
+2 TITL 1923: Peter Constantine, born on Skopelos in 1884, names his father as "Constantine Tofix"
+0 @M27@ OBJE
+1 FILE ../records/1914-glossa-skopelos-voter-list-portaritis/rec18.png
+2 FORM image/png
+2 TITL Voter list, 1914: the Portaritis men of Glossa, Skopelos
+0 @M28@ OBJE
+1 FILE ../records/1919-passport-peter-constantine-glossa/rec19.png
+2 FORM image/png
+2 TITL US passport application, 1919: Peter Constantine, born at Glossa
+0 @M29@ OBJE
+1 FILE ../records/familysearch-passport-1919-george-poole-v252/v252.png
+2 FORM image/png
+2 TITL US passport application of Georges Poole, New York, 15 September 1919, no. 118857
+0 @M30@ OBJE
+1 FILE ../records/familysearch-va-index-card-george-poole/v263.png
+2 FORM image/png
+2 TITL US Veterans Administration master index card: Gianopoulos, George Zenofon (Poole, George; Papayanopoulo, George)
+0 @M31@ OBJE
+1 FILE ../records/familysearch-army-enlistment-1911-gianopoulos/v257b.png
+2 FORM image/png
+2 TITL US Army register of enlistments, 1911, page 258: Gianopoulos, George X.
+0 @M32@ OBJE
+1 FILE ../records/familysearch-army-enlistment-1911-gianopoulos/v257c.png
+2 FORM image/png
+2 TITL US Army register of enlistments, 1911, page 258: Gianopoulos, George X.
+0 @M33@ OBJE
+1 FILE ../records/census-1950-brooklyn-ed24-859-poole/v260.png
+2 FORM image/png
+2 TITL 1950 US census, Kings County, New York, ED 24-859, sheet 38, household of Fonda Polle
+0 @M34@ OBJE
+1 FILE ../records/familysearch-republic-1906-papajanopoulos/v270a.png
+2 FORM image/png
+2 TITL S.S. Republic passenger list, 25 May 1906, page 66, line 26
+0 @M35@ OBJE
+1 FILE ../records/familysearch-republic-1906-papajanopoulos/v270b.png
+2 FORM image/png
+2 TITL S.S. Republic passenger list, 25 May 1906, page 66, line 26
+0 @M38@ OBJE
+1 FILE ../records/familysearch-vulcania-1938-antonios-toufexis/v282a.png
+2 FORM image/png
+2 TITL New York passenger list, S.S. Vulcania from Patras, arriving 24 June 1938, list 7, line 4: Antonios Toufexis, 50, of Klima
+0 @M39@ OBJE
+1 FILE ../records/familysearch-vulcania-1938-antonios-toufexis/v282b.png
+2 FORM image/png
+2 TITL New York passenger list, S.S. Vulcania from Patras, arriving 24 June 1938, list 7, line 4: Antonios Toufexis, 50, of Klima
+0 @M40@ OBJE
+1 FILE ../records/familysearch-themistokles-1914-constantinos-toufexis/v282c.png
+2 FORM image/png
+2 TITL New York passenger list, S.S. Themistokles from Piraeus, 15 December 1913, list 7, line 22: Constantinos Toufexis, 25, of Skopelos
+0 @M41@ OBJE
+1 FILE ../records/familysearch-themistokles-1914-constantinos-toufexis/v282d.png
+2 FORM image/png
+2 TITL New York passenger list, S.S. Themistokles from Piraeus, 15 December 1913, list 7, line 22: Constantinos Toufexis, 25, of Skopelos
+0 @M42@ OBJE
+1 FILE ../records/familysearch-passport-1919-george-poole-v252/george-poole-1919-photo.png
+2 FORM image/png
+3 MEDI PHOTO
+2 TITL George Poole, photograph on his passport application, September 1919
+0 @M43@ OBJE
+1 FILE ../records/ships/nea-hellas.jpg
+2 FORM image/jpeg
+3 MEDI PHOTO
+2 TITL The Nea Hellas, the ship on which Spyros sailed from Piraeus to New York in March 1954
+0 @M44@ OBJE
+1 FILE ../records/ships/vulcania-1948.jpg
+2 FORM image/jpeg
+3 MEDI PHOTO
+2 TITL The Vulcania, on which the Poole family sailed from Piraeus to New York in 1946 (postcard)
+0 @M45@ OBJE
+1 FILE ../records/ships/republic.jpg
+2 FORM image/jpeg
+3 MEDI PHOTO
+2 TITL The White Star liner Republic, on which George very probably first sailed to New York in 1906
+0 @M49@ OBJE
+1 FILE ../records/1919-passport-peter-constantine-glossa-v286a/peter-constantine-1919-photo.png
+2 FORM image/png
+3 MEDI PHOTO
+2 TITL Peter Constantine (Panagiotis Toufexis), photograph on his passport application, 1919
+0 @M50@ OBJE
+1 FILE ../records/1919-passport-peter-constantine-glossa-v286a/v286a.png
+2 FORM image/png
+2 TITL Passport application of Peter Constantine, 1919, page with photograph
+0 @M51@ OBJE
+1 FILE ../records/1923-passport-peter-constantine-skopelos-v286c/peter-constantine-1923-photo.png
+2 FORM image/png
+3 MEDI PHOTO
+2 TITL Peter Constantine, photograph on his passport application, 1923
+0 @M52@ OBJE
+1 FILE ../records/1923-passport-peter-constantine-skopelos-v286c/v286c.png
+2 FORM image/png
+2 TITL Passport application of Peter Constantine, 1923, page with photograph
+0 @M53@ OBJE
+1 FILE ../records/ships/themistokles-moraitis-1907.jpg
+2 FORM image/jpeg
+3 MEDI PHOTO
+2 TITL The Themistokles, built in 1907 as the Moraitis, on which Konstantinos Toufexis sailed to New York in 1913-14
+0 @M54@ OBJE
+1 FILE ../records/radiotileorasis-1970-03-01-ta-enzyma/spyros-vratsanos-1970-photo.png
+2 FORM image/png
+3 MEDI PHOTO
+2 TITL Spyros Vratsanos, photograph in Ραδιοτηλεόρασις, 1 March 1970
+0 @M55@ OBJE
+1 FILE ../records/radiotileorasis-1970-03-01-ta-enzyma/v288d.png
+2 FORM image/png
+2 TITL Ραδιοτηλεόρασις, 1 March 1970, p. 5: photograph with caption and programme box
+0 @M56@ OBJE
+1 FILE ../records/radiotileorasis-1970-03-01-ta-enzyma/v288e.png
+2 FORM image/png
+2 TITL Ραδιοτηλεόρασις, 1 March 1970, p. 5: «Τα ένζυμα και ο μηχανισμός της ζωής»
+0 @M57@ OBJE
+1 FILE ../records/radiotileorasis-1970-02-15-epistimi-radiofono/v288b.png
+2 FORM image/png
+2 TITL Ραδιοτηλεόρασις, 15 February 1970, p. 5: passage on Dr Spyros Vratsanos
+0 @M60@ OBJE
+1 FILE ../records/nea-ellas-1916-07-02-erato-th-vratsanou/v289a.png
+2 FORM image/png
+2 TITL Νέα Ελλάς, 2 July 1916, p. 2: death of Erato Th. Vratsanou, widow of Themistoklis Vratsanos, naming her children
+0 @M63@ OBJE
+1 FILE ../records/1937-kea-excursion-distillery-menas-vratsanos/v292a.png
+2 FORM image/png
+2 TITL The 1937 Kea excursion (1937-07-14-ethniki-p2-ekdromi-keas)
+0 @M64@ OBJE
+1 FILE ../records/1937-kea-excursion-distillery-menas-vratsanos-v292b/v292b.png
+2 FORM image/png
+2 TITL The 1937 Kea excursion (1937-07-20-akropolis-p2-ekdromi-ke)
+0 @M66@ OBJE
+1 FILE ../records/ethnikos-kiryx-1957-10-29-funeral-maria-papagiannopoulou/notice.png
+2 FORM image/png
+2 TITL Funeral notice of Maria G. Papagiannopoulou (Mary Poole), Εθνικός Κήρυξ, New York, 29 October 1957, p. 4
+0 @M67@ OBJE
+1 FILE ../records/ethnikos-kiryx-1964-02-05-funeral-giangos-paneris/notice.png
+2 FORM image/png
+2 TITL Funeral notice of Giangos Ant. Paneris of Neo Karlovasi, Εθνικός Κήρυξ, New York, 5 February 1964, p. 6
+0 @M68@ OBJE
+1 FILE ../records/ethnikos-kiryx-1964-02-05-funeral-giangos-paneris/mourners.png
+2 FORM image/png
+2 TITL Funeral notice of Giangos Ant. Paneris of Neo Karlovasi, Εθνικός Κήρυξ, New York, 5 February 1964, p. 6
+0 @M70@ OBJE
+1 FILE ../records/census-1950-brooklyn-ed24-2076-paneris/page.jpg
+2 FORM image/jpeg
+2 TITL 1950 US census, Kings County, New York, ED 24-2076, sheet 12, lines 7 to 10: household of John Paneris (indexed Pandris), 617 Metropolitan Avenue
+0 @M71@ OBJE
+1 FILE ../records/elliniki-1932-10-06-old-soldiers-board/page.png
+2 FORM image/png
+2 TITL Ελληνική, 6 October 1932, p. 3: board of the Organisation of Old Soldiers of Greece
+0 @M72@ OBJE
+1 FILE ../records/chronografos-1928-04-10-spirits-makers-association/page.png
+2 FORM image/png
+2 TITL Χρονογράφος (Piraeus), 10 April 1928, p. 4: elections of the association of cognac and spirits makers of Piraeus and Athens
+0 @M75@ OBJE
+1 FILE ../records/paneris-manuscript-1895-dedication-p156/p156.jpg
+2 FORM image/jpeg
+2 TITL Paneris manuscript, p156
+0 @M76@ OBJE
+1 FILE ../records/paneris-manuscript-1895-dedication/p155.jpg
+2 FORM image/jpeg
+2 TITL Paneris manuscript, p155
+0 @M77@ OBJE
+1 FILE ../records/aspis-argous-1953-09-27-banns-portaritis/banns.png
+2 FORM image/png
+2 TITL Marriage banns of Epifanis Portaritis, Ασπίς του Άργους, 27 September 1953 (banns)
+0 @M78@ OBJE
+1 FILE ../records/argeiakon-vima-1972-1973-styliani-portaritou/1972-03-12.png
+2 FORM image/png
+2 TITL Death, 40-day and one-year memorial notices of Styliani K. Portaritou, Αργειακόν Βήμα, Argos, 12 and 26 March 1972 and 25 February 1973 (1972-03-12)
+0 @M79@ OBJE
+1 FILE ../records/argeiakon-vima-1972-1973-styliani-portaritou-1972-03-26/1972-03-26.png
+2 FORM image/png
+2 TITL Death, 40-day and one-year memorial notices of Styliani K. Portaritou, Αργειακόν Βήμα, Argos, 12 and 26 March 1972 and 25 February 1973 (1972-03-26)
+0 @M80@ OBJE
+1 FILE ../records/argeiakon-vima-1972-1973-styliani-portaritou-1973-02-25/1973-02-25.png
+2 FORM image/png
+2 TITL Death, 40-day and one-year memorial notices of Styliani K. Portaritou, Αργειακόν Βήμα, Argos, 12 and 26 March 1972 and 25 February 1973 (1973-02-25)
+0 @M81@ OBJE
+1 FILE ../records/census-1950-greenville-ed76-32-constantine/v309a.png
+2 FORM image/png
+2 TITL 1950 census, Greenville, ED 76-32, sheet 71
+0 @M82@ OBJE
+1 FILE ../records/census-1950-greenville-ed76-32-constantine/v309b.png
+2 FORM image/png
+2 TITL 1950 census, Greenville, ED 76-32, sheet 71
+0 @M83@ OBJE
+1 FILE ../records/vulcania-1946-11-01-us-citizens-list41-paneris/page.png
+2 FORM image/png
+2 TITL New York passenger list, S.S. Vulcania sailing from Alexandria 19 October 1946, arriving 1 November 1946, list of US citizens, list 41: John Antonios Paneris
+0 @M84@ OBJE
+1 FILE ../records/dental-columbian-1975-p97/dr-vratsanos.png
+2 FORM image/png
+2 TITL Dr. Vratsanos in the laboratory, 1975
+0 @M85@ OBJE
+1 FILE ../records/dante-alighieri-1916-09-28-paneris/lines14-16.png
+2 FORM image/png
+2 TITL New York passenger list, S.S. Dante Alighieri from Naples, arriving 28 September 1916, list 12, lines 14 to 16: Pigi, Ciriaco and Joannis Paneris of Samos (lines14-16)
+0 @M86@ OBJE
+1 FILE ../records/dante-alighieri-1916-09-28-paneris/names.png
+2 FORM image/png
+2 TITL New York passenger list, S.S. Dante Alighieri from Naples, arriving 28 September 1916, list 12, lines 14 to 16: Pigi, Ciriaco and Joannis Paneris of Samos (names)
+0 @M87@ OBJE
+1 FILE ../records/dante-alighieri-1916-09-28-paneris/relative.png
+2 FORM image/png
+2 TITL New York passenger list, S.S. Dante Alighieri from Naples, arriving 28 September 1916, list 12, lines 14 to 16: Pigi, Ciriaco and Joannis Paneris of Samos (relative)
+0 @M88@ OBJE
+1 FILE ../records/dante-alighieri-1916-09-28-paneris/destination.png
+2 FORM image/png
+2 TITL New York passenger list, S.S. Dante Alighieri from Naples, arriving 28 September 1916, list 12, lines 14 to 16: Pigi, Ciriaco and Joannis Paneris of Samos (destination)
+0 @M89@ OBJE
+1 FILE ../records/vulcania-1933-02-02-paneris/list4.png
+2 FORM image/png
+2 TITL New York passenger list, S.S. Vulcania from Patras 20 January 1933, arriving 2 February 1933, list of US citizens, list 4: John Antonios Paneris (list4)
+0 @M90@ OBJE
+1 FILE ../records/themistocles-1916-12-12-kasiotou/relative.png
+2 FORM image/png
+2 TITL New York passenger list, S.S. Themistocles, arriving 12 December 1916, list 25: Eleni Kasiotou of Karlovasi and her children (relative)
+0 @M91@ OBJE
+1 FILE ../records/themistocles-1916-12-12-kasiotou/names.png
+2 FORM image/png
+2 TITL New York passenger list, S.S. Themistocles, arriving 12 December 1916, list 25: Eleni Kasiotou of Karlovasi and her children (names)
+0 @M92@ OBJE
+1 FILE ../records/verdi-1911-04-04-pappagiannopoula/left.png
+2 FORM image/png
+2 TITL S.S. Verdi, 1911, line 1 (left)
+0 @M93@ OBJE
+1 FILE ../records/verdi-1911-04-04-pappagiannopoula/right.png
+2 FORM image/png
+2 TITL S.S. Verdi, 1911, line 1 (right)
+0 @M94@ OBJE
+1 FILE ../records/verdi-1911-04-04-pappagiannopoula/closeup.png
+2 FORM image/png
+2 TITL S.S. Verdi, 1911, line 1 (closeup)
+0 @M95@ OBJE
+1 FILE ../records/familysearch-republic-1906-papajanopoulos/uncle-closeup.png
+2 FORM image/png
+2 TITL S.S. Republic, 1906, line 26: the uncle in Philadelphia
+0 @M96@ OBJE
+1 FILE ../records/dental-columbian-1975-p97-1973-portrait/1973-portrait.png
+2 FORM image/png
+3 MEDI PHOTO
+2 TITL "Dr. Vratsanos, Biochemistry", Dental Columbian 1973
+0 @M97@ OBJE
+1 FILE ../records/dental-columbian-1975-p97-1978-p24/1978-p24.png
+2 FORM image/png
+2 TITL "Dr. Vratsanos", Dental Columbian 1978, p. 24 (preventive dentistry)
+0 @M98@ OBJE
+1 FILE ../records/dental-columbian-1975-p97-1990-p194/1990-p194.png
+2 FORM image/png
+2 TITL Dental Columbian 1990, p. 194: research on periodontal disease by Drs. Vratsanos and D. Fine
+0 @M99@ OBJE
+1 FILE ../records/columbia-announcements/1964-ps-p60.png
+2 FORM image/png
+2 TITL Columbia College of Physicians and Surgeons announcement, about 1964, p. 60: Microbiology, assistant professors
+0 @M100@ OBJE
+1 FILE ../records/columbia-announcements-1983-dental-p125/1983-dental-p125.png
+2 FORM image/png
+2 TITL Columbia School of Dental and Oral Surgery announcement, 1983, p. 125: senior research associates
+0 @M101@ OBJE
+1 FILE ../records/columbia-announcements-1992-dental-p49/1992-dental-p49.png
+2 FORM image/png
+2 TITL Columbia School of Dental and Oral Surgery announcement, 1992, p. 49: special lecturers
+0 @M102@ OBJE
+1 FILE ../records/nyc-marriage-1920-25238-haralambides-paneri/p1.jpg
+2 FORM image/jpeg
+2 TITL Marriage certificate 25238, Manhattan, 1920 (p1)
+0 @M103@ OBJE
+1 FILE ../records/nyc-marriage-1920-25238-haralambides-paneri-p2/p2.jpg
+2 FORM image/jpeg
+2 TITL Marriage certificate 25238, Manhattan, 1920 (p2)
+0 @M104@ OBJE
+1 FILE ../records/newark-directory-1930-paneris/p871.png
+2 FORM image/png
+2 TITL Newark, New Jersey, city directory, 1930, p. 871: Paneris John
+0 @M105@ OBJE
+1 FILE ../records/adelphi-student-papers-1954-1962/1954-12-01.png
+2 FORM image/png
+2 TITL The Delphian, 1 December 1954, p. 4
+0 @M106@ OBJE
+1 FILE ../records/adelphi-student-papers-1954-1962-1955-10-05/1955-10-05.png
+2 FORM image/png
+2 TITL The Delphian, 5 October 1955, p. 7
+0 @M107@ OBJE
+1 FILE ../records/adelphi-student-papers-1954-1962-1956-04-12/1956-04-12.png
+2 FORM image/png
+2 TITL The Delphian, 12 April 1956, p. 7
+0 @M108@ OBJE
+1 FILE ../records/adelphi-student-papers-1954-1962-1956-06-11/1956-06-11.png
+2 FORM image/png
+2 TITL Adelphi Evening News, 11 June 1956, p. 3
+0 @M109@ OBJE
+1 FILE ../records/adelphi-student-papers-1954-1962-1960-11-09/1960-11-09.png
+2 FORM image/png
+2 TITL The Delphian, 9 November 1960, p. 3
+0 @M110@ OBJE
+1 FILE ../records/adelphi-student-papers-1954-1962-1961-10-11/1961-10-11.png
+2 FORM image/png
+2 TITL The Delphian, 11 October 1961, p. 3
+0 @M111@ OBJE
+1 FILE ../records/adelphi-student-papers-1954-1962-1962-10-04/1962-10-04.png
+2 FORM image/png
+2 TITL The Delphian, 4 October 1962, p. 3
+0 @M112@ OBJE
+1 FILE ../records/fordham-dissertation-1961/dissertation-abstracts-1961-p729.png
+2 FORM image/png
+2 TITL Dissertation Abstracts, vol. 22 no. 3 (September 1961), p. 729
+0 @M113@ OBJE
+1 FILE ../records/fordham-dissertation-1961-research-commons-record/research-commons-record.png
+2 FORM image/png
+2 TITL Fordham Research Commons record AAI6101587
+0 @M116@ OBJE
+1 FILE ../records/nea-hellas-1940-toufexis/line5.png
+2 FORM image/png
+2 TITL New York passenger list, S.S. Nea Hellas from Lisbon, arriving July 1940, list 2, line 5: Antonios Toufexis
+0 @M117@ OBJE
+1 FILE ../records/archive-nyc-marriage-index-manhattan-1958-n1430-bride-poole-nina/bride-poole-nina.jpg
+2 FORM image/jpeg
+2 TITL Manhattan 1958 brides' index: Poole, Nina, vol. 4, licence 2787, 8 February
+0 @M118@ OBJE
+1 FILE ../records/ims-kea-1878-labour-list/v336a.png
+2 FORM image/png
+2 TITL Kea personal-labour list, 1878 (v336a)
+0 @M119@ OBJE
+1 FILE ../records/ims-kea-1878-labour-list-v336b/v336b.png
+2 FORM image/png
+2 TITL Kea personal-labour list, 1878 (v336b)
+0 @M120@ OBJE
+1 FILE ../records/esperini-1927-11-20-ouzeri-vratsanou/feature.png
+2 FORM image/png
+2 TITL Εσπερινή, 20 November 1927, p. 5: "The ouzeri of Vratsanos"
+0 @M121@ OBJE
+1 FILE ../records/esperini-1927-11-20-ouzeri-vratsanou/sketch.png
+2 FORM image/png
+2 TITL Εσπερινή, 20 November 1927, p. 5: sketch "At Vratsanos's", probably the writer Velmos between two priests at the ouzeri (the same drawing as in Φραγκέλιο, 5 November 1927); Vratsanos himself is not drawn
+0 @M122@ OBJE
+1 FILE ../records/fragkelio-1927-ouzeri-vratsanou/1927-10-08-p4.png
+2 FORM image/png
+2 TITL Φραγκέλιο no. 43, 8 October 1927, p. 4: "Praxitelis at Vratsanos's ouzeri"
+0 @M123@ OBJE
+1 FILE ../records/fragkelio-1927-ouzeri-vratsanou-1927-11-05-p1/1927-11-05-p1.png
+2 FORM image/png
+2 TITL Φραγκέλιο no. 47, 5 November 1927, p. 1: sketch by M. Vitsoris and "The book of the poor"; the text says Velmos sat between two priests while Vitsoris drew them, so the man in the middle is probably Velmos, not Vratsanos
+0 @M124@ OBJE
+1 FILE ../records/fragkelio-1927-ouzeri-vratsanou-1927-11-12-p8/1927-11-12-p8.png
+2 FORM image/png
+2 TITL Φραγκέλιο, 12 November 1927, p. 8
+0 @M129@ OBJE
+1 FILE ../records/nyc-marriage-index-1947-poole-demetriades/v341a.jpg
+2 FORM image/jpeg
+2 TITL Manhattan 1947 marriage index, licence 31187 (v341a)
+0 @M130@ OBJE
+1 FILE ../records/nyc-marriage-index-1947-poole-demetriades-v341b/v341b.jpg
+2 FORM image/jpeg
+2 TITL Manhattan 1947 marriage index, licence 31187 (v341b)
+0 @M132@ OBJE
+1 FILE ../records/census-1950-queens-ed41-674-demetrides/lines12-13.jpg
+2 FORM image/jpeg
+2 TITL 1950 US census, Queens County, New York, ED 41-674, sheet 14, lines 12 and 13: Jack and Polly Demetrides, 3513 Ditmars Boulevard
+0 @M135@ OBJE
+1 FILE ../records/nj-declaration-12116-1923-john-paneris/page.png
+2 FORM image/png
+2 TITL Declaration of intention no. 12116, Newark, 24 August 1923: John Paneris
+0 @M136@ OBJE
+1 FILE ../records/nj-petition-12733-1928-john-antonios-paneris/page.png
+2 FORM image/png
+2 TITL Petition for naturalization, Newark, December 1928: John Antonios Paneris
+0 @M137@ OBJE
+1 FILE ../records/sdny-declaration-377070-1936-charles-paneris/page.png
+2 FORM image/png
+2 TITL Declaration of intention no. 377070, New York, 12 May 1936: Charles Paneris, with his photograph
+0 @M138@ OBJE
+1 FILE ../records/sdny-declaration-377070-1936-charles-paneris/charles-paneris-1936-photo.png
+2 FORM image/png
+3 MEDI PHOTO
+2 TITL Charles (Kyriakos) Paneris, photograph on his declaration of intention, 1936
+0 @M139@ OBJE
+1 FILE ../records/sdny-petition-324848-1939-charles-paneris/page.png
+2 FORM image/png
+2 TITL Petition for naturalization no. 324848, New York, 21 March 1939: Charles Paneris
+0 @M140@ OBJE
+1 FILE ../records/radiotileorasis-1970-02-15-epistimi-radiofono/v369a.png
+2 FORM image/png
+2 TITL Ραδιοτηλεόρασις, 15 February 1970, p. 5: the whole page
+0 @M141@ OBJE
+1 FILE ../records/radiotileorasis-1970-02-15-epistimi-radiofono/v369b.png
+2 FORM image/png
+2 TITL Ραδιοτηλεόρασις, 15 February 1970, p. 5: top half
+0 @M142@ OBJE
+1 FILE ../records/radiotileorasis-1970-02-15-epistimi-radiofono/v369c.png
+2 FORM image/png
+2 TITL Ραδιοτηλεόρασις, 15 February 1970, p. 5: bottom half
+0 @M143@ OBJE
+1 FILE ../records/fragkelio-1927-ouzeri-vratsanou/drawing-praxitelis-at-the-ouzeri.png
+2 FORM image/png
+2 TITL Drawing "Praxitelis at Vratsanos's ouzeri", signed T.R. 1927, Φραγκέλιο no. 43, 8 October 1927, p. 4
+0 @M144@ OBJE
+1 FILE ../records/fragkelio-1927-ouzeri-vratsanou-1927-11-05-p1/drawing-in-a-tavern.png
+2 FORM image/png
+2 TITL Drawing by M. Vitsoris, Φραγκέλιο no. 47, 5 November 1927, p. 1: probably the writer Velmos between two priests at the ouzeri, with its barrels behind
+0 @M145@ OBJE
+1 FILE ../records/esperini-1927-11-20-ouzeri-vratsanou/drawing-writer-of-the-coffee-house.png
+2 FORM image/png
+2 TITL Drawing "Writer of the coffee house...", Εσπερινή, 20 November 1927, p. 5, in the piece on the Vratsanos ouzeri
+0 @M146@ OBJE
+1 FILE ../records/wwi-draft-1918-demetrius-elia-eliades/page.png
+2 FORM image/png
+2 TITL World War I draft card of Demetrius Elia Eliades, New York, 12 September 1918
+0 @M147@ OBJE
+1 FILE ../records/wwi-draft-1917-george-eliades-newark/page.png
+2 FORM image/png
+2 TITL World War I draft card of George Eliades, Newark, 1917
+0 @M148@ OBJE
+1 FILE ../records/sdny-declaration-149517-1924-george-elia-eliades/page.png
+2 FORM image/png
+2 TITL Declaration of intention no. 149517, New York, 13 August 1924: George Elia Eliades
+0 @M149@ OBJE
+1 FILE ../records/edny-petition-470264-1949-smaragda-paneris/page.png
+2 FORM image/png
+2 TITL Petition for naturalization, Brooklyn, 1949: Smaragda John Paneris, page 1
+0 @M150@ OBJE
+1 FILE ../records/edny-petition-470264-1949-smaragda-paneris-p2/page.png
+2 FORM image/png
+2 TITL Petition for naturalization, Brooklyn, 1949: affidavit of witnesses John A. Paneris and George Poole, and oath of 29 December 1949
+0 @M151@ OBJE
+1 FILE ../records/edny-petition-470264-1949-smaragda-paneris-arrival/page.png
+2 FORM image/png
+2 TITL Certificate of arrival of Smaragda Paneris, New York, 19 May 1947, filed with her petition
+0 @M152@ OBJE
+1 FILE ../records/themistocles-1916-12-12-kasiotou-list-25-left/page.png
+2 FORM image/png
+2 TITL S.S. Themistocles, arriving 12 December 1916, list 25, left-hand page, whole
+0 @M153@ OBJE
+1 FILE ../records/themistocles-1916-12-12-kasiotou-list-25-right/page.png
+2 FORM image/png
+2 TITL S.S. Themistocles, arriving 12 December 1916, list 25, right-hand page, whole
+0 @M154@ OBJE
+1 FILE ../records/mass-marriage-1920-kassiotis-pappas/page.png
+2 FORM image/png
+2 TITL Massachusetts marriage record, Lawrence, 21 November 1920: Elias Pappas and Kleopatra D. Kassiotis
+0 @M155@ OBJE
+1 FILE ../records/passport-1919-peter-constantine-page1-whole/page.jpg
+2 FORM image/jpeg
+2 TITL US passport application of Peter Constantine, 1919, page 1, whole
+0 @M156@ OBJE
+1 FILE ../records/passport-1923-peter-constantine-page1-whole/page.jpg
+2 FORM image/jpeg
+2 TITL US passport application of Peter Constantine, 1923, page 1, whole
+0 @M157@ OBJE
+1 FILE ../records/census-1950-brooklyn-ed24-859-whole-sheet/page.jpg
+2 FORM image/jpeg
+2 TITL 1950 census, Brooklyn, ED 24-859, the whole sheet with the Poole household
+0 @M158@ OBJE
+1 FILE ../records/census-1950-greenville-ed76-32-whole-sheet/page.jpg
+2 FORM image/jpeg
+2 TITL 1950 census, Greenville, Mississippi, ED 76-32, sheet 71, whole
+0 @M159@ OBJE
+1 FILE ../records/dante-alighieri-1916-list12-front/page.jpg
+2 FORM image/jpeg
+2 TITL S.S. Dante Alighieri, arriving 28 September 1916, list 12, left-hand page, whole
+0 @M160@ OBJE
+1 FILE ../records/dante-alighieri-1916-list12-back/page.jpg
+2 FORM image/jpeg
+2 TITL S.S. Dante Alighieri, arriving 28 September 1916, list 12, right-hand page, whole
+0 @M161@ OBJE
+1 FILE ../records/nea-hellas-1940-list2-left-whole/page.jpg
+2 FORM image/jpeg
+2 TITL S.S. Nea Hellas, July 1940, list 2, left-hand page, whole
+0 @M162@ OBJE
+1 FILE ../records/vulcania-1946-list41-whole/page.jpg
+2 FORM image/jpeg
+2 TITL S.S. Vulcania, arriving 1946, list 41, full width
+0 @M163@ OBJE
+1 FILE ../records/va-master-index-card-poole-whole/page.jpg
+2 FORM image/jpeg
+2 TITL VA master index card of George Poole (Gianopoulos, Papayanopoulo), whole
+0 @M164@ OBJE
+1 FILE ../records/army-enlistment-1911-p258-whole/page.jpg
+2 FORM image/jpeg
+2 TITL US Army register of enlistments, 1911, page 258, whole
+0 @M165@ OBJE
+1 FILE ../records/gen-efimeris-1830-p379-whole/page.jpg
+2 FORM image/jpeg
+2 TITL Γενική Εφημερίς της Ελλάδος, 1830, p. 379, whole page
+0 @M166@ OBJE
+1 FILE ../records/gen-efimeris-1830-p380-whole/page.jpg
+2 FORM image/jpeg
+2 TITL Γενική Εφημερίς της Ελλάδος, 1830, p. 380, whole page, the start of the Kea address
+0 @M167@ OBJE
+1 FILE ../records/gen-efimeris-1830-p381-whole/page.jpg
+2 FORM image/jpeg
+2 TITL Γενική Εφημερίς της Ελλάδος, 1830, p. 381, whole page, the Kea signers
+0 @M168@ OBJE
+1 FILE ../records/dissertation-abstracts-1961-p729-whole/page.jpg
+2 FORM image/jpeg
+2 TITL Dissertation Abstracts vol. 22 no. 3 (1961), p. 729, whole page
+0 @M169@ OBJE
+1 FILE ../records/dissertation-abstracts-1961-p730-whole/page.jpg
+2 FORM image/jpeg
+2 TITL Dissertation Abstracts vol. 22 no. 3 (1961), p. 730, whole page
+0 @M170@ OBJE
+1 FILE ../records/dental-columbian-1990-p194-whole/page.jpg
+2 FORM image/jpeg
+2 TITL The Dental Columbian, 1990, p. 194, whole page
+0 @M171@ OBJE
+1 FILE ../records/dental-columbian-1973-and-friends-whole/page.jpg
+2 FORM image/jpeg
+2 TITL The Dental Columbian, 1973, "And Friends" page, whole, with Dr. Vratsanos
+0 @M172@ OBJE
+1 FILE ../records/delphian-1954-12-01-p4-whole/page.jpg
+2 FORM image/jpeg
+2 TITL The Delphian (Adelphi College), 1 December 1954, p. 4, whole page
+0 @M173@ OBJE
+1 FILE ../records/delphian-1956-04-12-p6-whole/page.jpg
+2 FORM image/jpeg
+2 TITL The Delphian (Adelphi College), 12 April 1956, p. 6, whole page
+0 @M174@ OBJE
+1 FILE ../records/delphian-1956-04-12-p7-whole/page.jpg
+2 FORM image/jpeg
+2 TITL The Delphian (Adelphi College), 12 April 1956, p. 7, whole page
+0 @M175@ OBJE
+1 FILE ../records/delphian-1962-10-04-p3-whole/page.jpg
+2 FORM image/jpeg
+2 TITL The Delphian (Adelphi College), 4 October 1962, p. 3, whole page
+0 @M176@ OBJE
+1 FILE ../records/delphian-1960-11-09-p3-whole/page.jpg
+2 FORM image/jpeg
+2 TITL The Delphian (Adelphi College), 9 November 1960, p. 3, whole page
+0 @M177@ OBJE
+1 FILE ../records/delphian-1961-10-11-p3-whole/page.jpg
+2 FORM image/jpeg
+2 TITL The Delphian (Adelphi College), 11 October 1961, p. 3, whole page
+0 @M178@ OBJE
+1 FILE ../records/evening-news-1956-06-11-p3-whole/page.jpg
+2 FORM image/jpeg
+2 TITL Adelphi Evening News, 11 June 1956, p. 3, whole page
+0 @M179@ OBJE
+1 FILE ../records/evening-news-1960-12-12-p4-whole/page.jpg
+2 FORM image/jpeg
+2 TITL Adelphi Evening News, 12 December 1960, p. 4, whole page
+0 @M180@ OBJE
+1 FILE ../records/evening-news-1962-10-15-p3-whole/page.jpg
+2 FORM image/jpeg
+2 TITL Adelphi Evening News, 15 October 1962, p. 3, whole page
+0 @M181@ OBJE
+1 FILE ../records/delphian-1963-01-10-p9-whole/page.jpg
+2 FORM image/jpeg
+2 TITL The Delphian (Adelphi College), 10 January 1963, p. 9, whole page
+0 @M182@ OBJE
+1 FILE ../records/delphian-1963-01-10-p12-whole/page.jpg
+2 FORM image/jpeg
+2 TITL The Delphian (Adelphi College), 10 January 1963, p. 12, whole page
+0 @M183@ OBJE
+1 FILE ../records/chronografos-1930-03-07-whole/part1.png
+2 FORM image/png
+2 TITL Χρονογράφος, 7 March 1930, p. 3, notice 951, whole
+0 @M184@ OBJE
+1 FILE ../records/chronografos-1930-03-07-whole/part2.png
+2 FORM image/png
+2 TITL Χρονογράφος, 7 March 1930, p. 3, notice 951, whole
+0 @M185@ OBJE
+1 FILE ../records/chronografos-1930-03-07-whole/part3.png
+2 FORM image/png
+2 TITL Χρονογράφος, 7 March 1930, p. 3, notice 951, whole
+0 @M186@ OBJE
+1 FILE ../records/chronografos-1930-03-07-whole/part4.png
+2 FORM image/png
+2 TITL Χρονογράφος, 7 March 1930, p. 3, notice 951, whole
+0 @M187@ OBJE
+1 FILE ../records/ermis-1910-03-30-whole/part1.png
+2 FORM image/png
+2 TITL Ἑρμῆς, 30 March 1910, p. 4, "Η κρίσις εν τω εμπορίω", whole article
+0 @M188@ OBJE
+1 FILE ../records/ermis-1910-03-30-whole/part2.png
+2 FORM image/png
+2 TITL Ἑρμῆς, 30 March 1910, p. 4, "Η κρίσις εν τω εμπορίω", whole article
+0 @M189@ OBJE
+1 FILE ../records/ermis-1910-03-30-whole/part3.png
+2 FORM image/png
+2 TITL Ἑρμῆς, 30 March 1910, p. 4, "Η κρίσις εν τω εμπορίω", whole article
+0 @M190@ OBJE
+1 FILE ../records/esperini-1927-11-20-p5-whole/page.png
+2 FORM image/png
+2 TITL Ἑσπερινή, 20 November 1927, p. 5, whole page
+0 @M191@ OBJE
+1 FILE ../records/proia-1884-01-10-p4-whole/page.png
+2 FORM image/png
+2 TITL Πρωΐα, 10 January 1884, p. 4, whole page
+0 @M192@ OBJE
+1 FILE ../records/samos-1880-03-12-p3-whole/page.jpg
+2 FORM image/jpeg
+2 TITL ΣΑΜΟΣ, 12 March 1880, p. 3, whole page
+0 @M193@ OBJE
+1 FILE ../records/samos-1901-08-01-p1-whole/part1.jpg
+2 FORM image/jpeg
+2 TITL ΣΑΜΟΣ, 1 August 1901, pp. 1-2, whole pages
+0 @M194@ OBJE
+1 FILE ../records/samos-1901-08-01-p1-whole/part2.jpg
+2 FORM image/jpeg
+2 TITL ΣΑΜΟΣ, 1 August 1901, pp. 1-2, whole pages
+0 @M195@ OBJE
+1 FILE ../records/samos-1932-06-15-p3-whole/page.jpg
+2 FORM image/jpeg
+2 TITL ΣΑΜΟΣ, 15 June 1932, p. 3, whole page
+0 @M196@ OBJE
+1 FILE ../records/samos-1934-10-13-p4-whole/page.jpg
+2 FORM image/jpeg
+2 TITL ΣΑΜΟΣ, 13 October 1934, p. 4, whole page
+0 @M197@ OBJE
+1 FILE ../records/samos-1936-05-29-p2-whole/page.jpg
+2 FORM image/jpeg
+2 TITL ΣΑΜΟΣ, 29 May 1936, p. 2, whole page
+0 @M198@ OBJE
+1 FILE ../records/samos-1936-06-13-p2-whole/page.jpg
+2 FORM image/jpeg
+2 TITL ΣΑΜΟΣ, 13 June 1936, p. 2, whole page
+0 @M199@ OBJE
+1 FILE ../records/stochos-1985-02-07-p3-whole/page.jpg
+2 FORM image/jpeg
+2 TITL Στόχος, 7 February 1985, p. 3, whole page
+0 @M200@ OBJE
+1 FILE ../records/census-1930-newark-ed7-35-haralampitis/page.png
+2 FORM image/png
+2 TITL 1930 census, Newark, ED 7-35, sheet 8A, whole page
+0 @M201@ OBJE
+1 FILE ../records/wwi-draft-1917-theodoros-haralampides/front.png
+2 FORM image/png
+2 TITL World War I draft card of Theodoros Haralampides, 1917, front
+0 @M202@ OBJE
+1 FILE ../records/wwi-draft-1917-theodoros-haralampides/back.png
+2 FORM image/png
+2 TITL World War I draft card of Theodoros Haralampides, 1917, back
+0 @M203@ OBJE
+1 FILE ../records/va-index-card-haralampedis/page.png
+2 FORM image/png
+2 TITL VA master index card of Theodoris Haralampedis
+0 @M204@ OBJE
+1 FILE ../records/proia-1884-01-10-pp1-3-whole/p1.png
+2 FORM image/png
+2 TITL Πρωΐα, 10 January 1884, p. 1, whole page
+0 @M205@ OBJE
+1 FILE ../records/proia-1884-01-10-pp1-3-whole/p2.png
+2 FORM image/png
+2 TITL Πρωΐα, 10 January 1884, p. 2, whole page
+0 @M206@ OBJE
+1 FILE ../records/proia-1884-01-10-pp1-3-whole/p3.png
+2 FORM image/png
+2 TITL Πρωΐα, 10 January 1884, p. 3, whole page
+0 @M207@ OBJE
+1 FILE ../records/nea-hellas-1954-manifest-17-whole/page.jpg
+2 FORM image/jpeg
+2 TITL Nea Hellas, arriving New York 30 March 1954, manifest 17, whole page
+0 @M208@ OBJE
+1 FILE ../records/proia-1934-09-02-p6-whole-item/page.png
+2 FORM image/png
+2 TITL Η Πρωία, 2 September 1934, p. 6, «ΕΝΩ ΕΚΗΔΕΥΕΤΟ», the whole item
+0 @M209@ OBJE
+1 FILE ../records/census-1950-brooklyn-ed24-2076-whole-sheet/page.jpg
+2 FORM image/jpeg
+2 TITL 1950 census, Brooklyn, ED 24-2076, sheet 12, whole
+0 @M210@ OBJE
+1 FILE ../records/newark-directory-1930-p871-whole/page.jpg
+2 FORM image/jpeg
+2 TITL Newark city directory, 1930, p. 871, whole page
+0 @M211@ OBJE
+1 FILE ../records/manhattan-marriage-index-1958-brides-p-whole/page.jpg
+2 FORM image/jpeg
+2 TITL Manhattan marriage index, 1958, January to March, brides P, whole page
+0 @M212@ OBJE
+1 FILE ../records/manhattan-marriage-index-1947-p-whole/page.jpg
+2 FORM image/jpeg
+2 TITL Manhattan marriage index, 1947, September to October, P, whole page
+0 @M213@ OBJE
+1 FILE ../records/manhattan-marriage-index-1947-d-whole/page.jpg
+2 FORM image/jpeg
+2 TITL Manhattan marriage index, 1947, September to October, D, whole page
+0 @M214@ OBJE
+1 FILE ../records/census-1940-greenville-ed76-18-tofexis/page.jpg
+2 FORM image/jpeg
+2 TITL 1940 census, Greenville, ED 76-18, sheet 12A, whole page
+0 @M215@ OBJE
+1 FILE ../records/columbia-announcement-1966-p60-whole/page.jpg
+2 FORM image/jpeg
+2 TITL Columbia University, College of Physicians and Surgeons announcement, about 1966/67, p. 60, Microbiology, whole page
+0 @M216@ OBJE
+1 FILE ../records/columbia-announcement-1983-p125-whole/page.jpg
+2 FORM image/jpeg
+2 TITL Columbia University dental announcement, 1983, p. 125, whole page
+0 @M217@ OBJE
+1 FILE ../records/columbia-announcement-1992-p49-whole/page.jpg
+2 FORM image/jpeg
+2 TITL Columbia University dental announcement, 1992, p. 49, whole page
+0 @M218@ OBJE
+1 FILE ../records/sfaira-1914-12-23-menas-n-vratsanos/p4.png
+2 FORM image/png
+2 TITL Σφαῖρα, 23 December 1914, p4
+0 @M219@ OBJE
+1 FILE ../records/sfaira-1914-12-23-menas-n-vratsanos/p1-masthead.png
+2 FORM image/png
+2 TITL Σφαῖρα, 23 December 1914, p1-masthead
+0 @M220@ OBJE
+1 FILE ../records/passport-1919-george-poole-whole/image291.jpg
+2 FORM image/jpeg
+2 TITL US passport application of George Poole, 1919, whole opening, image291
+0 @M221@ OBJE
+1 FILE ../records/passport-1919-george-poole-whole/image292.jpg
+2 FORM image/jpeg
+2 TITL US passport application of George Poole, 1919, whole opening, image292
+0 @M222@ OBJE
+1 FILE ../records/republic-1906-05-25-whole/list.jpg
+2 FORM image/jpeg
+2 TITL S.S. Republic, arriving 25 May 1906, list 37, whole, list
+0 @M223@ OBJE
+1 FILE ../records/republic-1906-05-25-whole/back.jpg
+2 FORM image/jpeg
+2 TITL S.S. Republic, arriving 25 May 1906, list 37, whole, back
+0 @M224@ OBJE
+1 FILE ../records/vulcania-1938-06-22-whole/left.jpg
+2 FORM image/jpeg
+2 TITL S.S. Vulcania, arriving 24 June 1938, whole pages, left
+0 @M225@ OBJE
+1 FILE ../records/vulcania-1938-06-22-whole/right.jpg
+2 FORM image/jpeg
+2 TITL S.S. Vulcania, arriving 24 June 1938, whole pages, right
+0 @M226@ OBJE
+1 FILE ../records/vulcania-1946-list19-whole/page.jpg
+2 FORM image/jpeg
+2 TITL S.S. Vulcania, 1946, list 19, whole page, page
+0 @M227@ OBJE
+1 FILE ../records/nea-hellas-1940-list2-right-whole/page.jpg
+2 FORM image/jpeg
+2 TITL S.S. Nea Hellas, July 1940, list 2, right-hand page, whole, page
+0 @M228@ OBJE
+1 FILE ../records/nj-naturalization-paneris-1923-1928-whole/declaration-1923.jpg
+2 FORM image/jpeg
+2 TITL John Paneris, New Jersey naturalization papers, whole pages, declaration-1923
+0 @M229@ OBJE
+1 FILE ../records/nj-naturalization-paneris-1923-1928-whole/petition-1928.jpg
+2 FORM image/jpeg
+2 TITL John Paneris, New Jersey naturalization papers, whole pages, petition-1928
+0 @M230@ OBJE
+1 FILE ../records/verdi-1911-04-04-list15-whole/left.jpg
+2 FORM image/jpeg
+2 TITL S.S. Verdi, arriving 4 April 1911, list 15, whole pages, left
+0 @M231@ OBJE
+1 FILE ../records/verdi-1911-04-04-list15-whole/right.jpg
+2 FORM image/jpeg
+2 TITL S.S. Verdi, arriving 4 April 1911, list 15, whole pages, right
+0 @M232@ OBJE
+1 FILE ../records/wwi-draft-1917-haralampides-whole/card.jpg
+2 FORM image/jpeg
+2 TITL Theodoros Haralampides, draft card of 1917 and VA index card, whole, card
+0 @M233@ OBJE
+1 FILE ../records/wwi-draft-1917-haralampides-whole/va-card.jpg
+2 FORM image/jpeg
+2 TITL Theodoros Haralampides, draft card of 1917 and VA index card, whole, va-card
+0 @M234@ OBJE
+1 FILE ../records/census-1950-queens-ed41-674-sheet14-whole/page.jpg
+2 FORM image/jpeg
+2 TITL 1950 census, Queens, ED 41-674, sheet 14, whole, page
+0 @M235@ OBJE
+1 FILE ../records/vulcania-1933-02-02-list4-whole/page.jpg
+2 FORM image/jpeg
+2 TITL S.S. Vulcania, arriving 2 February 1933, list 4, whole page, page
+0 @M236@ OBJE
+1 FILE ../records/icho-tinou-1893-05-29-p3-whole/page.png
+2 FORM image/png
+2 TITL Ἠχὼ τῆς Τήνου, 29 May 1893, p. 3, whole page
+0 @M237@ OBJE
+1 FILE ../records/chronografos-1956-10-08-p2-whole/page.png
+2 FORM image/png
+2 TITL Χρονογράφος, 8 October 1956, p. 2, whole page
+0 @M238@ OBJE
+1 FILE ../records/chronos-1908-07-17-p2-whole/page.png
+2 FORM image/png
+2 TITL Χρόνος, 17 July 1908, p. 2, whole page
+0 @M239@ OBJE
+1 FILE ../records/skopelos-1914-glossa-roll-p6-whole/page.png
+2 FORM image/png
+2 TITL Skopelos electoral roll, 1914, Glossa, p. 6, whole page
+0 @M240@ OBJE
+1 FILE ../records/skopelos-1914-klima-roll-p5-whole/page.png
+2 FORM image/png
+2 TITL Skopelos electoral roll, 1914, Klima, p. 5, whole page
+0 @M241@ OBJE
+1 FILE ../records/chronografos-1957-12-10-p2-whole/page.png
+2 FORM image/png
+2 TITL Χρονογράφος, 10 December 1957, p. 2, whole page
+0 @M242@ OBJE
+1 FILE ../records/expres-1973-01-16-p2-whole/page.png
+2 FORM image/png
+2 TITL Ἐξπρές, 16 January 1973, p. 2, whole page
+0 @M243@ OBJE
+1 FILE ../records/naftemporiki-1971-08-10-p9-whole/page.png
+2 FORM image/png
+2 TITL Ναυτεμπορική, 10 August 1971, p. 9, whole page
+0 @M244@ OBJE
+1 FILE ../records/fragkelio-1927-11-05-p1-whole/page.png
+2 FORM image/png
+2 TITL Φραγκέλιο no. 47, 5 November 1927, p. 1, whole page
+0 @M245@ OBJE
+1 FILE ../records/aigaion-1913-02-20-p3-whole/page.jpg
+2 FORM image/jpeg
+2 TITL Αἰγαῖον, 1913-02-20, page
+0 @M246@ OBJE
+1 FILE ../records/aigaion-1913-02-20-p3-whole/list-start.png
+2 FORM image/png
+2 TITL Αἰγαῖον, 1913-02-20, list-start
+0 @M247@ OBJE
+1 FILE ../records/aigaion-1913-02-20-p3-whole/list-end.png
+2 FORM image/png
+2 TITL Αἰγαῖον, 1913-02-20, list-end
+0 @M248@ OBJE
+1 FILE ../records/aigaion-1933-02-23-p2-whole/page.jpg
+2 FORM image/jpeg
+2 TITL Αἰγαῖον, 1933-02-23, page
+0 @M249@ OBJE
+1 FILE ../records/aigaion-1933-02-23-p2-whole/wedding.png
+2 FORM image/png
+2 TITL Αἰγαῖον, 1933-02-23, wedding
+0 @M250@ OBJE
+1 FILE ../records/aigaion-1934-04-05-p2-whole/page.jpg
+2 FORM image/jpeg
+2 TITL Αἰγαῖον, 1934-04-05, page
+0 @M251@ OBJE
+1 FILE ../records/aigaion-1934-04-05-p2-whole/auction.png
+2 FORM image/png
+2 TITL Αἰγαῖον, 1934-04-05, auction
+0 @M252@ OBJE
+1 FILE ../records/wwi-draft-1918-pete-constantine/page.jpg
+2 FORM image/jpeg
+2 TITL Draft card of Pete Constantine, 1918, front and back
+0 @M253@ OBJE
+1 FILE ../records/florida-census-1935-peter-konstantine/page.jpg
+2 FORM image/jpeg
+2 TITL Florida state census, 1935, Pensacola, whole page
+0 @M254@ OBJE
+1 FILE ../records/aigaion-1934-03-01-p2-whole/page.jpg
+2 FORM image/jpeg
+2 TITL Αἰγαῖον, 1934-03-01, page
+0 @M255@ OBJE
+1 FILE ../records/aigaion-1934-03-01-p2-whole/engagement.png
+2 FORM image/png
+2 TITL Αἰγαῖον, 1934-03-01, engagement
+0 @M256@ OBJE
+1 FILE ../records/aigaion-1937-03-10-p2-whole/page.jpg
+2 FORM image/jpeg
+2 TITL Αἰγαῖον, 1937-03-10, page
+0 @M257@ OBJE
+1 FILE ../records/aigaion-1937-03-10-p2-whole/notice.png
+2 FORM image/png
+2 TITL Αἰγαῖον, 1937-03-10, notice
+0 @M258@ OBJE
+1 FILE ../records/kairoi-1904-05-25-p3-whole/p3.png
+2 FORM image/png
+2 TITL Καιροί, 25 May 1904, p. 3
+0 @M259@ OBJE
+1 FILE ../records/kairoi-1904-05-25-p3-whole/p3-notice-menas-p.png
+2 FORM image/png
+2 TITL Καιροί, 25 May 1904, p. 3, notice of Menas N. Vratsanos (printed «Μηνᾶς Π.»)
+0 @M260@ OBJE
+1 FILE ../records/kairoi-1904-05-25-p3-whole/p3-notice-kakouriotis.png
+2 FORM image/png
+2 TITL Καιροί, 25 May 1904, p. 3, reply of Evangelos Kakouriotis
+0 @M261@ OBJE
+1 FILE ../records/skrip-1904-05-27-p3-whole/p3.png
+2 FORM image/png
+2 TITL Σκρίπ, 27 May 1904, p. 3
+0 @M262@ OBJE
+1 FILE ../records/skrip-1904-05-27-p3-whole/p3-notice-menas-n.png
+2 FORM image/png
+2 TITL Σκρίπ, 27 May 1904, p. 3, notice of Menas N. Vratsanos
+0 @M263@ OBJE
+1 FILE ../records/kairoi-1904-06-03-p3-whole/p3.png
+2 FORM image/png
+2 TITL Καιροί, 3 June 1904, p. 3
+0 @M264@ OBJE
+1 FILE ../records/kairoi-1904-06-03-p3-whole/p3-notice-menas-n.png
+2 FORM image/png
+2 TITL Καιροί, 3 June 1904, p. 3, notice of Menas N. Vratsanos
+0 @M46@ OBJE
+1 FILE ../records/1934-menas-vratsanos-ouzo-seller-zografia-v140b/v140b.png
+2 FORM image/png
+2 TITL Ημερήσιος Κήρυξ, 2 September 1934, p. 5 (part 1)
+0 @M47@ OBJE
+1 FILE ../records/1934-menas-vratsanos-ouzo-seller-zografia-v140b/v140c.png
+2 FORM image/png
+2 TITL Ημερήσιος Κήρυξ, 2 September 1934, p. 5 (part 2)
+0 @M48@ OBJE
+1 FILE ../records/1934-menas-vratsanos-ouzo-seller-zografia-v140d/v140d.png
+2 FORM image/png
+2 TITL Εσπερινή, 5 September 1934, p. 1
+0 @M133@ OBJE
+1 FILE ../records/expres-1973-01-16-talk-union-of-greek-chemists-v345a/v345a.png
+2 FORM image/png
+2 TITL Notice of the January 1973 lecture (v345a)
+0 @M134@ OBJE
+1 FILE ../records/expres-1973-01-16-talk-union-of-greek-chemists-v345b/v345b.png
+2 FORM image/png
+2 TITL Notice of the January 1973 lecture (v345b)
+0 @M265@ OBJE
+1 FILE ../records/athens-plan-1890/plan.jpg
+2 FORM image/jpeg
+2 TITL Plan of the city of Athens, G. Psaltis, 1890
+0 @M266@ OBJE
+1 FILE ../records/aerial-athens-1930/centre.jpg
+2 FORM image/jpeg
+2 TITL Aerial photograph map of Athens, 1929-1930: the city centre
+0 TRLR

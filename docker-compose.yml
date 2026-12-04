@@ -1,0 +1,18 @@
+# The Vratsanos family website with Docker. gedcheck (the tools/ submodule) builds it from this folder.
+services:
+  # `docker compose up --build`: build the site and serve it on http://localhost:8080/.
+  site:
+    build: ./tools
+    image: vratsanos-gedcheck
+    ports:
+      - "8080:8080"
+    volumes:
+      - .:/family:ro
+  # `docker compose run --rm build`: write the finished site to ./dist.
+  build:
+    build: ./tools
+    image: vratsanos-gedcheck
+    profiles: ["tools"]
+    volumes:
+      - .:/family
+    command: ["build"]

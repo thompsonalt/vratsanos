@@ -1,0 +1,7 @@
+# What the gedcheck toolkit (tools/) needs to know about this family's site.
+
+[site]
+title = "Vratsanos Family History"
+url = "https://vratsanos.example/"   # placeholder until a home for the site is chosen
+# Maria Vratsanos: the charts count from her.
+root = "@I4@"

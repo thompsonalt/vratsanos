@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Family tree · Vratsanos Family History</title>
+  <meta name="description" content="Moved: each person's page shows their family.">
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="style.css?v=48d7a9c6">
+  <script src="assets/theme.js?v=b56a1de9"></script>
+  <link rel="canonical" href="https://vratsanos.example/family.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Vratsanos Family History">
+  <meta property="og:url" content="https://vratsanos.example/family.html">
+  <meta property="og:title" content="Family tree">
+  <meta property="og:description" content="Moved: each person's page shows their family.">
+</head>
+<body>
+  <header class="site-header">
+  <a class="site-name" href="index.html">Vratsanos Family History</a>
+  <nav aria-label="Site">
+    <a href="index.html">Home</a>
+    <a href="people/index.html">People</a>
+    <a href="people/places.html">Places</a>
+    <a href="tree.html">Chart</a>
+    <a href="people/finds.html">Finds</a>
+    <a href="people/stories.html">Stories</a>
+    <a href="people/open.html">Questions</a>
+    <a href="about.html">About</a>
+  </nav>
+  <form class="site-search" action="search.html" role="search"><input name="q" type="search" placeholder="Search people, places, pages" aria-label="Search the site" data-suggest></form>
+  <button id="theme" class="theme-switch" type="button">Theme: auto</button>
+  <script src="assets/names.js?v=7080d6fb"></script>
+  <script src="assets/suggest.js?v=e6164f8d" data-root=""></script>
+</header>
+  <main>
+    <h1>Family tree</h1>
+    <p>Each person's page now shows their family and ancestors. Taking you there…</p>
+    <p>Or start from the <a href="people/index.html">index of people</a>.</p>
+  </main>
+  <script>
+    // Old links to family.html#ID go to that person's page; anyone without one, to the index.
+    (function () {
+      const id = decodeURIComponent(location.hash.slice(1));
+      const fallback = () => location.replace(id ? "people/index.html" : "index.html");
+      if (!id) return fallback();
+      fetch("people/people.json")
+        .then((r) => r.json())
+        .then((list) => {
+          const p = list.find((x) => x.id === id);
+          if (p && p.pg) location.replace("people/" + id + ".html");
+          else fallback();
+        })
+        .catch(fallback);
+    })();
+  </script>
+
+  <footer class="site-footer">
+  A family history. Living people appear by name only.
+  Every parent-child link is labelled <a href="about.html">proven, supported, traditional or open</a>.
+</footer>
+</body>
+</html>
