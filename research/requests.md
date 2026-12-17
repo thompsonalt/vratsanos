@@ -38,7 +38,7 @@ below unless noted.
 - Greek Consulate New York, registry.nyc@mfa.gr: any record of Spyros; how to get a Greek
   registry certificate.
 - Fordham archives, archives@fordham.edu (English): dissertation vita.
-- Columbia University Archives, uarchives@columbia.edu (English): biographical file.
+- Columbia University Archives, uarchives@columbia.edu (English): biographical file. Answered 2026-12-07: a scan of his appointment cards (Box 59), 1963 to 1990, with his degrees and birth date (4/10/20); no parents or birthplace. Filed as SR115.
 - Adelphi archives, uasc@adelphi.edu (English): 1956 M.S. thesis.
 - NARA New York, newyork.archives@nara.gov (English): naturalisation petition.
 - Greek-American Historical Museum of Washington, info@greeksinwashington.org (English): Bill

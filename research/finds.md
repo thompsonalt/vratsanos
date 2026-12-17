@@ -4,6 +4,13 @@ Hand-picked finds for the homepage and the Finds page, newest first. Each find i
 `## YYYY-MM-DD: Headline` heading, then optional `person:`, `link:`, `picture:` and `records:`
 lines, then one or two sentences for the card.
 
+## 2026-12-17: Spyros's Columbia career, card by card, 1963 to 1990
+person: @I1@
+picture: @SR115@
+records: @SR115@
+
+Columbia University's appointment cards follow Spyros year by year: research associate in microbiology from September 1963, assistant professor from 1965, then preventive dentistry from 1975, often with no university salary and his pay depending on grants. He retired on 30 June 1987, at 67, and stayed on as an unpaid special lecturer until 1990.
+
 ## 2026-12-03: Menas N. Vratsanos's spirits business in Athens, 1904
 person: @I16@
 picture: @SR112@

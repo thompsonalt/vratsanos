@@ -140,6 +140,14 @@ result: found @SR38@
 
 The College of Physicians and Surgeons announcements list Spyros M. Vratsanos as research associate and then assistant professor of microbiology, "B.S., Athens, 1950; M.S., Adelphi, 1956; Ph.D., Fordham, 1961", and the Columbia-Presbyterian annual reports record his appointment in 1962 and promotion in 1965. The dental school announcements list him as assistant professor of microbiology and oral biology (1971 to 1975), senior research associate (1983, 1985) and special lecturer (1992); none gives family details.
 
+### Columbia University Archives, appointment cards
+where: Columbia University Archives, by email; Box 59
+years: 1963-1996
+people: @I1@
+result: found @SR115@
+
+Six numbered appointment cards and one card with his birth date, sent as a scan on 7 December 2026. They list every Columbia appointment from research associate in microbiology (1 September 1963) and assistant professor of microbiology (1965 to 1975) through oral biology (1970 to 1975), preventive dentistry (1975 to 1987) and his retirement on 30 June 1987, to special lecturer in dentistry (1987 to 1990). Degrees: B.S. Athens University 1950, M.S. Adelphi College 1956, Ph.D. Fordham 1961. Birth date 4/10/20. No parents, birthplace or address.
+
 ### The Dental Columbian, yearbook of the Columbia dental school
 where: Internet Archive
 years: 1965-1990

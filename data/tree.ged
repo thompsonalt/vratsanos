@@ -38,7 +38,12 @@
 3 DATA
 4 TEXT VRATSANOS, SPYROS M, b Athens, Greece, Apr 10, 20; US citizen; m 58
 3 QUAY 2
-2 NOTE American Men & Women of Science gives the place; the Social Security Death Index the date.
+2 SOUR @SR115@
+3 PAGE unnumbered card
+3 DATA
+4 TEXT B- 4/10/20
+3 QUAY 2
+2 NOTE American Men & Women of Science gives the place; the Social Security Death Index and Columbia's appointment cards the date.
 1 IMMI
 2 DATE 30 MAR 1954
 2 PLAC New York, New York, United States
@@ -100,6 +105,11 @@
 2 NOTE University of Athens.
 2 SOUR @SR16@
 3 QUAY 2
+2 SOUR @SR115@
+3 PAGE cards 1 to 6
+3 DATA
+4 TEXT B.S. Athens Univ. 1950
+3 QUAY 2
 1 EDUC M.S.
 2 DATE 1956
 2 PLAC Garden City, Nassau County, New York, United States
@@ -108,6 +118,11 @@
 4 LONG W73.6343
 2 NOTE Adelphi College; master's thesis 1956.
 2 SOUR @SR16@
+3 QUAY 2
+2 SOUR @SR115@
+3 PAGE cards 1 to 6
+3 DATA
+4 TEXT M.S.Adelphi Col. 1956
 3 QUAY 2
 1 EDUC Ph.D. in chemistry
 2 DATE 1961
@@ -120,25 +135,141 @@
 3 QUAY 3
 2 SOUR @SR16@
 3 QUAY 2
+2 SOUR @SR115@
+3 PAGE cards 1 to 6
+3 DATA
+4 TEXT Ph.D. Fordham 1961
+3 QUAY 2
 1 OCCU Research biochemist
 2 DATE FROM 1957 TO 1961
 2 NOTE Fordham University, in the laboratory of F. F. Nord; papers in Nature and Archives of Biochemistry and Biophysics, 1958 to 1960.
 2 SOUR @SR37@
 3 QUAY 2
+1 OCCU Research Associate in Microbiology
+2 DATE FROM 1 SEP 1963 TO 1965
+2 PLAC New York, New York, United States
+3 MAP
+4 LATI N40.7128
+4 LONG W74.006
+2 AGNC Columbia University
+2 NOTE Full-time, without a university salary; appointed on 18 September 1963 from 1 September, reappointed for 1964-65 and 1965-66.
+2 SOUR @SR115@
+3 PAGE card 1
+3 DATA
+4 TEXT 1963(9/18)Appt.-Res.Assoc.in Microbiology-9/1/63-6/30/64- no salary FULL-TIME
+3 QUAY 3
 1 OCCU Assistant Professor of Microbiology
-2 DATE FROM 1965 TO 1974
-2 NOTE Columbia University College of Physicians and Surgeons, in the laboratory of Bernard F. Erlanger, with papers in the Journal of Biological Chemistry, Science (1968) and the Proceedings of the National Academy of Sciences; also Assistant Professor of Oral Biology, 1971 to 1974.
+2 DATE FROM 1965 TO 1975
+2 PLAC New York, New York, United States
+3 MAP
+4 LATI N40.7128
+4 LONG W74.006
+2 AGNC Columbia University
+2 NOTE Columbia University College of Physicians and Surgeons, in the laboratory of Bernard F. Erlanger, with papers in the Journal of Biological Chemistry, Science (1968) and the Proceedings of the National Academy of Sciences. Appointed on 10 August 1965 for 1965-66 and reappointed each year to 1974-75, without a university salary; from 1966-67 his salary depended on grants.
 2 SOUR @SR38@
 3 QUAY 2
 2 SOUR @SR37@
 3 QUAY 2
-1 OCCU Senior Research Scientist in Dentistry
-2 DATE FROM 1981 TO 1986
-2 NOTE Columbia University School of Dental and Oral Surgery, with Irwin D. Mandel, on dental caries and plaque.
+2 SOUR @SR115@
+3 PAGE cards 1 to 3
+3 DATA
+4 TEXT 1965(8/10)Rev.appt.-Asst.Prof.of Microbiology-1965-66- no salary
+3 QUAY 3
+1 OCCU Assistant Professor of Oral Biology
+2 DATE FROM 1 SEP 1970 TO 1975
+2 PLAC New York, New York, United States
+3 MAP
+4 LATI N40.7128
+4 LONG W74.006
+2 AGNC Columbia University, Dental and Oral Surgery
+2 NOTE Salary dependent on grants; the title was revised to Assistant Professor of Dentistry for 1973-74; reappointed full-time for 1974-75.
+2 SOUR @SR115@
+3 PAGE cards 2 and 3
+3 DATA
+4 TEXT 1970(10/23)Appt.-Asst.Prof. of Oral Biology, Dental & Oral Surgery-9/1/70-6/30/71
+3 QUAY 3
+1 OCCU Research Associate in Dentistry (Preventive)
+2 DATE FROM 1975 TO 30 JUN 1979
+2 PLAC New York, New York, United States
+3 MAP
+4 LATI N40.7128
+4 LONG W74.006
+2 AGNC Columbia University
+2 NOTE Full-time, appointed for 1975-76 and reappointed to 1978-79; salary dependent on gifts and grants.
+2 SOUR @SR115@
+3 PAGE card 3
+3 DATA
+4 TEXT 1975(12/5)Appt.-Res.Assoc.in Dentistry 1975-76-HF,PXV (full-time)
+3 QUAY 3
+1 OCCU Senior Research Associate in Dentistry (Preventive)
+2 DATE FROM 1 JUL 1979 TO 30 JUN 1983
+2 PLAC New York, New York, United States
+3 MAP
+4 LATI N40.7128
+4 LONG W74.006
+2 AGNC Columbia University
+2 NOTE Full-time, reappointed each year to 1982-83.
+2 SOUR @SR115@
+3 PAGE card 4
+3 DATA
+4 TEXT 1980(2/7)Appt.-Sen.Res.Assoc.in Dentistry (Preventive) 7/1/79-11/30/79 FC,FXN (full-time)
+3 QUAY 3
+1 OCCU Lecturer in Dentistry (Preventive)
+2 DATE FROM 1979 TO 1986
+2 PLAC New York, New York, United States
+3 MAP
+4 LATI N40.7128
+4 LONG W74.006
+2 AGNC Columbia University
+2 NOTE Part-time, without salary, beside his research appointment; from 1979-80 to 1985-86.
+2 SOUR @SR115@
+3 PAGE cards 4 and 5
+3 DATA
+4 TEXT 1980(2/7)Appt.-Lecturer in Dentistry 1979-80-W,XEW (part-time)
+3 QUAY 3
+1 OCCU Senior Research Scientist in Dentistry (Preventive)
+2 DATE FROM 1983 TO 30 JUN 1987
+2 PLAC New York, New York, United States
+3 MAP
+4 LATI N40.7128
+4 LONG W74.006
+2 AGNC Columbia University
+2 NOTE Columbia University School of Dental and Oral Surgery, with Irwin D. Mandel, on dental caries and plaque (papers 1981 to 1986). Full-time, subject to available funding, from 1983-84 to 1986-87.
 2 SOUR @SR38@
 3 QUAY 2
 2 SOUR @SR37@
 3 QUAY 2
+2 SOUR @SR115@
+3 PAGE card 5
+3 DATA
+4 TEXT 1983(8/12)Appt.-Sen.Res.Scientist in Dentistry (Preventive) 1983-84- EO,HWO (full time) Subject to available funding
+3 QUAY 3
+1 RETI
+2 DATE 30 JUN 1987
+2 PLAC New York, New York, United States
+3 MAP
+4 LATI N40.7128
+4 LONG W74.006
+2 AGNC Columbia University
+2 NOTE Approved at the Trustees' meeting of 1 June 1987.
+2 SOUR @SR115@
+3 PAGE card 5
+3 DATA
+4 TEXT 1987(6/1)Retirement effective 6/30/87 (approved Trustees meeting 6/1/87)
+3 QUAY 3
+1 OCCU Special Lecturer in Dentistry
+2 DATE FROM 1987 TO 1990
+2 PLAC New York, New York, United States
+3 MAP
+4 LATI N40.7128
+4 LONG W74.006
+2 AGNC Columbia University, Clinical Research Center
+2 NOTE Part-time, without salary, for 1987-88, 1988-89 and 1989-90.
+2 SOUR @SR115@
+3 PAGE cards 5 and 6
+3 DATA
+4 TEXT 1988(6/7)Appt.-Special Lecturer in Dentistry (Clinical Research Center) 1987-88 -no salary (part-time)
+3 QUAY 3
 2 _PRIM Y
 1 EVEN
 2 TYPE Radio broadcast
@@ -2982,6 +3113,22 @@
 1 _KIND image
 1 _ANAL Air photographs of the whole city, taken in one flight from about 4,500 metres and printed as a map. The part shown covers the centre from Omonoia Square to the Acropolis and the Olympieion, including the Varvakeios market between Sofokleous and Evripidou streets. On the family map it is laid over the modern streets, aligned on the Parthenon, the Odeon of Herodes Atticus, the Olympieion and Omonoia Square; the modern Athinas, Sofokleous and Evripidou streets fall on the photographed ones to within about 20 metres.
 1 OBJE @M266@
+0 @SR115@ SOUR
+1 TITL Columbia University appointment cards, Spyros M. Vratsanos, 1963 to 1990 (six numbered cards and one with his birth date)
+1 PUBL Columbia University Archives, appointment cards, Box 59; scans sent by the archives on 7 December 2026
+1 REPO @R1@
+2 CALN Box 59
+1 _KIND original
+1 _ANAL The university's own record of every appointment Spyros held at Columbia, typed on cards as each was approved, with the date of approval first. It gives his degrees as B.S. Athens University 1950, M.S. Adelphi College 1956 and Ph.D. Fordham 1961, the same as his dissertation and Columbia's printed announcements, and his birth date as 4/10/20, the 10 April 1920 of American Men & Women of Science and the Social Security index. It names no parents and gives no birthplace.
+1 _ANAL He was appointed research associate in microbiology from 1 September 1963, full-time and without a university salary, and from August 1965 was assistant professor of microbiology, reappointed each year to 1974-75. From 1966 the cards say his salary depended on grants. From 1 September 1970 he also held an appointment in oral biology in Dental and Oral Surgery, retitled assistant professor of dentistry for 1973-74. From 1975 he was a research associate, from 1979 a senior research associate and from 1983 a senior research scientist in preventive dentistry, full-time, with an unpaid part-time lectureship in dentistry from 1979. He retired on 30 June 1987, at 67, and was then an unpaid special lecturer in dentistry at the Clinical Research Center for 1987-88 to 1989-90; the last two years were entered on the card in August 1996.
+1 _ANAL The 1963 start is a year later than the appointment of 1962 in the Columbia-Presbyterian annual reports; the report may count the academic year 1962-63, or he may have worked in the laboratory before the formal appointment. The letter codes after many entries (FW,OXV; HF,PXV) are probably account codes. "OATH FILED" probably means he had filed the oath of loyalty that New York required of teachers.
+1 OBJE @M267@
+1 OBJE @M268@
+1 OBJE @M269@
+1 OBJE @M270@
+1 OBJE @M271@
+1 OBJE @M272@
+1 OBJE @M273@
 0 @M1@ OBJE
 1 FILE ../records/familysearch-3QS7-994P-NW5B/line6.jpg
 2 FORM image/jpeg
@@ -3964,4 +4111,34 @@
 1 FILE ../records/aerial-athens-1930/centre.jpg
 2 FORM image/jpeg
 2 TITL Aerial photograph map of Athens, 1929-1930: the city centre
+0 @M267@ OBJE
+1 FILE ../records/columbia-appointment-cards-box59/card1.jpg
+2 FORM image/jpeg
+2 TITL Columbia University appointment card 1, 1963 to 1970
+0 @M268@ OBJE
+1 FILE ../records/columbia-appointment-cards-box59-card2/card2.jpg
+2 FORM image/jpeg
+2 TITL Columbia University appointment card 2, 1970 to 1974
+0 @M269@ OBJE
+1 FILE ../records/columbia-appointment-cards-box59-card3/card3.jpg
+2 FORM image/jpeg
+2 TITL Columbia University appointment card 3, 1974 to 1979
+0 @M270@ OBJE
+1 FILE ../records/columbia-appointment-cards-box59-card4/card4.jpg
+2 FORM image/jpeg
+2 TITL Columbia University appointment card 4, 1980 to 1982
+0 @M271@ OBJE
+1 FILE ../records/columbia-appointment-cards-box59-card5/card5.jpg
+2 FORM image/jpeg
+2 TITL Columbia University appointment card 5, 1983 to 1988
+0 @M272@ OBJE
+1 FILE ../records/columbia-appointment-cards-box59-card6/card6.jpg
+2 FORM image/jpeg
+2 TITL Columbia University appointment card 6, 1988 to 1990
+0 @M273@ OBJE
+1 FILE ../records/columbia-appointment-cards-box59-birth-date/birth-date.jpg
+2 FORM image/jpeg
+2 TITL Columbia University appointment card with his birth date, 4/10/20
+0 @R1@ REPO
+1 NAME Columbia University Archives
 0 TRLR

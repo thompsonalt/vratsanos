@@ -37,7 +37,7 @@ These records would settle the question; the first is the quickest to obtain:
 - His death certificate of 6 October 2013 is held by the vital records office of the state where he died (New York, New Jersey or Pennsylvania). A family member can request it in writing, with a fee.
 
 ### Where were his birth and baptism recorded?
-American Men & Women of Science gives his birth at Athens on 10 April 1920 [@SR16@], and the Social Security index gives the same date [@SR3@]. His mother's funeral in 1926 was held at the Chrysospiliotissa church on Aiolou Street, Athens [@SR5@]. No Greek record of his birth or baptism has been found so far, and the 1926 notice is the only record found that may name him before 1950 [@SR5@] [@SR16@].
+American Men & Women of Science gives his birth at Athens on 10 April 1920 [@SR16@], and the Social Security index gives the same date [@SR3@]. His Columbia University appointment cards also give 10 April 1920, but no birthplace and no parents [@SR115@]. His mother's funeral in 1926 was held at the Chrysospiliotissa church on Aiolou Street, Athens [@SR5@]. No Greek record of his birth or baptism has been found so far, and the 1926 notice is the only record found that may name him before 1950 [@SR5@] [@SR16@].
 
 The answer matters for this reason:
 
