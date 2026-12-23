@@ -43,3 +43,8 @@
 - Degrees B.S. Athens University 1950, M.S. Adelphi College 1956, Ph.D. Fordham 1961, as in the dissertation and the announcements. Birth date 4/10/20 agrees with 10 Apr 1920; no conflict. No parents, birthplace or address.
 - The cards start in Sep 1963, a year after the 1962 appointment in the Columbia-Presbyterian annual reports; noted in SR115's analysis, not resolved. The tree's occupations now follow the cards (Senior Research Scientist 1983 to 1987, not 1981 to 1986) and add a retirement.
 - Lead: the 9 Apr 1975 letter "in file" may survive in his personnel file; the archives sent only the cards.
+
+## 2026-12-23 Family document: counter-declaration of Spyridon Vratzanos, Kea, 1856
+- A framed manuscript held by the family, photographed in its frame (five photographs, filed as SR116). Ἀντιδήλωσις of «Σπυρίδωνος Βρατζάνου, ἐμπόρου κατοίκου Κέας» to Alex. S. Fokas, assignee of a Syros claim connected with I. P. Korris(?) and I. Lazaridis; goods of about 500 drachmas; dated [Κέᾳ?] 16 [Ἰουν.?] 1856, signed «Σ. Βρατζάνος». Heading, names, bailiff's clause, date and signature read; most of the body only in part.
+- Matched to Spyridon son of Menegos (Kea, 49 in 1879) by name, island, trade and spelling. Not merged with the unnamed father of Menas S. (I42): the document names no relatives.
+- Leads: Syros (Ermoupoli) court and notarial records of 1855-56 for Fokas, Korris and Lazaridis (General State Archives of the Cyclades); a second reading of the body from photographs out of the frame.

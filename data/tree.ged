@@ -1140,9 +1140,20 @@
 3 DATA
 4 TEXT Βρατζάνος Σπυρίδων, Μενέγος, 49, Μεταπράτης, Κέα, 1879
 3 QUAY 2
-1 NOTE Not connected to the tree. One of two men who may be Menas S. Vratsanos's father (son of "Menegos"; a retailer on Kea in 1879). No record links them.
+1 NOTE Not connected to the tree. One of two men who may be Menas S. Vratsanos's father (son of "Menegos"; a retailer on Kea in 1879). No record names Menas as his son, but his own counter-declaration of 1856 has come down in Spyros Menas Vratsanos's family, which points to him rather than to Spyridon Th.
 1 FAMC @F7@
 2 _CONF open
+1 OCCU Merchant
+2 DATE 16 JUN 1856
+2 PLAC Kea, Cyclades, Greece
+3 MAP
+4 LATI N37.665
+4 LONG E24.33
+2 NOTE Probably him: "Spyridon Vratzanos, merchant, resident of Kea" answered a claim for the price of goods by a formal counter-declaration; the month may be January.
+2 SOUR @SR116@
+3 DATA
+4 TEXT τοῦ Σπυρίδωνος Βρατζάνου, ἐμπόρου κατοίκου Κέας
+3 QUAY 2
 1 OCCU Municipal councillor
 2 DATE 1883
 2 PLAC Kea, Cyclades, Greece
@@ -2213,7 +2224,9 @@
 3 QUAY 1
 1 SOUR @SR5@
 2 QUAY 3
-1 NOTE Known only from the initial S. in his son's name, "Menas S. Vratsanos". His first name is not recorded; it may have been Spyridon, a guess from the custom of naming a first son after his father's father, since Menas's first son was formally Spyridon. He may be one of the two known men named Spyridon Vratsanos, of Kea or of the Psara family in Athens, but no record ties him to either.
+1 NOTE Known only from the initial S. in his son's name, "Menas S. Vratsanos". His first name is not recorded; it may have been Spyridon, a guess from the custom of naming a first son after his father's father, since Menas's first son was formally Spyridon. He may be one of the two known men named Spyridon Vratsanos, of Kea or of the Psara family in Athens, but no record ties him to either. A counter-declaration of 1856 signed by Spyridon Vratzanos, merchant of Kea, has come down in Spyros's family, which favours the Kea man.
+1 SOUR @SR116@
+2 QUAY 1
 1 FAMS @F13@
 0 @F13@ FAM
 1 HUSB @I42@
@@ -3129,6 +3142,17 @@
 1 OBJE @M271@
 1 OBJE @M272@
 1 OBJE @M273@
+0 @SR116@ SOUR
+1 TITL Ἀντιδήλωσις (counter-declaration) of Spyridon Vratzanos, merchant, resident of Kea, to Alex. S. Fokas, assignee of a claim from Syros, Kea, 16 June 1856
+1 PUBL Original manuscript in the possession of the Vratsanos family, framed; photographed by the family, 23 December 2026
+1 _KIND original
+1 _ANAL This is a formal answer, delivered by a court bailiff, from "Spyridon Vratzanos, merchant, resident of Kea" to Alex. S. Fokas, who was acting for himself as the assignee of a claim from Syros, a claim connected with a party administered by I. P. Korris and I. Lazaridis. Fokas was asking for payment for goods, apparently of 500 drachmas, and Spyridon answered that the transfer of the claim had not been notified to him and that Fokas had no right to claim it. It is signed "S. Vratzanos" and dated, apparently at Kea, on 16 June 1856, though the month may be January. Much of the body is hard to read in the photographs, but the heading, the names, the bailiff's instruction, the date and the signature are clear.
+1 _ANAL It names no relatives. It is matched to Spyridon Vratzanos, son of Menegos, a retailer on Kea aged 49 in 1879, by his name, his island, his trade and the Kea spelling Βρατζάνος. He would have been about 26 in 1856. The document has come down in the family of Spyros Menas Vratsanos, whose father was Menas S., the S. probably standing for Spyridon. A family keeping a man's legal papers for 170 years suggests that he was their ancestor, but it does not prove it: a paper can come down from a cousin or an uncle. It is the first evidence that ties the Kea Spyridon to Spyros's own family rather than only by name.
+1 OBJE @M274@
+1 OBJE @M275@
+1 OBJE @M276@
+1 OBJE @M277@
+1 OBJE @M278@
 0 @M1@ OBJE
 1 FILE ../records/familysearch-3QS7-994P-NW5B/line6.jpg
 2 FORM image/jpeg
@@ -4139,6 +4163,26 @@
 1 FILE ../records/columbia-appointment-cards-box59-birth-date/birth-date.jpg
 2 FORM image/jpeg
 2 TITL Columbia University appointment card with his birth date, 4/10/20
+0 @M274@ OBJE
+1 FILE ../records/family-1856-kea-counter-declaration-spyridon-vratzanos-p1/sheet-whole.jpg
+2 FORM image/jpeg
+2 TITL Counter-declaration of Spyridon Vratzanos, 1856: outer page and first page
+0 @M275@ OBJE
+1 FILE ../records/family-1856-kea-counter-declaration-spyridon-vratzanos-p1/p1.jpg
+2 FORM image/jpeg
+2 TITL Counter-declaration of Spyridon Vratzanos, 1856: first page, close-up
+0 @M276@ OBJE
+1 FILE ../records/family-1856-kea-counter-declaration-spyridon-vratzanos-p1/outer.jpg
+2 FORM image/jpeg
+2 TITL Counter-declaration of Spyridon Vratzanos, 1856: outer page with sums, close-up
+0 @M277@ OBJE
+1 FILE ../records/family-1856-kea-counter-declaration-spyridon-vratzanos-p2/sheet-whole.jpg
+2 FORM image/jpeg
+2 TITL Counter-declaration of Spyridon Vratzanos, 1856: second page and blank page
+0 @M278@ OBJE
+1 FILE ../records/family-1856-kea-counter-declaration-spyridon-vratzanos-p2/p2.jpg
+2 FORM image/jpeg
+2 TITL Counter-declaration of Spyridon Vratzanos, 1856: second page, close-up, with the date and signature
 0 @R1@ REPO
 1 NAME Columbia University Archives
 0 TRLR

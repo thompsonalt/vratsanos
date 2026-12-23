@@ -4,6 +4,13 @@ Hand-picked finds for the homepage and the Finds page, newest first. Each find i
 `## YYYY-MM-DD: Headline` heading, then optional `person:`, `link:`, `picture:` and `records:`
 lines, then one or two sentences for the card.
 
+## 2026-12-23: A family paper of 1856 from Spyridon Vratzanos of Kea
+person: @I17@
+picture: @SR116@
+records: @SR116@
+
+A framed document kept by the family is a formal answer, dated at Kea in 1856, from "Spyridon Vratzanos, merchant, resident of Kea" to a man collecting a debt for goods from Syros. It is the first paper that ties the Kea Vratsanos family to Spyros's own.
+
 ## 2026-12-17: Spyros's Columbia career, card by card, 1963 to 1990
 person: @I1@
 picture: @SR115@
