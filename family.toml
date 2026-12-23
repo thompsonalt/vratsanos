@@ -2,6 +2,6 @@
 
 [site]
 title = "Vratsanos Family History"
-url = "https://vratsanos.example/"   # placeholder until a home for the site is chosen
+url = "https://history.vratsanos.com/"
 # Maria Vratsanos: the charts count from her.
 root = "@I4@"

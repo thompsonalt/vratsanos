@@ -1,0 +1,48 @@
+# Build the family website and publish it on GitHub Pages (https://history.vratsanos.com/).
+# Runs on every push to main, and by hand from the Actions tab ("Run workflow").
+name: Publish site
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+# One publish at a time; a newer push replaces a waiting one.
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          submodules: recursive
+
+      # The same image `docker compose` builds locally (tools/Dockerfile).
+      - name: Build the gedcheck image
+        run: docker build -t vratsanos-gedcheck ./tools
+
+      # Validate the tree, build the site and check it, writing ./dist.
+      - name: Build the site
+        run: docker run --rm -v "$PWD:/family" vratsanos-gedcheck build
+
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: dist
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4
