@@ -432,7 +432,7 @@ A few points make the link possible:
 
 - In 1937 a Menas Vratsanos's distillery sold tickets for a trip to Kea [@SR23@].
 
-- His own counter-declaration of 1856, signed "S. Vratzanos" as a merchant of Kea, has been kept by Spyros's family [@SR116@].
+- His own draft of a counter-notice of 1856, signed "S. Vratzanis", a Kea form of the name, as a merchant of Kea, has been kept by Spyros's family [@SR116@].
 
 Some points count against it, or are still missing:
 
